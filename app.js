@@ -80,49 +80,14 @@
 
   function createImage(photo, version = photo.original, eager = false) {
     const image = document.createElement('img');
-    image.src = version.src;
     image.alt = `${state.groups.get(photo.groupId)?.title || 'Наши моменты'} — ${version.label || 'оригинал'}`;
     image.width = version.width || photo.width;
     image.height = version.height || photo.height;
     image.loading = eager ? 'eager' : 'lazy';
     image.decoding = 'async';
     image.draggable = false;
+    image.src = version.src;
     return image;
-  }
-
-  function groupSelections(group) {
-    const photos = group.photoIds.map((id) => state.photos.get(id)).filter(Boolean);
-    let cover = state.photos.get(group.coverId) || photos[0];
-    let coverVersion = cover.original;
-    const sceneFor = (photo, id) => photo?.variants.find((version) => version.id === id);
-    if (group.id === 'tribunes') {
-      const moon = state.photos.get('photo-03');
-      const venice = state.photos.get('photo-01');
-      if (sceneFor(moon, 'c')) {
-        cover = moon;
-        coverVersion = sceneFor(moon, 'c');
-      } else if (sceneFor(venice, 'c')) {
-        cover = venice;
-        coverVersion = sceneFor(venice, 'c');
-      } else coverVersion = sceneFor(cover, 'a') || cover.original;
-    } else {
-      const candidates = [cover, ...photos.filter((photo) => photo !== cover)];
-      const newCover = candidates.find((photo) => sceneFor(photo, 'c'))
-        || candidates.find((photo) => sceneFor(photo, 'd'));
-      if (newCover) {
-        cover = newCover;
-        coverVersion = sceneFor(cover, 'c') || sceneFor(cover, 'd');
-      }
-    }
-    const next = cover;
-    const last = photos.findLast ? photos.findLast((photo) => photo.id !== cover.id && photo.id !== next.id)
-      : [...photos].reverse().find((photo) => photo.id !== cover.id && photo.id !== next.id);
-    const peek = last || cover;
-    return [
-      { photo: cover, version: coverVersion },
-      { photo: next, version: next.original },
-      { photo: peek, version: peek.variants[1] || peek.variants[0] || peek.original },
-    ];
   }
 
   function renderChapters() {
@@ -138,19 +103,22 @@
       hit.type = 'button';
       hit.className = 'chapter-hit';
       hit.dataset.openGroup = group.id;
-      const [scene] = groupSelections(group);
-      const cover = scene.photo;
+      const cover = state.photos.get(group.coverId) || state.photos.get(group.photoIds[0]);
       hit.dataset.openPhoto = cover.id;
       hit.dataset.openVersion = 'original';
       hit.setAttribute('aria-label', `${group.title}, ${group.photoIds.length} ${frameWord(group.photoIds.length)}. Открыть`);
       const collage = document.createElement('span');
       collage.className = 'chapter-collage';
-      const prints = [['main', cover.original]];
-      if (scene.version !== cover.original) prints.push(['back', scene.version]);
-      prints.forEach(([position, version]) => {
+      const scene = cover.variants.find((version) => version.id === 'c') || cover.variants[0];
+      const companion = state.photos.get(group.photoIds.find((id) => id !== cover.id));
+      const prints = [['main', cover, cover.original]];
+      if (scene) prints.push(['back', cover, scene]);
+      else if (companion) prints.push(['back', companion, companion.original]);
+      collage.classList.toggle('single-print', prints.length === 1);
+      prints.forEach(([position, photo, version]) => {
         const frame = document.createElement('span');
         frame.className = `chapter-photo chapter-photo--${position}`;
-        const image = createImage(cover, version);
+        const image = createImage(photo, version);
         image.alt = '';
         frame.append(image);
         collage.append(frame);
@@ -181,6 +149,10 @@
   function renderFilters() {
     if (!ui.filters) return;
     const groups = [{ id: 'all', title: 'Всё вместе' }, ...state.catalog.groups];
+    const toggle = byId('index-toggle');
+    toggle.hidden = groups.length <= 13;
+    ui.filters.parentElement.classList.toggle('has-index', !toggle.hidden);
+    ui.filters.hidden = !toggle.hidden;
     ui.filters.replaceChildren(...groups.map((group) => {
       const button = document.createElement('button');
       button.type = 'button';
@@ -374,6 +346,11 @@
       if (active) button.setAttribute('aria-current', 'true');
       else button.removeAttribute('aria-current');
     });
+    requestAnimationFrame(() => {
+      if (ui.dialog.open) ui.thumbs.querySelector('[aria-current="true"]')?.scrollIntoView({
+        block: 'nearest', inline: 'nearest', behavior: 'instant',
+      });
+    });
   }
 
   function updateFavorite() {
@@ -482,6 +459,18 @@
   }
 
   function bindInteractions() {
+    const indexToggle = byId('index-toggle');
+    function setIndex(open) {
+      ui.filters.hidden = !open;
+      indexToggle.setAttribute('aria-expanded', String(open));
+    }
+    indexToggle.addEventListener('click', () => setIndex(ui.filters.hidden));
+    ui.filters.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !indexToggle.hidden) {
+        setIndex(false);
+        indexToggle.focus();
+      }
+    });
     ui.compare.addEventListener('click', () => {
       state.compare = !state.compare;
       renderComparison(selectedPhoto());
@@ -518,6 +507,11 @@
       const button = event.target.closest('[data-filter]');
       if (!button || !state.catalog) return;
       state.filter = button.dataset.filter;
+      if (!indexToggle.hidden) {
+        indexToggle.firstChild.textContent = (state.filter === 'all' ? 'Оглавление' : button.textContent) + ' ';
+        setIndex(false);
+        indexToggle.focus({ preventScroll: true });
+      }
       ui.filters.querySelectorAll('[data-filter]').forEach((item) => {
         const active = item === button;
         item.classList.toggle('is-active', active);

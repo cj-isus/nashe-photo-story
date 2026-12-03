@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f7efe4">
   <meta name="description" content="Наши фотографии и другие миры. Маленькая история про нас двоих.">
   <title>наше. — мы с тобой</title>
-  <link rel="stylesheet" href="./styles.css?v=album-spread-1">
-  <script src="./app.js?v=album-spread-1" type="module"></script>
+  <link rel="stylesheet" href="./styles.css?v=album-spread-2">
+  <script src="./app.js?v=album-spread-2" type="module"></script>
 </head>
 <body>
   <a class="skip-link" href="#moments">К фотографиям</a>
@@ -46,7 +46,10 @@
     </section>
     <section id="moments" class="moments-section" aria-labelledby="moments-title">
       <div class="section-heading"><h2 id="moments-title">Близкие <em>моменты.</em></h2><div class="section-aside"><span id="album-counts"></span><button id="view-all" class="text-button" type="button">Все кадры<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
-      <nav id="chapter-filter" class="chapter-filters" aria-label="Выбрать историю"></nav>
+      <div class="chapter-index">
+        <button id="index-toggle" class="index-toggle" aria-expanded="false" aria-controls="chapter-filter" type="button" hidden>Оглавление <span aria-hidden="true">⌄</span></button>
+        <nav id="chapter-filter" class="chapter-filters" aria-label="Выбрать историю"></nav>
+      </div>
       <div id="site-status" class="site-status" role="status" aria-live="polite"></div><button id="retry-load" type="button" hidden>Попробовать ещё раз</button>
       <div id="chapter-grid" class="chapter-grid" aria-live="polite"></div>
     </section>

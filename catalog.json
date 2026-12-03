@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "groups": [
     {
+      "id": "story-32",
+      "title": "На закате",
+      "coverId": "photo-32",
+      "photoIds": [
+        "photo-43",
+        "photo-42",
+        "photo-40",
+        "photo-41",
+        "photo-37",
+        "photo-38",
+        "photo-39",
+        "photo-36",
+        "photo-33",
+        "photo-34",
+        "photo-35",
+        "photo-32"
+      ]
+    },
+    {
       "id": "tribunes",
       "title": "Трибуны",
       "coverId": "photo-03",
@@ -9,6 +28,23 @@
         "photo-01",
         "photo-02",
         "photo-03"
+      ]
+    },
+    {
+      "id": "story-44",
+      "title": "Через мост",
+      "coverId": "photo-47",
+      "photoIds": [
+        "photo-52",
+        "photo-53",
+        "photo-51",
+        "photo-50",
+        "photo-49",
+        "photo-48",
+        "photo-47",
+        "photo-46",
+        "photo-45",
+        "photo-44"
       ]
     },
     {
@@ -20,11 +56,18 @@
       ]
     },
     {
-      "id": "graduation",
-      "title": "Выпускной",
-      "coverId": "photo-05",
+      "id": "story-24",
+      "title": "У колоннады",
+      "coverId": "photo-28",
       "photoIds": [
-        "photo-05"
+        "photo-31",
+        "photo-30",
+        "photo-29",
+        "photo-28",
+        "photo-27",
+        "photo-25",
+        "photo-26",
+        "photo-24"
       ]
     },
     {
@@ -39,12 +82,38 @@
       ]
     },
     {
+      "id": "story-54",
+      "title": "Вечер вдвоём",
+      "coverId": "photo-54",
+      "photoIds": [
+        "photo-54"
+      ]
+    },
+    {
       "id": "on-the-way",
       "title": "По пути",
       "coverId": "photo-10",
       "photoIds": [
         "photo-10",
         "photo-11"
+      ]
+    },
+    {
+      "id": "story-55",
+      "title": "После игры",
+      "coverId": "photo-57",
+      "photoIds": [
+        "photo-65",
+        "photo-64",
+        "photo-63",
+        "photo-62",
+        "photo-61",
+        "photo-60",
+        "photo-59",
+        "photo-58",
+        "photo-57",
+        "photo-56",
+        "photo-55"
       ]
     },
     {
@@ -61,11 +130,43 @@
       ]
     },
     {
+      "id": "story-66",
+      "title": "На солнечной скамейке",
+      "coverId": "photo-67",
+      "photoIds": [
+        "photo-71",
+        "photo-69",
+        "photo-70",
+        "photo-68",
+        "photo-67",
+        "photo-66"
+      ]
+    },
+    {
       "id": "pizza",
       "title": "Ночная пицца",
       "coverId": "photo-13",
       "photoIds": [
         "photo-13"
+      ]
+    },
+    {
+      "id": "story-72",
+      "title": "Под зелёными ветвями",
+      "coverId": "photo-73",
+      "photoIds": [
+        "photo-82",
+        "photo-81",
+        "photo-83",
+        "photo-80",
+        "photo-79",
+        "photo-75",
+        "photo-76",
+        "photo-77",
+        "photo-78",
+        "photo-73",
+        "photo-74",
+        "photo-72"
       ]
     },
     {
@@ -78,6 +179,100 @@
         "photo-21",
         "photo-22",
         "photo-23"
+      ]
+    },
+    {
+      "id": "story-84",
+      "title": "Аллеи в золотой час",
+      "coverId": "photo-90",
+      "photoIds": [
+        "photo-92",
+        "photo-91",
+        "photo-90",
+        "photo-93",
+        "photo-89",
+        "photo-88",
+        "photo-94",
+        "photo-87",
+        "photo-86",
+        "photo-85",
+        "photo-84"
+      ]
+    },
+    {
+      "id": "graduation",
+      "title": "Выпускной",
+      "coverId": "photo-125",
+      "photoIds": [
+        "photo-05",
+        "photo-125",
+        "photo-126",
+        "photo-124",
+        "photo-121",
+        "photo-122",
+        "photo-123"
+      ]
+    },
+    {
+      "id": "story-95",
+      "title": "С кубком",
+      "coverId": "photo-95",
+      "photoIds": [
+        "photo-100",
+        "photo-99",
+        "photo-95",
+        "photo-98",
+        "photo-97",
+        "photo-96"
+      ]
+    },
+    {
+      "id": "story-101",
+      "title": "Лодка и дворец",
+      "coverId": "photo-103",
+      "photoIds": [
+        "photo-108",
+        "photo-107",
+        "photo-106",
+        "photo-105",
+        "photo-104",
+        "photo-103",
+        "photo-101",
+        "photo-102"
+      ]
+    },
+    {
+      "id": "story-109",
+      "title": "У большой реки",
+      "coverId": "photo-111",
+      "photoIds": [
+        "photo-113",
+        "photo-112",
+        "photo-111",
+        "photo-110",
+        "photo-109"
+      ]
+    },
+    {
+      "id": "story-114",
+      "title": "Над городом",
+      "coverId": "photo-116",
+      "photoIds": [
+        "photo-118",
+        "photo-117",
+        "photo-116",
+        "photo-115",
+        "photo-114"
+      ]
+    },
+    {
+      "id": "story-119",
+      "title": "За нашим столиком",
+      "coverId": "photo-119",
+      "photoIds": [
+        "photo-120",
+        "photo-119",
+        "photo-127"
       ]
     }
   ],
@@ -1476,12 +1671,1375 @@
           "full": "assets/photo-23-b-full.webp"
         }
       ]
+    },
+    {
+      "id": "photo-24",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-24-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-24-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-25",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-25-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-25-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-26",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-26-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-26-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-27",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-27-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-27-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-28",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-28-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-28-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-29",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-29-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-29-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-30",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-30-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-30-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-31",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-31-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-31-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-32",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-32-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-32-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-33",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-33-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-33-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-34",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-34-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-34-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-35",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-35-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-35-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-36",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-36-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-36-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-37",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-37-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-37-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-38",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-38-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-38-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-39",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-39-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-39-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-40",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-40-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-40-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-41",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-41-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-41-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-42",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-42-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-42-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-43",
+      "groupId": "story-32",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-43-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-43-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-44",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-44-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-44-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-45",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-45-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-45-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-46",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-46-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-46-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-47",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-47-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-47-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-48",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-48-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-48-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-49",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-49-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-49-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-50",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-50-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-50-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-51",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-51-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-51-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-52",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-52-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-52-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Шёлковый воздушный змей",
+          "title": "Шёлковый воздушный змей",
+          "rendering": "animation",
+          "src": "assets/photo-52-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-52-d-full.webp"
+        }
+      ]
+    },
+    {
+      "id": "photo-53",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-53-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-53-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-54",
+      "groupId": "story-54",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-54-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-54-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-55",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-55-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-55-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-56",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-56-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-56-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-57",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-57-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-57-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-58",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-58-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-58-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-59",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-59-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-59-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-60",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-60-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-60-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-61",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-61-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-61-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-62",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-62-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-62-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-63",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-63-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-63-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-64",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-64-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-64-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-65",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-65-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-65-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-66",
+      "groupId": "story-66",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-66-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-66-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-67",
+      "groupId": "story-66",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-67-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-67-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-68",
+      "groupId": "story-66",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-68-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-68-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-69",
+      "groupId": "story-66",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-69-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-69-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-70",
+      "groupId": "story-66",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-70-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-70-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-71",
+      "groupId": "story-66",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-71-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-71-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-72",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-72-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-72-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-73",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-73-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-73-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-74",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-74-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-74-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-75",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-75-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-75-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-76",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-76-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-76-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-77",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-77-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-77-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-78",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-78-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-78-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-79",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-79-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-79-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-80",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-80-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-80-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-81",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-81-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-81-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-82",
+      "groupId": "story-72",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-82-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-82-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-83",
+      "groupId": "story-72",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-83-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-83-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-84",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-84-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-84-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-85",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-85-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-85-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-86",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-86-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-86-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-87",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-87-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-87-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-88",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-88-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-88-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-89",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-89-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-89-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-90",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-90-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-90-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-91",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-91-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-91-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-92",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-92-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-92-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-93",
+      "groupId": "story-84",
+      "width": 3840,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-93-original.webp",
+        "width": 1200,
+        "height": 960,
+        "full": "assets/photo-93-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-94",
+      "groupId": "story-84",
+      "width": 4032,
+      "height": 3024,
+      "original": {
+        "src": "assets/photo-94-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-94-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-95",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-95-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-95-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-96",
+      "groupId": "story-95",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-96-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-96-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-97",
+      "groupId": "story-95",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-97-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-97-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-98",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-98-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-98-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-99",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-99-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-99-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-100",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-100-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-100-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-101",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-101-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-101-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-102",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-102-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-102-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-103",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-103-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-103-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-104",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-104-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-104-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-105",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-105-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-105-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-106",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-106-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-106-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-107",
+      "groupId": "story-101",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-107-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-107-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-108",
+      "groupId": "story-101",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-108-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-108-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-109",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-109-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-109-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-110",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-110-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-110-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-111",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-111-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-111-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-112",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-112-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-112-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-113",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-113-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-113-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-114",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-114-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-114-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-115",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-115-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-115-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-116",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-116-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-116-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-117",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-117-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-117-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-118",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-118-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-118-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-119",
+      "groupId": "story-119",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-119-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-119-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-120",
+      "groupId": "story-119",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-120-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-120-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-121",
+      "groupId": "graduation",
+      "width": 3000,
+      "height": 4496,
+      "original": {
+        "src": "assets/photo-121-original.webp",
+        "width": 801,
+        "height": 1200,
+        "full": "assets/photo-121-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-122",
+      "groupId": "graduation",
+      "width": 3000,
+      "height": 4496,
+      "original": {
+        "src": "assets/photo-122-original.webp",
+        "width": 801,
+        "height": 1200,
+        "full": "assets/photo-122-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-123",
+      "groupId": "graduation",
+      "width": 4496,
+      "height": 3000,
+      "original": {
+        "src": "assets/photo-123-original.webp",
+        "width": 1200,
+        "height": 801,
+        "full": "assets/photo-123-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-124",
+      "groupId": "graduation",
+      "width": 3000,
+      "height": 4496,
+      "original": {
+        "src": "assets/photo-124-original.webp",
+        "width": 801,
+        "height": 1200,
+        "full": "assets/photo-124-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-125",
+      "groupId": "graduation",
+      "width": 4496,
+      "height": 3000,
+      "original": {
+        "src": "assets/photo-125-original.webp",
+        "width": 1200,
+        "height": 801,
+        "full": "assets/photo-125-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-126",
+      "groupId": "graduation",
+      "width": 3000,
+      "height": 4496,
+      "original": {
+        "src": "assets/photo-126-original.webp",
+        "width": 801,
+        "height": 1200,
+        "full": "assets/photo-126-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-127",
+      "groupId": "story-119",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-127-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-127-original-full.webp"
+      },
+      "variants": []
     }
   ],
   "counts": {
-    "originals": 23,
-    "generated": 117,
-    "groups": 8,
-    "totalImages": 140
+    "originals": 127,
+    "generated": 118,
+    "groups": 21,
+    "totalImages": 245
   }
 }
