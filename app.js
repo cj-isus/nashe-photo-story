@@ -15,7 +15,7 @@
   const state = {
     catalog: null, photos: new Map(), groups: new Map(), filter: 'all',
     sequence: [], index: 0, version: 'original', scope: 'all', opener: null,
-    previousOverflow: '', loading: false, favorites: new Set(),
+    previousOverflow: '', loading: false, favorites: new Set(), heroPhotoId: null, heroVersion: null,
   };
   const favoriteStorageKey = 'our-little-album:favorites:v1';
   let diagnostics = Object.freeze({ loaded: false, selected: null });
@@ -69,6 +69,8 @@
         id: group.id, photoIds: Object.freeze([...group.photoIds]),
       }))),
       filter: state.filter,
+      hero: state.heroPhotoId ? Object.freeze({ photoId: state.heroPhotoId, version: state.heroVersion,
+        versions: Object.freeze([...byId('hero-worlds')?.querySelectorAll('[data-world-version]') || []].map((button) => button.dataset.worldVersion)) }) : null,
       selected: ui.dialog?.open ? Object.freeze({ photoId: state.sequence[state.index],
         version: state.version, scope: state.scope, index: state.index, total: state.sequence.length }) : null,
     });
@@ -88,17 +90,35 @@
 
   function groupSelections(group) {
     const photos = group.photoIds.map((id) => state.photos.get(id)).filter(Boolean);
-    const cover = state.photos.get(group.coverId) || photos[0];
-    const next = photos.find((photo) => photo.id !== cover.id) || cover;
+    let cover = state.photos.get(group.coverId) || photos[0];
+    let coverVersion = cover.original;
+    const sceneFor = (photo, id) => photo?.variants.find((version) => version.id === id);
+    if (group.id === 'tribunes') {
+      const moon = state.photos.get('photo-03');
+      const venice = state.photos.get('photo-01');
+      if (sceneFor(moon, 'c')) {
+        cover = moon;
+        coverVersion = sceneFor(moon, 'c');
+      } else if (sceneFor(venice, 'c')) {
+        cover = venice;
+        coverVersion = sceneFor(venice, 'c');
+      } else coverVersion = sceneFor(cover, 'a') || cover.original;
+    } else {
+      const candidates = [cover, ...photos.filter((photo) => photo !== cover)];
+      const newCover = candidates.find((photo) => sceneFor(photo, 'c'))
+        || candidates.find((photo) => sceneFor(photo, 'd'));
+      if (newCover) {
+        cover = newCover;
+        coverVersion = sceneFor(cover, 'c') || sceneFor(cover, 'd');
+      }
+    }
+    const next = cover;
     const last = photos.findLast ? photos.findLast((photo) => photo.id !== cover.id && photo.id !== next.id)
       : [...photos].reverse().find((photo) => photo.id !== cover.id && photo.id !== next.id);
     const peek = last || cover;
-    const coverVersion = group.id === 'tribunes'
-      ? cover.variants.find((version) => version.id === 'a') || cover.original
-      : cover.original;
     return [
       { photo: cover, version: coverVersion },
-      { photo: next, version: next.variants[0] || next.original },
+      { photo: next, version: next.original },
       { photo: peek, version: peek.variants[1] || peek.variants[0] || peek.original },
     ];
   }
@@ -110,13 +130,14 @@
     state.catalog.groups.forEach((group, index) => {
       if (state.filter !== 'all' && group.id !== state.filter) return;
       const article = document.createElement('article');
-      article.className = `chapter ${index % 3 === 0 ? 'chapter--wide' : 'chapter--tall'}`;
+      article.className = `chapter chapter--${index % 8 + 1}`;
       article.dataset.group = group.id;
       const hit = document.createElement('button');
       hit.type = 'button';
       hit.className = 'chapter-hit';
       hit.dataset.openGroup = group.id;
       const selections = groupSelections(group);
+      hit.dataset.openPhoto = selections[0].photo.id;
       hit.dataset.openVersion = selections[0].version.id || 'original';
       hit.setAttribute('aria-label', `${group.title}, ${group.photoIds.length} ${frameWord(group.photoIds.length)}. Открыть`);
       const collage = document.createElement('span');
@@ -166,28 +187,60 @@
   }
 
   function renderStrip() {
-    if (!ui.strip) return;
-    const chosen = state.catalog.groups.map((group, index) => {
-      const photo = state.photos.get(group.coverId) || state.photos.get(group.photoIds[0]);
-      return { photo, version: allVersions(photo)[index % allVersions(photo).length] };
-    });
-    const used = new Set(chosen.map(({ photo }) => photo.id));
-    for (const photo of state.catalog.photos) {
-      if (chosen.length >= 10) break;
-      if (!used.has(photo.id)) chosen.push({ photo, version: photo.original });
+    const picker = byId('series-picker');
+    const strip = ui.strip;
+    if (!picker || !strip) return;
+    const series = [['c', 'Кино'], ['d', 'Иллюстрации'], ['e', 'Миниатюры']];
+    const previous = byId('series-prev');
+    const next = byId('series-next');
+    function updatePaging() {
+      previous.disabled = strip.scrollLeft < 2;
+      next.disabled = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2;
     }
-    ui.strip.replaceChildren(...chosen.map(({ photo, version }) => {
+    function show(id) {
+      const frames = [];
+      for (const photo of state.catalog.photos) {
+        const scene = photo.variants.find((version) => version.id === id);
+        if (!scene) continue;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'little-frame';
+        button.dataset.openPhoto = photo.id;
+        button.dataset.openVersion = scene.id;
+        const label = document.createElement('span');
+        label.textContent = scene.title || scene.label;
+        const image = createImage(photo, scene);
+        image.alt = '';
+        button.append(image, label);
+        frames.push(button);
+      }
+      strip.replaceChildren(...frames);
+      strip.scrollLeft = 0;
+      for (const button of picker.children) button.setAttribute('aria-pressed', String(button.dataset.series === id));
+      byId('series-count').textContent = frames.length + ' ' + frameWord(frames.length);
+      updatePaging();
+    }
+    const available = series.filter(([id]) => state.catalog.photos.some((p) => p.variants.some((v) => v.id === id)));
+    byId('little-things').hidden = !available.length;
+    if (!available.length) return;
+    picker.replaceChildren(...available.map(([id, title]) => {
       const button = document.createElement('button');
       button.type = 'button';
-      button.className = 'little-frame';
-      button.dataset.openPhoto = photo.id;
-      button.dataset.openVersion = version.id || 'original';
-      button.setAttribute('aria-label', `Открыть: ${state.groups.get(photo.groupId)?.title}, ${version.label || 'оригинал'}`);
-      const image = createImage(photo, version);
-      image.alt = '';
-      button.append(image);
+      button.textContent = title;
+      button.dataset.series = id;
+      button.setAttribute('aria-controls', 'little-strip');
+      button.onclick = () => show(id);
       return button;
     }));
+    const page = (direction) => strip.scrollBy({
+      left: direction * strip.clientWidth * 0.85,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+    previous.onclick = () => page(-1);
+    next.onclick = () => page(1);
+    strip.onscroll = updatePaging;
+    new ResizeObserver(updatePaging).observe(strip);
+    show(available[0][0]);
   }
 
   function setHero(id, photoId, versionId) {
@@ -195,16 +248,67 @@
     const photo = state.photos.get(photoId) || state.catalog.photos[0];
     if (!image || !photo) return;
     const version = allVersions(photo).find((item) => item.id === versionId) || allVersions(photo)[0];
+    const trigger = image.closest('[data-open-photo]');
+    trigger?.classList.add('is-loading');
+    image.onload = () => trigger?.classList.remove('is-loading');
+    image.onerror = () => {
+      trigger?.classList.remove('is-loading');
+      report('Обложка пока не загрузилась. Выберите другой мир.');
+    };
     image.src = version.src;
     image.width = version.width || photo.width;
     image.height = version.height || photo.height;
-    image.alt = state.groups.get(photo.groupId)?.title || 'Мы вдвоём';
+    image.alt = version.title || `${state.groups.get(photo.groupId)?.title || 'Мы вдвоём'} — ${version.label || 'оригинал'}`;
+    image.dataset.heroVersion = version.id;
     image.draggable = false;
-    const trigger = image.closest('[data-open-photo]');
     if (trigger) {
       trigger.dataset.openPhoto = photo.id;
       trigger.dataset.openVersion = version.id;
+      trigger.setAttribute('aria-label', `Открыть: ${image.alt}`);
     }
+  }
+
+  function selectHeroWorld(versionId, announce = false) {
+    const photo = state.photos.get(state.heroPhotoId);
+    if (!photo) return;
+    const version = allVersions(photo).find((item) => item.id === versionId);
+    if (!version) return;
+    state.heroVersion = version.id;
+    setHero('hero-main', photo.id, version.id);
+    const title = version.title || version.label;
+    if (byId('hero-world-title')) byId('hero-world-title').textContent = title;
+    byId('hero-worlds')?.querySelectorAll('[data-world-version]').forEach((button) => {
+      const active = button.dataset.worldVersion === version.id;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    if (announce && byId('hero-world-status')) byId('hero-world-status').textContent = title;
+    updateDiagnostics();
+  }
+
+  function renderHeroWorlds() {
+    const photo = state.photos.get('photo-01') || state.catalog.photos[0];
+    const adventures = ['c', 'd', 'e'].map((id) => photo.variants.find((version) => version.id === id)).filter(Boolean);
+    const worlds = adventures.length ? adventures : allVersions(photo).slice(0, 3);
+    state.heroPhotoId = photo.id;
+    const container = byId('hero-worlds');
+    if (!container) return;
+    container.replaceChildren(...worlds.map((version) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'world-button';
+      button.dataset.worldVersion = version.id;
+      button.setAttribute('aria-controls', 'hero-open');
+      button.setAttribute('aria-pressed', 'false');
+      const image = createImage(photo, version, true);
+      image.alt = '';
+      const label = document.createElement('span');
+      label.className = 'world-label';
+      label.textContent = version.title || version.label;
+      button.append(image, label);
+      return button;
+    }));
+    selectHeroWorld(worlds[0].id);
   }
 
   function renderVariantControls(photo) {
@@ -217,7 +321,8 @@
         button.type = 'button';
         button.className = 'variant-button';
         button.dataset.version = version.id;
-        button.textContent = version.label || (version.id === 'a' ? 'Кино' : version.id === 'b' ? 'Фантазия' : 'Ещё версия');
+        button.textContent = version.title || version.label || (version.id === 'a' ? 'Кино' : version.id === 'b' ? 'Фантазия' : 'Ещё версия');
+        button.title = button.textContent;
         return button;
       }));
     }
@@ -230,6 +335,12 @@
       const buttons = [...ui.variants.querySelectorAll('[data-version]')];
       (buttons.find((button) => button.dataset.version === focusedVersion) || buttons[0])?.focus({ preventScroll: true });
     }
+    requestAnimationFrame(() => {
+      if (!ui.dialog?.open) return;
+      ui.variants.querySelector('[aria-pressed="true"]')?.scrollIntoView({
+        block: 'nearest', inline: 'nearest', behavior: 'instant',
+      });
+    });
   }
 
   function renderViewerThumbs() {
@@ -341,17 +452,32 @@
   }
 
   function bindInteractions() {
+    byId('hero-worlds')?.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-world-version]');
+      if (button) selectHeroWorld(button.dataset.worldVersion, true);
+    });
+    byId('hero-worlds')?.addEventListener('keydown', (event) => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
+      const buttons = [...event.currentTarget.querySelectorAll('[data-world-version]')];
+      const index = buttons.indexOf(document.activeElement);
+      if (index === -1) return;
+      event.preventDefault();
+      const next = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1
+        : (index + (event.key === 'ArrowRight' ? 1 : -1) + buttons.length) % buttons.length;
+      buttons[next].focus({ preventScroll: true });
+      selectHeroWorld(buttons[next].dataset.worldVersion, true);
+    });
     document.addEventListener('click', (event) => {
       const target = event.target instanceof Element ? event.target : null;
       if (!target) return;
       const groupButton = target.closest('[data-open-group]');
       if (groupButton && state.catalog) {
         const group = state.groups.get(groupButton.dataset.openGroup);
-        if (group) openViewer(group.coverId || group.photoIds[0], groupButton.dataset.openVersion || 'original', group.id, groupButton);
+        if (group) openViewer(groupButton.dataset.openPhoto || group.coverId || group.photoIds[0], groupButton.dataset.openVersion || 'original', group.id, groupButton);
         return;
       }
       const photoButton = target.closest('[data-open-photo]');
-      if (photoButton) openViewer(photoButton.dataset.openPhoto, photoButton.dataset.openVersion || 'original', null, photoButton);
+      if (photoButton) openViewer(photoButton.dataset.openPhoto, photoButton.dataset.openVersion || 'original', ui.strip?.contains(photoButton) ? 'all' : null, photoButton);
     });
 
     ui.filters?.addEventListener('click', (event) => {
@@ -482,9 +608,7 @@
       renderFilters();
       renderChapters();
       renderStrip();
-      setHero('hero-main', 'photo-20', 'original');
-      setHero('hero-side', 'photo-05', 'b');
-      setHero('hero-small', 'photo-07', 'original');
+      renderHeroWorlds();
       const generated = state.catalog.photos.reduce((total, photo) => total + photo.variants.length, 0);
       [['photo-total', state.catalog.photos.length], ['version-total', generated], ['group-total', state.catalog.groups.length]]
         .forEach(([id, count]) => { if (byId(id)) byId(id).textContent = String(count); });
@@ -492,6 +616,12 @@
       document.documentElement.classList.add('album-ready');
       updateDiagnostics();
       window.dispatchEvent(new CustomEvent('album:ready', { detail: diagnostics }));
+      const query = new URLSearchParams(location.search);
+      const requestedPhoto = state.photos.get(query.get('photo'));
+      const requestedScene = query.get('scene') || 'original';
+      if (requestedPhoto && allVersions(requestedPhoto).some((version) => version.id === requestedScene)) {
+        openViewer(requestedPhoto.id, requestedScene, null, byId('hero-open'));
+      }
     } catch (error) {
       report(location.protocol === 'file:' ? 'Откройте сайт по локальной ссылке, чтобы загрузить фотографии.' : 'Фотографии пока не загрузились. Попробуем ещё раз?');
       if (!ui.retry && ui.status?.parentElement) {

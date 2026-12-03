@@ -94,6 +94,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Венецианский рассвет",
+          "title": "Венецианский рассвет",
+          "rendering": "cinema",
+          "src": "assets/photo-01-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Почта на драконе",
+          "title": "Почта на драконе",
+          "rendering": "animation",
+          "src": "assets/photo-01-d.webp",
+          "width": 1200,
+          "height": 675,
+          "full": "assets/photo-01-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Кафе великанов",
+          "title": "Кафе великанов",
+          "rendering": "diorama",
+          "src": "assets/photo-01-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-01-a.webp",
@@ -123,6 +153,36 @@
         "full": "assets/photo-02-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Дело под дождём",
+          "title": "Дело под дождём",
+          "rendering": "cinema",
+          "src": "assets/photo-02-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Поезд под океаном",
+          "title": "Поезд под океаном",
+          "rendering": "animation",
+          "src": "assets/photo-02-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Бумажный лунный театр",
+          "title": "Бумажный лунный театр",
+          "rendering": "diorama",
+          "src": "assets/photo-02-e.webp",
+          "width": 960,
+          "height": 1200,
+          "full": "assets/photo-02-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -154,6 +214,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Лунная станция",
+          "title": "Лунная станция 1973",
+          "rendering": "cinema",
+          "src": "assets/photo-03-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Город на ките",
+          "title": "Город на ките",
+          "rendering": "animation",
+          "src": "assets/photo-03-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Черепашья оранжерея",
+          "title": "Черепашья оранжерея",
+          "rendering": "diorama",
+          "src": "assets/photo-03-e.webp",
+          "width": 1200,
+          "height": 900,
+          "full": "assets/photo-03-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-03-a.webp",
@@ -184,6 +274,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Ривьера на двоих",
+          "title": "Ривьера на двоих",
+          "rendering": "cinema",
+          "src": "assets/photo-04-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-04-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Дом, который гуляет",
+          "title": "Дом, который гуляет",
+          "rendering": "animation",
+          "src": "assets/photo-04-d.webp",
+          "width": 960,
+          "height": 1200,
+          "full": "assets/photo-04-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Город в чайнике",
+          "title": "Город в чайнике",
+          "rendering": "diorama",
+          "src": "assets/photo-04-e.webp",
+          "width": 1200,
+          "height": 900,
+          "full": "assets/photo-04-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-04-a.webp",
@@ -213,6 +333,36 @@
         "full": "assets/photo-05-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Шёлковый путь",
+          "title": "Шёлковый путь",
+          "rendering": "cinema",
+          "src": "assets/photo-05-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Гонка морских шаров",
+          "title": "Гонка морских шаров",
+          "rendering": "animation",
+          "src": "assets/photo-05-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Клубничная экспедиция",
+          "title": "Клубничная экспедиция",
+          "rendering": "diorama",
+          "src": "assets/photo-05-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -252,6 +402,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Ночь в экспрессе",
+          "title": "Ночь в экспрессе",
+          "rendering": "cinema",
+          "src": "assets/photo-06-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Библиотека в облаках",
+          "title": "Библиотека в облаках",
+          "rendering": "animation",
+          "src": "assets/photo-06-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Пекарня в круассане",
+          "title": "Пекарня в круассане",
+          "rendering": "diorama",
+          "src": "assets/photo-06-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-06-a.webp",
@@ -281,6 +461,36 @@
         "full": "assets/photo-07-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Небо Возрождения",
+          "title": "Небо Возрождения",
+          "rendering": "cinema",
+          "src": "assets/photo-07-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Праздник воздушных островов",
+          "title": "Праздник воздушных островов",
+          "rendering": "animation",
+          "src": "assets/photo-07-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Сердце часовой башни",
+          "title": "Сердце часовой башни",
+          "rendering": "diorama",
+          "src": "assets/photo-07-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -312,6 +522,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Фонарики над рекой",
+          "title": "Фонарики над рекой",
+          "rendering": "cinema",
+          "src": "assets/photo-08-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Лесной полустанок",
+          "title": "Лесной полустанок",
+          "rendering": "animation",
+          "src": "assets/photo-08-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Маяк в бутылке",
+          "title": "Маяк в бутылке",
+          "rendering": "diorama",
+          "src": "assets/photo-08-e.webp",
+          "width": 900,
+          "height": 1200,
+          "full": "assets/photo-08-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-08-a.webp",
@@ -342,6 +582,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Ретробудущее",
+          "title": "Город будущего 1962",
+          "rendering": "cinema",
+          "src": "assets/photo-09-c.webp",
+          "width": 1200,
+          "height": 502,
+          "full": "assets/photo-09-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Парус лунной медузы",
+          "title": "Парус лунной медузы",
+          "rendering": "animation",
+          "src": "assets/photo-09-d.webp",
+          "width": 1200,
+          "height": 675,
+          "full": "assets/photo-09-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Большая лужа",
+          "title": "Большая лужа",
+          "rendering": "diorama",
+          "src": "assets/photo-09-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-09-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-09-a.webp",
@@ -371,6 +641,36 @@
         "full": "assets/photo-10-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Тайна пустынного храма",
+          "title": "Тайна пустынного храма",
+          "rendering": "cinema",
+          "src": "assets/photo-10-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Лапшичная на астероиде",
+          "title": "Лапшичная на астероиде",
+          "rendering": "animation",
+          "src": "assets/photo-10-d.webp",
+          "width": 1200,
+          "height": 675,
+          "full": "assets/photo-10-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Шоколадный трамвай",
+          "title": "Шоколадный трамвай",
+          "rendering": "diorama",
+          "src": "assets/photo-10-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -410,6 +710,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Палуба большого океана",
+          "title": "Палуба большого океана",
+          "rendering": "cinema",
+          "src": "assets/photo-11-c.webp",
+          "width": 1200,
+          "height": 675,
+          "full": "assets/photo-11-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Рынок под грибами",
+          "title": "Рынок под грибами",
+          "rendering": "animation",
+          "src": "assets/photo-11-d.webp",
+          "width": 960,
+          "height": 1200,
+          "full": "assets/photo-11-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Снежный шар",
+          "title": "Свидание в снежном шаре",
+          "rendering": "diorama",
+          "src": "assets/photo-11-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-11-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-11-a.webp",
@@ -439,6 +769,36 @@
         "full": "assets/photo-12-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Лето у маяка",
+          "title": "Лето у маяка",
+          "rendering": "cinema",
+          "src": "assets/photo-12-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Летающий замок",
+          "title": "Замок на скате",
+          "rendering": "animation",
+          "src": "assets/photo-12-d.webp",
+          "width": 1200,
+          "height": 600,
+          "full": "assets/photo-12-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Танец на пластинке",
+          "title": "Танец на пластинке",
+          "rendering": "diorama",
+          "src": "assets/photo-12-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -470,6 +830,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Манхэттен",
+          "title": "Пицца над Манхэттеном",
+          "rendering": "cinema",
+          "src": "assets/photo-13-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Орбитальная пиццерия",
+          "title": "Орбитальная пиццерия",
+          "rendering": "animation",
+          "src": "assets/photo-13-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Сырная луна",
+          "title": "Сырная луна",
+          "rendering": "diorama",
+          "src": "assets/photo-13-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-13-a.webp",
@@ -499,6 +889,36 @@
         "full": "assets/photo-14-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Воздух викторианцев",
+          "title": "Воздух викторианцев",
+          "rendering": "cinema",
+          "src": "assets/photo-14-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Секрет водопада",
+          "title": "Секрет водопада",
+          "rendering": "animation",
+          "src": "assets/photo-14-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Поезд в скрипке",
+          "title": "Поезд в скрипке",
+          "rendering": "diorama",
+          "src": "assets/photo-14-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -530,6 +950,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "За кулисами Парижа",
+          "title": "За кулисами Парижа",
+          "rendering": "cinema",
+          "src": "assets/photo-15-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Послание океана",
+          "title": "Послание океана",
+          "rendering": "animation",
+          "src": "assets/photo-15-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Дом в атласе",
+          "title": "Дом в атласе",
+          "rendering": "diorama",
+          "src": "assets/photo-15-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-15-a.webp",
@@ -559,6 +1009,36 @@
         "full": "assets/photo-16-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Полярное свидание",
+          "title": "Полярное свидание",
+          "rendering": "cinema",
+          "src": "assets/photo-16-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Оазис заводных странников",
+          "title": "Оазис заводных странников",
+          "rendering": "animation",
+          "src": "assets/photo-16-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Капсула в термосе",
+          "title": "Капсула в термосе",
+          "rendering": "diorama",
+          "src": "assets/photo-16-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -590,6 +1070,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Пустынный кинотеатр",
+          "title": "Кино посреди пустыни",
+          "rendering": "cinema",
+          "src": "assets/photo-17-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Небесные пираты",
+          "title": "Корабль облачных пиратов",
+          "rendering": "animation",
+          "src": "assets/photo-17-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Мост из шерсти",
+          "title": "Мост из шерсти",
+          "rendering": "diorama",
+          "src": "assets/photo-17-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-17-a.webp",
@@ -619,6 +1129,36 @@
         "full": "assets/photo-18-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Гавана танцует",
+          "title": "Гавана танцует",
+          "rendering": "cinema",
+          "src": "assets/photo-18-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Живые растения",
+          "title": "Лестница живых растений",
+          "rendering": "animation",
+          "src": "assets/photo-18-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Ночная карусель",
+          "title": "Ночная карусель",
+          "rendering": "diorama",
+          "src": "assets/photo-18-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -650,6 +1190,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Ледокол",
+          "title": "Письмо с ледокола",
+          "rendering": "cinema",
+          "src": "assets/photo-19-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Лунный лис",
+          "title": "Лунный лис",
+          "rendering": "animation",
+          "src": "assets/photo-19-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Внутри фотокамеры",
+          "title": "Внутри фотокамеры",
+          "rendering": "diorama",
+          "src": "assets/photo-19-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-19-a.webp",
@@ -679,6 +1249,36 @@
         "full": "assets/photo-20-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Тосканский сентябрь",
+          "title": "Тосканский сентябрь",
+          "rendering": "cinema",
+          "src": "assets/photo-20-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Коралловый дворец",
+          "title": "Дворец коралловых садов",
+          "rendering": "animation",
+          "src": "assets/photo-20-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Экспедиция в ванне",
+          "title": "Экспедиция в ванне",
+          "rendering": "diorama",
+          "src": "assets/photo-20-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -710,6 +1310,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Зимний сад",
+          "title": "Зимний сад 1905",
+          "rendering": "cinema",
+          "src": "assets/photo-21-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Поезд созвездий",
+          "title": "Поезд созвездий",
+          "rendering": "animation",
+          "src": "assets/photo-21-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Оригами-пеликан",
+          "title": "Оригами-пеликан",
+          "rendering": "diorama",
+          "src": "assets/photo-21-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-21-a.webp",
@@ -739,6 +1369,36 @@
         "full": "assets/photo-22-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Ретромотель",
+          "title": "Последний мотель",
+          "rendering": "cinema",
+          "src": "assets/photo-22-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Огненный остров",
+          "title": "Остров огненных цветов",
+          "rendering": "animation",
+          "src": "assets/photo-22-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Музыкальная шкатулка",
+          "title": "Музыкальная шкатулка",
+          "rendering": "diorama",
+          "src": "assets/photo-22-e.webp",
+          "width": 960,
+          "height": 1200,
+          "full": "assets/photo-22-e-full.webp"
+        },
         {
           "id": "a",
           "label": "Кино",
@@ -770,6 +1430,36 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Исландия",
+          "title": "Ночь на чёрном пляже",
+          "rendering": "cinema",
+          "src": "assets/photo-23-c.webp",
+          "width": 1200,
+          "height": 675,
+          "full": "assets/photo-23-c-full.webp"
+        },
+        {
+          "id": "d",
+          "label": "Акварельный город",
+          "title": "Город акварельных рек",
+          "rendering": "animation",
+          "src": "assets/photo-23-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-d-full.webp"
+        },
+        {
+          "id": "e",
+          "label": "Шахматный побег",
+          "title": "Побег с шахматной доски",
+          "rendering": "diorama",
+          "src": "assets/photo-23-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-e-full.webp"
+        },
+        {
           "id": "a",
           "label": "Кино",
           "src": "assets/photo-23-a.webp",
@@ -790,8 +1480,8 @@
   ],
   "counts": {
     "originals": 23,
-    "generated": 48,
+    "generated": 117,
     "groups": 8,
-    "totalImages": 71
+    "totalImages": 140
   }
 }

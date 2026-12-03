@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f4eee4">
-  <meta name="description" content="Маленький мир для двоих. Наши фотографии, истории и немного волшебства.">
-  <title>наше. — маленький мир для двоих</title>
+  <meta name="description" content="Наши фотографии и другие миры. Маленькая история про нас двоих.">
+  <title>наше. — мы с тобой</title>
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" type="module"></script>
 </head>
@@ -20,36 +20,44 @@
   </defs></svg>
   <header class="site-nav">
     <a class="wordmark" href="#top" aria-label="наше. — в начало">наше<span>.</span></a>
-    <nav class="nav-links" aria-label="Разделы альбома"><a href="#moments">Моменты</a><a href="#little-things">Между делом</a></nav>
+    <nav class="nav-links" aria-label="Разделы альбома"><a href="#moments">Моменты</a><a href="#little-things">Три серии</a></nav>
     <button class="random-button" id="random-moment" type="button"><svg class="icon" aria-hidden="true"><use href="#shuffle"/></svg><span>Случайный кадр</span></button>
   </header>
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="tiny-spark" aria-hidden="true">✳</span> собрано вдвоём</p>
-        <h1 id="hero-title">Ты, я<br><em>и всё</em><br>между<span class="title-dot">.</span></h1>
-        <p class="hero-line">Самое любимое — просто быть рядом.</p>
-        <a class="primary-link" href="#moments">Листать наши истории<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <div class="hero-heading">
+        <h1 id="hero-title">Мы с <em>тобой.</em></h1>
+        <a class="hero-index" href="#moments">Наши истории<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
-      <div class="hero-scene" aria-label="Несколько наших моментов">
-        <span class="hero-orbit" aria-hidden="true"></span>
-        <button class="hero-print hero-print--back" data-open-photo="photo-07" data-open-version="original" aria-label="Открыть нашу прогулку среди цветов" type="button"><span class="tape tape--one" aria-hidden="true"></span><img id="hero-small" width="320" height="427" alt="Мы среди осенних цветов"><span class="print-note">та самая осень</span></button>
-        <button class="hero-print hero-print--main" data-open-photo="photo-20" data-open-version="original" aria-label="Открыть наш вечер в городе" type="button"><span class="tape tape--two" aria-hidden="true"></span><img id="hero-main" width="360" height="480" alt="Мы вдвоём на вечерней улице" fetchpriority="high"><span class="print-note">здесь хорошо. с тобой.</span></button>
-        <button class="hero-print hero-print--small" data-open-photo="photo-05" data-open-version="b" aria-label="Открыть наш фетровый выпускной" type="button"><img id="hero-side" width="260" height="195" alt="Наш выпускной в мире фетра"><span class="print-note">мы в другой вселенной</span></button>
-        <div class="hero-doodle" aria-hidden="true"><svg viewBox="0 0 110 110"><path d="M54 86C-7 46 23 8 54 39 83 4 123 44 54 86Z"/><path d="m83 10 5-8m10 20 10-2M17 80l-10 5"/></svg></div>
+      <div class="hero-cinema">
+        <button id="hero-open" class="hero-open" data-open-photo="photo-01" data-open-version="c" aria-label="Открыть Венецианский рассвет" type="button">
+          <img id="hero-main" src="./assets/photo-01-c.webp" width="1200" height="800" alt="Венецианский рассвет" fetchpriority="high" decoding="async">
+          <span class="hero-scene-caption"><span id="hero-world-title">Венецианский рассвет</span><span class="hero-expand" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span></span>
+        </button>
+        <div class="world-switcher"><p class="world-hint">Выбрать мир</p><div id="hero-worlds" class="hero-worlds" role="group" aria-label="Выбрать мир для обложки"></div></div>
+        <p id="hero-world-status" class="visually-hidden" role="status" aria-live="polite"></p>
       </div>
     </section>
-    <div class="page-seam" aria-hidden="true"><span>маленький мир для двоих</span><svg viewBox="0 0 38 26"><path d="M19 22C-1 9 7-2 19 7 30-2 40 9 19 22Z"/></svg><span>продолжение следует</span></div>
     <section id="moments" class="moments-section" aria-labelledby="moments-title">
-      <div class="section-heading"><h2 id="moments-title">Наши маленькие<br><em>истории.</em></h2><div class="section-aside"><span><span id="photo-total">23</span> кадра · <span id="group-total">8</span> историй</span><button id="view-all" class="text-button" type="button">Все кадры<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
+      <div class="section-heading"><h2 id="moments-title">Близкие <em>моменты.</em></h2><div class="section-aside"><span><span id="photo-total">23</span> кадра · <span id="group-total">8</span> историй</span><button id="view-all" class="text-button" type="button">Все кадры<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
       <nav id="chapter-filter" class="chapter-filters" aria-label="Выбрать историю"></nav>
       <div id="site-status" class="site-status" role="status" aria-live="polite"></div><button id="retry-load" type="button" hidden>Попробовать ещё раз</button>
       <div id="chapter-grid" class="chapter-grid" aria-live="polite"></div>
     </section>
-    <section class="little-section" id="little-things" aria-labelledby="little-title"><div class="little-heading"><span class="scribble-star" aria-hidden="true">✳</span><h2 id="little-title">А ещё —<br><em>просто между делом.</em></h2><p>Без повода. Зато вместе.</p></div><div id="little-strip" class="little-strip" aria-label="Маленькие моменты"></div></section>
-    <section class="closing-note"><svg class="closing-heart" aria-hidden="true"><use href="#heart"/></svg><p>Как хорошо,<br>что есть <em>мы.</em></p><a href="#top" aria-label="Вернуться в начало">Ещё раз с начала ↑</a></section>
+    <section class="little-section series-section" id="little-things" aria-labelledby="little-title">
+      <div class="little-heading">
+        <h2 id="little-title">В других <em>мирах.</em></h2>
+        <div id="series-picker" class="series-picker" role="group" aria-label="Художественная серия"></div>
+      </div>
+      <div id="little-strip" class="little-strip" aria-label="Кадры выбранной серии"></div>
+      <div class="series-paging">
+        <span id="series-count" role="status"></span>
+        <button id="series-prev" type="button" aria-label="Прокрутить серию назад">←</button>
+        <button id="series-next" type="button" aria-label="Прокрутить серию дальше">→</button>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><a href="#top" class="wordmark">наше<span>.</span></a><span>сохраним это.</span><span class="footer-count"><span id="version-total">48</span> других вселенных</span></footer>
+  <footer class="site-footer"><a href="#top" class="wordmark">наше<span>.</span></a><span class="footer-count"><span id="version-total">117</span> других миров</span><a href="#top" class="back-to-top" aria-label="Вернуться в начало">Наверх ↑</a></footer>
   <dialog id="photo-viewer" class="photo-viewer" closedby="any" aria-labelledby="viewer-title">
     <div class="viewer-shell">
       <header class="viewer-header"><div><h2 id="viewer-title"></h2><span id="viewer-count" class="viewer-count"></span></div><div class="viewer-tools"><button id="viewer-favorite" class="icon-button" type="button" aria-label="Сохранить в любимое" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#heart"/></svg></button><a id="viewer-download" class="icon-button" download aria-label="Скачать изображение"><svg class="icon" aria-hidden="true"><use href="#download"/></svg></a><button id="viewer-close" class="icon-button" type="button" aria-label="Закрыть просмотр"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div></header>
