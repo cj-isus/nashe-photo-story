@@ -359,16 +359,6 @@
           "full": "assets/photo-02-c-full.webp"
         },
         {
-          "id": "d",
-          "label": "Поезд под океаном",
-          "title": "Поезд под океаном",
-          "rendering": "animation",
-          "src": "assets/photo-02-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-02-d-full.webp"
-        },
-        {
           "id": "e",
           "label": "Бумажный лунный театр",
           "title": "Бумажный лунный театр",
@@ -394,6 +384,9 @@
           "height": 1200,
           "full": "assets/photo-02-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -419,16 +412,6 @@
           "full": "assets/photo-03-c-full.webp"
         },
         {
-          "id": "d",
-          "label": "Город на ките",
-          "title": "Город на ките",
-          "rendering": "animation",
-          "src": "assets/photo-03-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-03-d-full.webp"
-        },
-        {
           "id": "e",
           "label": "Черепашья оранжерея",
           "title": "Черепашья оранжерея",
@@ -445,15 +428,11 @@
           "width": 800,
           "height": 1200,
           "full": "assets/photo-03-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-03-b.webp",
-          "width": 800,
-          "height": 1200,
-          "full": "assets/photo-03-b-full.webp"
         }
+      ],
+      "retouching": [
+        "b",
+        "d"
       ]
     },
     {
@@ -567,14 +546,6 @@
           "full": "assets/photo-05-a-full.webp"
         },
         {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-05-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-05-b-full.webp"
-        },
-        {
           "id": "extra1",
           "label": "Ещё версия",
           "src": "assets/photo-05-extra1.webp",
@@ -582,6 +553,9 @@
           "height": 900,
           "full": "assets/photo-05-extra1-full.webp"
         }
+      ],
+      "retouching": [
+        "b"
       ]
     },
     {
@@ -605,16 +579,6 @@
           "width": 1200,
           "height": 800,
           "full": "assets/photo-06-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Библиотека в облаках",
-          "title": "Библиотека в облаках",
-          "rendering": "animation",
-          "src": "assets/photo-06-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-06-d-full.webp"
         },
         {
           "id": "e",
@@ -642,6 +606,9 @@
           "height": 1200,
           "full": "assets/photo-06-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -975,16 +942,6 @@
           "full": "assets/photo-12-c-full.webp"
         },
         {
-          "id": "d",
-          "label": "Летающий замок",
-          "title": "Замок на скате",
-          "rendering": "animation",
-          "src": "assets/photo-12-d.webp",
-          "width": 1200,
-          "height": 600,
-          "full": "assets/photo-12-d-full.webp"
-        },
-        {
           "id": "e",
           "label": "Танец на пластинке",
           "title": "Танец на пластинке",
@@ -1010,6 +967,9 @@
           "height": 900,
           "full": "assets/photo-12-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -1095,16 +1055,6 @@
           "full": "assets/photo-14-c-full.webp"
         },
         {
-          "id": "d",
-          "label": "Секрет водопада",
-          "title": "Секрет водопада",
-          "rendering": "animation",
-          "src": "assets/photo-14-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-14-d-full.webp"
-        },
-        {
           "id": "e",
           "label": "Поезд в скрипке",
           "title": "Поезд в скрипке",
@@ -1130,6 +1080,9 @@
           "height": 900,
           "full": "assets/photo-14-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -1335,16 +1288,6 @@
           "full": "assets/photo-18-c-full.webp"
         },
         {
-          "id": "d",
-          "label": "Живые растения",
-          "title": "Лестница живых растений",
-          "rendering": "animation",
-          "src": "assets/photo-18-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-18-d-full.webp"
-        },
-        {
           "id": "e",
           "label": "Ночная карусель",
           "title": "Ночная карусель",
@@ -1370,6 +1313,9 @@
           "height": 900,
           "full": "assets/photo-18-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -1455,16 +1401,6 @@
           "full": "assets/photo-20-c-full.webp"
         },
         {
-          "id": "d",
-          "label": "Коралловый дворец",
-          "title": "Дворец коралловых садов",
-          "rendering": "animation",
-          "src": "assets/photo-20-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-20-d-full.webp"
-        },
-        {
           "id": "e",
           "label": "Экспедиция в ванне",
           "title": "Экспедиция в ванне",
@@ -1490,6 +1426,9 @@
           "height": 1200,
           "full": "assets/photo-20-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -1513,16 +1452,6 @@
           "width": 1200,
           "height": 800,
           "full": "assets/photo-21-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Поезд созвездий",
-          "title": "Поезд созвездий",
-          "rendering": "animation",
-          "src": "assets/photo-21-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-21-d-full.webp"
         },
         {
           "id": "e",
@@ -1550,6 +1479,9 @@
           "height": 1200,
           "full": "assets/photo-21-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -1573,16 +1505,6 @@
           "width": 1200,
           "height": 800,
           "full": "assets/photo-22-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Огненный остров",
-          "title": "Остров огненных цветов",
-          "rendering": "animation",
-          "src": "assets/photo-22-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-22-d-full.webp"
         },
         {
           "id": "e",
@@ -1610,6 +1532,9 @@
           "height": 1200,
           "full": "assets/photo-22-b-full.webp"
         }
+      ],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -2047,17 +1972,9 @@
         "height": 900,
         "full": "assets/photo-52-original-full.webp"
       },
-      "variants": [
-        {
-          "id": "d",
-          "label": "Шёлковый воздушный змей",
-          "title": "Шёлковый воздушный змей",
-          "rendering": "animation",
-          "src": "assets/photo-52-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-52-d-full.webp"
-        }
+      "variants": [],
+      "retouching": [
+        "d"
       ]
     },
     {
@@ -3038,8 +2955,8 @@
   ],
   "counts": {
     "originals": 127,
-    "generated": 118,
+    "generated": 106,
     "groups": 21,
-    "totalImages": 245
+    "totalImages": 233
   }
 }

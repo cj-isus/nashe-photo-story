@@ -653,6 +653,9 @@
       const requestedScene = query.get('scene') || 'original';
       if (requestedPhoto && allVersions(requestedPhoto).some((version) => version.id === requestedScene)) {
         openViewer(requestedPhoto.id, requestedScene, null, byId('hero-open'));
+      } else if (requestedPhoto?.retouching?.includes(requestedScene)) {
+        openViewer(requestedPhoto.id, 'original', null, byId('hero-open'));
+        ui.count.textContent += ' · Сцена на переделке. Открыт оригинал.';
       }
     } catch (error) {
       report(location.protocol === 'file:' ? 'Откройте сайт по локальной ссылке, чтобы загрузить фотографии.' : 'Фотографии пока не загрузились. Попробуем ещё раз?');
