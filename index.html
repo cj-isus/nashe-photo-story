@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f4eee4">
+  <meta name="theme-color" content="#f7efe4">
   <meta name="description" content="Наши фотографии и другие миры. Маленькая история про нас двоих.">
   <title>наше. — мы с тобой</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" type="module"></script>
+  <link rel="stylesheet" href="./styles.css?v=album-spread-1">
+  <script src="./app.js?v=album-spread-1" type="module"></script>
 </head>
 <body>
   <a class="skip-link" href="#moments">К фотографиям</a>
@@ -21,25 +21,31 @@
   <header class="site-nav">
     <a class="wordmark" href="#top" aria-label="наше. — в начало">наше<span>.</span></a>
     <nav class="nav-links" aria-label="Разделы альбома"><a href="#moments">Моменты</a><a href="#little-things">Три серии</a></nav>
-    <button class="random-button" id="random-moment" type="button"><svg class="icon" aria-hidden="true"><use href="#shuffle"/></svg><span>Случайный кадр</span></button>
+    <button class="random-button" id="random-moment" type="button" aria-label="Случайный кадр"><svg class="icon" aria-hidden="true"><use href="#shuffle"/></svg><span>Случайный кадр</span></button>
   </header>
   <main id="top" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-heading">
-        <h1 id="hero-title">Мы с <em>тобой.</em></h1>
-        <a class="hero-index" href="#moments">Наши истории<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <div class="hero-cinema">
+      <div class="album-book">
+        <div class="hero-heading">
+          <h1 id="hero-title">Мы с <em>тобой.</em></h1>
+          <button class="original-print" data-open-photo="photo-01" data-open-version="original" type="button" aria-label="Открыть оригинал обложки">
+            <img src="./assets/photo-01-original.webp" alt="" width="697" height="1046" decoding="async">
+            <span>Оригинал <svg class="icon" aria-hidden="true"><use href="#heart"/></svg></span>
+          </button>
+          <a class="hero-index" href="#moments">Наши истории <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="hero-cinema">
         <button id="hero-open" class="hero-open" data-open-photo="photo-01" data-open-version="c" aria-label="Открыть Венецианский рассвет" type="button">
           <img id="hero-main" src="./assets/photo-01-c.webp" width="1200" height="800" alt="Венецианский рассвет" fetchpriority="high" decoding="async">
           <span class="hero-scene-caption"><span id="hero-world-title">Венецианский рассвет</span><span class="hero-expand" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span></span>
         </button>
-        <div class="world-switcher"><p class="world-hint">Выбрать мир</p><div id="hero-worlds" class="hero-worlds" role="group" aria-label="Выбрать мир для обложки"></div></div>
+        <div class="world-switcher"><div id="hero-worlds" class="hero-worlds" role="group" aria-label="Выбрать мир для обложки"></div></div>
         <p id="hero-world-status" class="visually-hidden" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </section>
     <section id="moments" class="moments-section" aria-labelledby="moments-title">
-      <div class="section-heading"><h2 id="moments-title">Близкие <em>моменты.</em></h2><div class="section-aside"><span><span id="photo-total">23</span> кадра · <span id="group-total">8</span> историй</span><button id="view-all" class="text-button" type="button">Все кадры<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
+      <div class="section-heading"><h2 id="moments-title">Близкие <em>моменты.</em></h2><div class="section-aside"><span id="album-counts"></span><button id="view-all" class="text-button" type="button">Все кадры<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
       <nav id="chapter-filter" class="chapter-filters" aria-label="Выбрать историю"></nav>
       <div id="site-status" class="site-status" role="status" aria-live="polite"></div><button id="retry-load" type="button" hidden>Попробовать ещё раз</button>
       <div id="chapter-grid" class="chapter-grid" aria-live="polite"></div>
@@ -60,8 +66,8 @@
   <footer class="site-footer"><a href="#top" class="wordmark">наше<span>.</span></a><span class="footer-count"><span id="version-total">117</span> других миров</span><a href="#top" class="back-to-top" aria-label="Вернуться в начало">Наверх ↑</a></footer>
   <dialog id="photo-viewer" class="photo-viewer" closedby="any" aria-labelledby="viewer-title">
     <div class="viewer-shell">
-      <header class="viewer-header"><div><h2 id="viewer-title"></h2><span id="viewer-count" class="viewer-count"></span></div><div class="viewer-tools"><button id="viewer-favorite" class="icon-button" type="button" aria-label="Сохранить в любимое" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#heart"/></svg></button><a id="viewer-download" class="icon-button" download aria-label="Скачать изображение"><svg class="icon" aria-hidden="true"><use href="#download"/></svg></a><button id="viewer-close" class="icon-button" type="button" aria-label="Закрыть просмотр"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div></header>
-      <div class="viewer-media"><button id="viewer-prev" type="button" class="viewer-step viewer-step--prev" aria-label="Предыдущий кадр"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button><img id="viewer-image" alt="" decoding="async"><button id="viewer-next" type="button" class="viewer-step viewer-step--next" aria-label="Следующий кадр"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button><p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p></div>
+      <header class="viewer-header"><div><h2 id="viewer-title"></h2><span id="viewer-count" class="viewer-count"></span></div><div class="viewer-tools"><button id="viewer-compare" type="button" class="compare-toggle" aria-pressed="false" aria-controls="viewer-original" aria-label="Сравнить с оригиналом" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="1.5"/><path d="M12 5v14"/></svg><span>Рядом</span></button><button id="viewer-favorite" class="icon-button" type="button" aria-label="Сохранить в любимое" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#heart"/></svg></button><a id="viewer-download" class="icon-button" download aria-label="Скачать изображение"><svg class="icon" aria-hidden="true"><use href="#download"/></svg></a><button id="viewer-close" class="icon-button" type="button" aria-label="Закрыть просмотр"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div></header>
+      <div class="viewer-media"><button id="viewer-prev" type="button" class="viewer-step viewer-step--prev" aria-label="Предыдущий кадр"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button><figure id="viewer-original" class="compare-original" hidden><img id="compare-image" alt="Оригинал" decoding="async"><figcaption>Оригинал</figcaption><span class="compare-error" role="status"></span></figure><img id="viewer-image" alt="" decoding="async"><button id="viewer-next" type="button" class="viewer-step viewer-step--next" aria-label="Следующий кадр"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button><p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p></div>
       <nav id="viewer-variants" class="variant-controls" aria-label="Версии фотографии"></nav>
       <div id="viewer-thumbs" class="viewer-thumbs" aria-label="Кадры этой истории"></div>
     </div>

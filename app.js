@@ -10,12 +10,14 @@
     variants: byId('viewer-variants'), thumbs: byId('viewer-thumbs'),
     previous: byId('viewer-prev'), next: byId('viewer-next'), close: byId('viewer-close'),
     download: byId('viewer-download'), favorite: byId('viewer-favorite'),
-    viewerStatus: byId('viewer-status'),
+    viewerStatus: byId('viewer-status'), compare: byId('viewer-compare'),
+    originalFrame: byId('viewer-original'), originalImage: byId('compare-image'),
   };
   const state = {
     catalog: null, photos: new Map(), groups: new Map(), filter: 'all',
     sequence: [], index: 0, version: 'original', scope: 'all', opener: null,
     previousOverflow: '', loading: false, favorites: new Set(), heroPhotoId: null, heroVersion: null,
+    compare: false,
   };
   const favoriteStorageKey = 'our-little-album:favorites:v1';
   let diagnostics = Object.freeze({ loaded: false, selected: null });
@@ -136,24 +138,28 @@
       hit.type = 'button';
       hit.className = 'chapter-hit';
       hit.dataset.openGroup = group.id;
-      const selections = groupSelections(group);
-      hit.dataset.openPhoto = selections[0].photo.id;
-      hit.dataset.openVersion = selections[0].version.id || 'original';
+      const [scene] = groupSelections(group);
+      const cover = scene.photo;
+      hit.dataset.openPhoto = cover.id;
+      hit.dataset.openVersion = 'original';
       hit.setAttribute('aria-label', `${group.title}, ${group.photoIds.length} ${frameWord(group.photoIds.length)}. Открыть`);
       const collage = document.createElement('span');
       collage.className = 'chapter-collage';
-      const positions = ['main', 'back', 'peek'];
-      selections.forEach(({ photo, version }, position) => {
+      const prints = [['main', cover.original]];
+      if (scene.version !== cover.original) prints.push(['back', scene.version]);
+      prints.forEach(([position, version]) => {
         const frame = document.createElement('span');
-        frame.className = `chapter-photo chapter-photo--${positions[position]}`;
-        const image = createImage(photo, version);
+        frame.className = `chapter-photo chapter-photo--${position}`;
+        const image = createImage(cover, version);
         image.alt = '';
         frame.append(image);
         collage.append(frame);
       });
-      const caption = document.createElement('div');
+      const heading = document.createElement('h3');
+      heading.className = 'chapter-heading';
+      const caption = document.createElement('span');
       caption.className = 'chapter-caption';
-      const title = document.createElement('h3');
+      const title = document.createElement('span');
       title.className = 'chapter-title';
       title.textContent = group.title;
       const count = document.createElement('span');
@@ -164,8 +170,9 @@
       arrow.setAttribute('aria-hidden', 'true');
       arrow.textContent = '↗';
       caption.append(title, count, arrow);
-      hit.append(collage);
-      article.append(hit, caption);
+      hit.append(collage, caption);
+      heading.append(hit);
+      article.append(heading);
       fragment.append(article);
     });
     ui.grid.replaceChildren(fragment);
@@ -377,11 +384,29 @@
     ui.favorite.classList.toggle('is-favorite', active);
   }
 
+  function renderComparison(photo) {
+    const available = state.version !== 'original';
+    if (!available) state.compare = false;
+    ui.compare.hidden = !available;
+    ui.compare.setAttribute('aria-pressed', String(state.compare));
+    ui.originalFrame.hidden = !state.compare;
+    ui.dialog.classList.toggle('is-comparing', state.compare);
+    if (!state.compare) return;
+    const source = photo.original.full || photo.original.src;
+    if (ui.originalImage.getAttribute('src') === source) return;
+    const error = ui.originalFrame.querySelector('.compare-error');
+    error.textContent = '';
+    ui.originalImage.onerror = () => { error.textContent = 'Не удалось загрузить оригинал'; };
+    ui.originalImage.alt = `Оригинал — ${state.groups.get(photo.groupId)?.title || 'Наш момент'}`;
+    ui.originalImage.src = source;
+  }
+
   function renderViewer() {
     const photo = selectedPhoto();
     if (!photo) return;
     const version = selectedVersion(photo);
     state.version = version.id;
+    renderComparison(photo);
     if (ui.title) ui.title.textContent = state.scope === 'all' ? 'Наши моменты' : state.groups.get(photo.groupId)?.title || 'Мы';
     if (ui.count) ui.count.textContent = `${state.index + 1} / ${state.sequence.length}`;
     renderVariantControls(photo);
@@ -428,11 +453,16 @@
     if (!state.catalog || !ui.dialog) return;
     const photo = state.photos.get(photoId) || state.catalog.photos[0];
     const group = state.groups.get(scope || photo.groupId);
-    state.scope = scope === 'all' ? 'all' : group?.id || 'all';
-    state.sequence = state.scope === 'all' ? state.catalog.photos.map((item) => item.id) : [...group.photoIds];
+    state.scope = scope === 'series' || scope === 'all' ? scope : group?.id || 'all';
+    if (state.scope === 'series') {
+      state.sequence = state.catalog.photos.filter((item) => item.variants.some((v) => v.id === versionId)).map((item) => item.id);
+    } else {
+      state.sequence = state.scope === 'all' ? state.catalog.photos.map((item) => item.id) : [...group.photoIds];
+    }
     state.index = Math.max(0, state.sequence.indexOf(photo.id));
     state.version = versionId;
     const alreadyOpen = ui.dialog.open;
+    if (!alreadyOpen) state.compare = false;
     if (!alreadyOpen) state.opener = opener instanceof HTMLElement ? opener : null;
     renderViewer();
     if (!alreadyOpen) {
@@ -452,6 +482,10 @@
   }
 
   function bindInteractions() {
+    ui.compare.addEventListener('click', () => {
+      state.compare = !state.compare;
+      renderComparison(selectedPhoto());
+    });
     byId('hero-worlds')?.addEventListener('click', (event) => {
       const button = event.target.closest('[data-world-version]');
       if (button) selectHeroWorld(button.dataset.worldVersion, true);
@@ -477,7 +511,7 @@
         return;
       }
       const photoButton = target.closest('[data-open-photo]');
-      if (photoButton) openViewer(photoButton.dataset.openPhoto, photoButton.dataset.openVersion || 'original', ui.strip?.contains(photoButton) ? 'all' : null, photoButton);
+      if (photoButton) openViewer(photoButton.dataset.openPhoto, photoButton.dataset.openVersion || 'original', ui.strip?.contains(photoButton) ? 'series' : null, photoButton);
     });
 
     ui.filters?.addEventListener('click', (event) => {
@@ -552,21 +586,22 @@
 
     if (ui.image) {
       let swipe = null;
-      ui.image.draggable = false;
+      const surface = ui.image.closest('.viewer-media');
+      ui.image.draggable = ui.originalImage.draggable = false;
       // Let vertical gestures scroll naturally while horizontal gestures turn a page.
-      ui.image.style.touchAction = 'pan-y';
-      ui.image.addEventListener('pointerdown', (event) => {
-        if (event.pointerType === 'mouse' || !event.isPrimary) return;
+      surface.style.touchAction = 'pan-y';
+      surface.addEventListener('pointerdown', (event) => {
+        if (event.pointerType === 'mouse' || !event.isPrimary || !event.target.matches('img')) return;
         swipe = { id: event.pointerId, x: event.clientX, y: event.clientY };
       });
-      ui.image.addEventListener('pointerup', (event) => {
+      surface.addEventListener('pointerup', (event) => {
         if (!swipe || swipe.id !== event.pointerId) return;
         const deltaX = event.clientX - swipe.x;
         const deltaY = event.clientY - swipe.y;
         swipe = null;
         if (Math.abs(deltaX) >= 56 && Math.abs(deltaX) > Math.abs(deltaY) * 1.3) navigate(deltaX < 0 ? 1 : -1);
       });
-      ui.image.addEventListener('pointercancel', () => { swipe = null; });
+      surface.addEventListener('pointercancel', () => { swipe = null; });
       if (!ui.viewerStatus) {
         ui.viewerStatus = document.createElement('span');
         ui.viewerStatus.className = 'viewer-status';
@@ -610,8 +645,11 @@
       renderStrip();
       renderHeroWorlds();
       const generated = state.catalog.photos.reduce((total, photo) => total + photo.variants.length, 0);
-      [['photo-total', state.catalog.photos.length], ['version-total', generated], ['group-total', state.catalog.groups.length]]
-        .forEach(([id, count]) => { if (byId(id)) byId(id).textContent = String(count); });
+      const photos = state.catalog.photos.length;
+      const groups = state.catalog.groups.length;
+      const storyForms = { one: 'история', few: 'истории', many: 'историй', other: 'историй' };
+      byId('album-counts').textContent = `${photos} ${frameWord(photos)} · ${groups} ${storyForms[new Intl.PluralRules('ru').select(groups)]}`;
+      byId('version-total').textContent = String(generated);
       report('');
       document.documentElement.classList.add('album-ready');
       updateDiagnostics();
