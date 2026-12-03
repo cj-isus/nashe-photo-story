@@ -7,7 +7,8 @@
   <meta name="description" content="Наши фотографии и другие миры. Маленькая история про нас двоих.">
   <title>наше. — мы с тобой</title>
   <link rel="stylesheet" href="./styles.css?v=album-spread-2">
-  <script src="./app.js?v=portrait-review-1" type="module"></script>
+  <link rel="stylesheet" href="./album-motion.css?v=1">
+  <script src="./app.js?v=motion-1" type="module"></script>
 </head>
 <body>
   <a class="skip-link" href="#moments">К фотографиям</a>
@@ -36,34 +37,66 @@
         </div>
         <div class="hero-cinema">
         <button id="hero-open" class="hero-open" data-open-photo="photo-01" data-open-version="c" aria-label="Открыть Венецианский рассвет" type="button">
-          <img id="hero-main" src="./assets/photo-01-c.webp" width="1200" height="800" alt="Венецианский рассвет" fetchpriority="high" decoding="async">
+          <span class="hero-viewport"><span id="hero-slide-track" class="hero-slide-track">
+            <img id="hero-main" data-hero-version="c" src="./assets/photo-01-c.webp" width="1200" height="800" alt="Венецианский рассвет" fetchpriority="high" decoding="async">
+          </span></span>
           <span class="hero-scene-caption"><span id="hero-world-title">Венецианский рассвет</span><span class="hero-expand" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span></span>
         </button>
         <div class="world-switcher"><div id="hero-worlds" class="hero-worlds" role="group" aria-label="Выбрать мир для обложки"></div></div>
+        <div id="hero-dots"></div>
         <p id="hero-world-status" class="visually-hidden" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
     <section id="moments" class="moments-section" aria-labelledby="moments-title">
       <div class="section-heading"><h2 id="moments-title">Близкие <em>моменты.</em></h2><div class="section-aside"><span id="album-counts"></span><button id="view-all" class="text-button" type="button">Все кадры<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
-      <div class="chapter-index">
-        <button id="index-toggle" class="index-toggle" aria-expanded="false" aria-controls="chapter-filter" type="button" hidden>Оглавление <span aria-hidden="true">⌄</span></button>
-        <nav id="chapter-filter" class="chapter-filters" aria-label="Выбрать историю"></nav>
-      </div>
       <div id="site-status" class="site-status" role="status" aria-live="polite"></div><button id="retry-load" type="button" hidden>Попробовать ещё раз</button>
-      <div id="chapter-grid" class="chapter-grid" aria-live="polite"></div>
+      <div class="chapter-layout">
+        <div class="chapter-index-shell"><div id="chapter-index"></div><span class="chapter-index-label" aria-hidden="true">Оглавление</span></div>
+        <div class="chapter-content">
+          <div id="chapter-grid" class="chapter-grid" aria-live="polite"></div>
+          <div id="chapter-fan" class="chapter-fan" hidden></div>
+        </div>
+      </div>
     </section>
     <section class="little-section series-section" id="little-things" aria-labelledby="little-title">
       <div class="little-heading">
         <h2 id="little-title">В других <em>мирах.</em></h2>
-        <div id="series-picker" class="series-picker" role="group" aria-label="Художественная серия"></div>
+        <div class="series-controls">
+          <div id="series-picker" class="series-picker" role="group" aria-label="Художественная серия"></div>
+          <button id="series-view" class="series-view" type="button" aria-pressed="false" aria-controls="little-strip series-grid">Сетка</button>
+        </div>
       </div>
       <div id="little-strip" class="little-strip" aria-label="Кадры выбранной серии"></div>
+      <div id="series-grid" aria-label="Кадры выбранной серии" hidden></div>
       <div class="series-paging">
         <span id="series-count" role="status"></span>
         <button id="series-prev" type="button" aria-label="Прокрутить серию назад">←</button>
         <button id="series-next" type="button" aria-label="Прокрутить серию дальше">→</button>
       </div>
+    </section>
+    <section id="album-ticket" class="album-ticket" aria-labelledby="ticket-title" hidden>
+      <div class="album-ticket-text">
+        <h2 id="ticket-title">Случайное <em>воспоминание.</em></h2>
+      </div>
+      <div class="album-ticket-object">
+        <div class="album-ticket-stage">
+        <button id="memory-ticket" class="album-ticket-control" data-ticket-control type="button" aria-label="Перевернуть билет" aria-pressed="false">
+          <span class="album-ticket-face album-ticket-front" data-ticket-front aria-hidden="true">
+            <span class="album-ticket-monogram" data-ticket-layer=".25">наше.</span>
+            <span class="album-ticket-title" data-ticket-layer=".9">Билет на двоих</span>
+            <span class="album-ticket-hint" data-ticket-layer=".9">Перевернуть ↗</span>
+            <span class="album-ticket-glare" data-ticket-glare></span>
+          </span>
+          <span class="album-ticket-face album-ticket-back" data-ticket-back aria-hidden="true">
+            <img id="ticket-photo" alt="" loading="lazy" decoding="async">
+            <span id="ticket-scene" class="album-ticket-title"></span>
+          </span>
+        </button>
+        </div>
+        <button id="ticket-photo-open" class="text-button" type="button" hidden>Открыть снимок <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <p id="ticket-status" class="visually-hidden" role="status"></p>
     </section>
   </main>
   <footer class="site-footer"><a href="#top" class="wordmark">наше<span>.</span></a><span class="footer-count"><span id="version-total">106</span> других миров</span><a href="#top" class="back-to-top" aria-label="Вернуться в начало">Наверх ↑</a></footer>
