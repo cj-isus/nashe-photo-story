@@ -3,6 +3,7 @@ import { createLikeBurst } from './like-burst.js?v=1';
 import { mountMotionGrid } from './motion-grid.js?v=1';
 import { createPagination, createSidebar } from './motion-navigation.js?v=1';
 import { mountFanCards, mountParallaxTicket } from './motion-cards.js?v=1';
+import { mountSpotlights } from './spotlight.js?v=1';
 
 (() => {
   'use strict';
@@ -742,6 +743,7 @@ import { mountFanCards, mountParallaxTicket } from './motion-cards.js?v=1';
   }
 
   bindInteractions();
+  mountSpotlights();
   ui.retry?.addEventListener('click', loadCatalog);
   loadCatalog();
 })();
