@@ -564,6 +564,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Лето у маяка",
+          "title": "Лето у маяка",
+          "rendering": "cinema",
+          "src": "assets/photo-12-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "34e36611"
+        },
+        {
+          "id": "e",
+          "label": "Танец на пластинке",
+          "title": "Танец на пластинке",
+          "rendering": "diorama",
+          "src": "assets/photo-12-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "1ff661fd"
+        },
+        {
+          "id": "a",
+          "label": "Цвета октября",
+          "src": "assets/photo-12-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-a-full.webp",
+          "title": "Цвета октября",
+          "referenceId": "photo-129",
+          "revision": "3469d973"
+        },
+        {
+          "id": "b",
+          "label": "Золотая осень",
+          "src": "assets/photo-12-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-b-full.webp",
+          "title": "Золотая осень",
+          "referenceId": "photo-142",
+          "revision": "7f2efa5a"
+        },
+        {
           "id": "d",
           "label": "Летающий замок",
           "title": "Замок на скате",
@@ -575,12 +621,6 @@
           "referenceId": "photo-129",
           "revision": "07506ade"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -596,6 +636,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Воздух викторианцев",
+          "title": "Воздух викторианцев",
+          "rendering": "cinema",
+          "src": "assets/photo-14-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "5ae4eb04"
+        },
+        {
+          "id": "e",
+          "label": "Поезд в скрипке",
+          "title": "Поезд в скрипке",
+          "rendering": "diorama",
+          "src": "assets/photo-14-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "e46986cc"
+        },
+        {
+          "id": "a",
+          "label": "Под клёнами",
+          "src": "assets/photo-14-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-a-full.webp",
+          "title": "Под клёнами",
+          "referenceId": "photo-129",
+          "revision": "df6ada05"
+        },
+        {
+          "id": "b",
+          "label": "Осенний витраж",
+          "src": "assets/photo-14-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-b-full.webp",
+          "title": "Осенний витраж",
+          "referenceId": "photo-10",
+          "revision": "57b432ab"
+        },
+        {
           "id": "d",
           "label": "Секрет водопада",
           "title": "Секрет водопада",
@@ -607,12 +693,6 @@
           "referenceId": "photo-129",
           "revision": "cc43c66d"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -626,13 +706,65 @@
         "height": 900,
         "full": "assets/photo-15-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "За кулисами Парижа",
+          "title": "За кулисами Парижа",
+          "rendering": "cinema",
+          "src": "assets/photo-15-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-c-full.webp",
+          "referenceId": "photo-142",
+          "revision": "71dad2e1"
+        },
+        {
+          "id": "d",
+          "label": "Послание океана",
+          "title": "Послание океана",
+          "rendering": "animation",
+          "src": "assets/photo-15-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "8c8f2543"
+        },
+        {
+          "id": "e",
+          "label": "Дом в атласе",
+          "title": "Дом в атласе",
+          "rendering": "diorama",
+          "src": "assets/photo-15-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-e-full.webp",
+          "referenceId": "photo-10",
+          "revision": "f1a2da3f"
+        },
+        {
+          "id": "a",
+          "label": "Поцелуй в парке",
+          "src": "assets/photo-15-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-a-full.webp",
+          "title": "Поцелуй в парке",
+          "referenceId": "photo-10",
+          "revision": "cd3ade7c"
+        },
+        {
+          "id": "b",
+          "label": "Октябрьский вальс",
+          "src": "assets/photo-15-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-15-b-full.webp",
+          "title": "Октябрьский вальс",
+          "referenceId": "photo-129",
+          "revision": "f60bf566"
+        }
       ]
     },
     {
@@ -1611,10 +1743,18 @@
           "title": "Бумажное метро",
           "referenceId": "photo-10",
           "revision": "3eb416b3"
+        },
+        {
+          "id": "extra1",
+          "label": "Окна над рекой",
+          "src": "assets/photo-10-extra1.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-extra1-full.webp",
+          "title": "Окна над рекой",
+          "referenceId": "photo-10",
+          "revision": "3c9b3669"
         }
-      ],
-      "retouching": [
-        "extra1"
       ]
     },
     {
@@ -1628,13 +1768,65 @@
         "height": 900,
         "full": "assets/photo-11-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Палуба большого океана",
+          "title": "Палуба большого океана",
+          "rendering": "cinema",
+          "src": "assets/photo-11-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-11-c-full.webp",
+          "referenceId": "photo-142",
+          "revision": "9f7e4e72"
+        },
+        {
+          "id": "d",
+          "label": "Рынок под грибами",
+          "title": "Рынок под грибами",
+          "rendering": "animation",
+          "src": "assets/photo-11-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-11-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "76c03189"
+        },
+        {
+          "id": "e",
+          "label": "Свидание в снежном шаре",
+          "title": "Свидание в снежном шаре",
+          "rendering": "diorama",
+          "src": "assets/photo-11-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-11-e-full.webp",
+          "referenceId": "photo-10",
+          "revision": "2db264c6"
+        },
+        {
+          "id": "a",
+          "label": "На кольцевой",
+          "src": "assets/photo-11-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-11-a-full.webp",
+          "title": "На кольцевой",
+          "referenceId": "photo-10",
+          "revision": "2092ba38"
+        },
+        {
+          "id": "b",
+          "label": "Вагон в облаках",
+          "src": "assets/photo-11-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-11-b-full.webp",
+          "title": "Вагон в облаках",
+          "referenceId": "photo-129",
+          "revision": "b5672f58"
+        }
       ]
     },
     {
@@ -1869,13 +2061,65 @@
         "height": 1200,
         "full": "assets/photo-13-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Пицца над Манхэттеном",
+          "title": "Пицца над Манхэттеном",
+          "rendering": "cinema",
+          "src": "assets/photo-13-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-c-full.webp",
+          "referenceId": "photo-10",
+          "revision": "1e7dfcd5"
+        },
+        {
+          "id": "d",
+          "label": "Орбитальная пиццерия",
+          "title": "Орбитальная пиццерия",
+          "rendering": "animation",
+          "src": "assets/photo-13-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "7765a36f"
+        },
+        {
+          "id": "e",
+          "label": "Сырная луна",
+          "title": "Сырная луна",
+          "rendering": "diorama",
+          "src": "assets/photo-13-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-e-full.webp",
+          "referenceId": "photo-142",
+          "revision": "f896a336"
+        },
+        {
+          "id": "a",
+          "label": "Два кусочка",
+          "src": "assets/photo-13-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-a-full.webp",
+          "title": "Два кусочка",
+          "referenceId": "photo-142",
+          "revision": "fb19b9ab"
+        },
+        {
+          "id": "b",
+          "label": "Пицца в полночь",
+          "src": "assets/photo-13-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-13-b-full.webp",
+          "title": "Пицца в полночь",
+          "referenceId": "photo-129",
+          "revision": "723f17c1"
+        }
       ]
     },
     {
@@ -2828,8 +3072,8 @@
   ],
   "counts": {
     "originals": 133,
-    "generated": 58,
+    "generated": 82,
     "groups": 22,
-    "totalImages": 191
+    "totalImages": 215
   }
 }
