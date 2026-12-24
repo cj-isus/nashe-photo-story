@@ -1,6 +1,46 @@
 {
   "schemaVersion": 1,
+  "cover": [
+    {
+      "photo": "photo-129",
+      "title": "В свете гирлянд",
+      "position": "60% 19%"
+    },
+    {
+      "photo": "photo-141",
+      "title": "На мосту",
+      "position": "50% 52%"
+    },
+    {
+      "photo": "photo-14",
+      "title": "Золотая осень",
+      "position": "50% 43%"
+    },
+    {
+      "photo": "photo-138",
+      "title": "Ещё поцелуй",
+      "position": "58% 35%"
+    },
+    {
+      "photo": "photo-10",
+      "title": "По пути домой",
+      "position": "50% 40%"
+    }
+  ],
   "groups": [
+    {
+      "id": "winter-walk",
+      "title": "Зимний вечер",
+      "coverId": "photo-141",
+      "photoIds": [
+        "photo-129",
+        "photo-138",
+        "photo-140",
+        "photo-139",
+        "photo-142",
+        "photo-141"
+      ]
+    },
     {
       "id": "story-32",
       "title": "На закате",
@@ -21,9 +61,22 @@
       ]
     },
     {
+      "id": "autumn",
+      "title": "Осень рядом",
+      "coverId": "photo-18",
+      "photoIds": [
+        "photo-12",
+        "photo-14",
+        "photo-15",
+        "photo-16",
+        "photo-17",
+        "photo-18"
+      ]
+    },
+    {
       "id": "tribunes",
       "title": "Трибуны",
-      "coverId": "photo-03",
+      "coverId": "photo-01",
       "photoIds": [
         "photo-01",
         "photo-02",
@@ -114,19 +167,6 @@
         "photo-57",
         "photo-56",
         "photo-55"
-      ]
-    },
-    {
-      "id": "autumn",
-      "title": "Осень рядом",
-      "coverId": "photo-18",
-      "photoIds": [
-        "photo-12",
-        "photo-14",
-        "photo-15",
-        "photo-16",
-        "photo-17",
-        "photo-18"
       ]
     },
     {
@@ -278,1491 +318,132 @@
   ],
   "photos": [
     {
-      "id": "photo-01",
-      "groupId": "tribunes",
-      "width": 697,
-      "height": 1046,
+      "id": "photo-129",
+      "groupId": "winter-walk",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-01-original.webp",
-        "width": 697,
-        "height": 1046
+        "src": "assets/photo-129-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-129-original-full.webp"
       },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Венецианский рассвет",
-          "title": "Венецианский рассвет",
-          "rendering": "cinema",
-          "src": "assets/photo-01-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-01-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Почта на драконе",
-          "title": "Почта на драконе",
-          "rendering": "animation",
-          "src": "assets/photo-01-d.webp",
-          "width": 1200,
-          "height": 675,
-          "full": "assets/photo-01-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Кафе великанов",
-          "title": "Кафе великанов",
-          "rendering": "diorama",
-          "src": "assets/photo-01-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-01-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-01-a.webp",
-          "width": 800,
-          "height": 1200,
-          "full": "assets/photo-01-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-01-b.webp",
-          "width": 800,
-          "height": 1200,
-          "full": "assets/photo-01-b-full.webp"
-        }
-      ]
+      "variants": []
     },
     {
-      "id": "photo-02",
-      "groupId": "tribunes",
-      "width": 853,
-      "height": 1280,
+      "id": "photo-138",
+      "groupId": "winter-walk",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-02-original.webp",
-        "width": 800,
-        "height": 1200,
-        "full": "assets/photo-02-original-full.webp"
+        "src": "assets/photo-138-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-138-original-full.webp"
       },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Дело под дождём",
-          "title": "Дело под дождём",
-          "rendering": "cinema",
-          "src": "assets/photo-02-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-02-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Бумажный лунный театр",
-          "title": "Бумажный лунный театр",
-          "rendering": "diorama",
-          "src": "assets/photo-02-e.webp",
-          "width": 960,
-          "height": 1200,
-          "full": "assets/photo-02-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-02-a.webp",
-          "width": 800,
-          "height": 1200,
-          "full": "assets/photo-02-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-02-b.webp",
-          "width": 800,
-          "height": 1200,
-          "full": "assets/photo-02-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
+      "variants": []
     },
     {
-      "id": "photo-03",
-      "groupId": "tribunes",
-      "width": 853,
-      "height": 1280,
+      "id": "photo-140",
+      "groupId": "winter-walk",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-03-original.webp",
-        "width": 800,
-        "height": 1200,
-        "full": "assets/photo-03-original-full.webp"
+        "src": "assets/photo-140-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-140-original-full.webp"
       },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Лунная станция",
-          "title": "Лунная станция 1973",
-          "rendering": "cinema",
-          "src": "assets/photo-03-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-03-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Черепашья оранжерея",
-          "title": "Черепашья оранжерея",
-          "rendering": "diorama",
-          "src": "assets/photo-03-e.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-03-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-03-a.webp",
-          "width": 800,
-          "height": 1200,
-          "full": "assets/photo-03-a-full.webp"
-        }
-      ],
-      "retouching": [
-        "b",
-        "d"
-      ]
+      "variants": []
     },
     {
-      "id": "photo-04",
-      "groupId": "home",
+      "id": "photo-139",
+      "groupId": "winter-walk",
       "width": 1920,
       "height": 2560,
       "original": {
-        "src": "assets/photo-04-original.webp",
+        "src": "assets/photo-139-original.webp",
         "width": 900,
         "height": 1200,
-        "full": "assets/photo-04-original-full.webp"
+        "full": "assets/photo-139-original-full.webp"
       },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Ривьера на двоих",
-          "title": "Ривьера на двоих",
-          "rendering": "cinema",
-          "src": "assets/photo-04-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-04-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Дом, который гуляет",
-          "title": "Дом, который гуляет",
-          "rendering": "animation",
-          "src": "assets/photo-04-d.webp",
-          "width": 960,
-          "height": 1200,
-          "full": "assets/photo-04-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Город в чайнике",
-          "title": "Город в чайнике",
-          "rendering": "diorama",
-          "src": "assets/photo-04-e.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-04-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-04-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-04-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-04-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-04-b-full.webp"
-        }
-      ]
+      "variants": []
     },
     {
-      "id": "photo-05",
-      "groupId": "graduation",
-      "width": 1280,
-      "height": 960,
-      "original": {
-        "src": "assets/photo-05-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-05-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Шёлковый путь",
-          "title": "Шёлковый путь",
-          "rendering": "cinema",
-          "src": "assets/photo-05-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-05-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Гонка морских шаров",
-          "title": "Гонка морских шаров",
-          "rendering": "animation",
-          "src": "assets/photo-05-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-05-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Клубничная экспедиция",
-          "title": "Клубничная экспедиция",
-          "rendering": "diorama",
-          "src": "assets/photo-05-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-05-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-05-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-05-a-full.webp"
-        },
-        {
-          "id": "extra1",
-          "label": "Ещё версия",
-          "src": "assets/photo-05-extra1.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-05-extra1-full.webp"
-        }
-      ],
-      "retouching": [
-        "b"
-      ]
-    },
-    {
-      "id": "photo-06",
-      "groupId": "flowers",
-      "width": 960,
-      "height": 1280,
-      "original": {
-        "src": "assets/photo-06-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-06-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Ночь в экспрессе",
-          "title": "Ночь в экспрессе",
-          "rendering": "cinema",
-          "src": "assets/photo-06-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-06-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Пекарня в круассане",
-          "title": "Пекарня в круассане",
-          "rendering": "diorama",
-          "src": "assets/photo-06-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-06-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-06-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-06-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-06-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-06-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-07",
-      "groupId": "flowers",
-      "width": 960,
-      "height": 1280,
-      "original": {
-        "src": "assets/photo-07-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-07-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Небо Возрождения",
-          "title": "Небо Возрождения",
-          "rendering": "cinema",
-          "src": "assets/photo-07-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-07-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Праздник воздушных островов",
-          "title": "Праздник воздушных островов",
-          "rendering": "animation",
-          "src": "assets/photo-07-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-07-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Сердце часовой башни",
-          "title": "Сердце часовой башни",
-          "rendering": "diorama",
-          "src": "assets/photo-07-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-07-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-07-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-07-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-07-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-07-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-08",
-      "groupId": "flowers",
-      "width": 960,
-      "height": 1280,
-      "original": {
-        "src": "assets/photo-08-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-08-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Фонарики над рекой",
-          "title": "Фонарики над рекой",
-          "rendering": "cinema",
-          "src": "assets/photo-08-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-08-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Лесной полустанок",
-          "title": "Лесной полустанок",
-          "rendering": "animation",
-          "src": "assets/photo-08-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-08-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Маяк в бутылке",
-          "title": "Маяк в бутылке",
-          "rendering": "diorama",
-          "src": "assets/photo-08-e.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-08-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-08-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-08-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-08-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-08-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-09",
-      "groupId": "flowers",
-      "width": 960,
-      "height": 1280,
-      "original": {
-        "src": "assets/photo-09-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-09-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Ретробудущее",
-          "title": "Город будущего 1962",
-          "rendering": "cinema",
-          "src": "assets/photo-09-c.webp",
-          "width": 1200,
-          "height": 502,
-          "full": "assets/photo-09-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Парус лунной медузы",
-          "title": "Парус лунной медузы",
-          "rendering": "animation",
-          "src": "assets/photo-09-d.webp",
-          "width": 1200,
-          "height": 675,
-          "full": "assets/photo-09-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Большая лужа",
-          "title": "Большая лужа",
-          "rendering": "diorama",
-          "src": "assets/photo-09-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-09-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-09-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-09-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-09-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-09-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-10",
-      "groupId": "on-the-way",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-10-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-10-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Тайна пустынного храма",
-          "title": "Тайна пустынного храма",
-          "rendering": "cinema",
-          "src": "assets/photo-10-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-10-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Лапшичная на астероиде",
-          "title": "Лапшичная на астероиде",
-          "rendering": "animation",
-          "src": "assets/photo-10-d.webp",
-          "width": 1200,
-          "height": 675,
-          "full": "assets/photo-10-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Шоколадный трамвай",
-          "title": "Шоколадный трамвай",
-          "rendering": "diorama",
-          "src": "assets/photo-10-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-10-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-10-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-10-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-10-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-10-b-full.webp"
-        },
-        {
-          "id": "extra1",
-          "label": "Ещё версия",
-          "src": "assets/photo-10-extra1.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-10-extra1-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-11",
-      "groupId": "on-the-way",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-11-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-11-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Палуба большого океана",
-          "title": "Палуба большого океана",
-          "rendering": "cinema",
-          "src": "assets/photo-11-c.webp",
-          "width": 1200,
-          "height": 675,
-          "full": "assets/photo-11-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Рынок под грибами",
-          "title": "Рынок под грибами",
-          "rendering": "animation",
-          "src": "assets/photo-11-d.webp",
-          "width": 960,
-          "height": 1200,
-          "full": "assets/photo-11-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Снежный шар",
-          "title": "Свидание в снежном шаре",
-          "rendering": "diorama",
-          "src": "assets/photo-11-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-11-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-11-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-11-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-11-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-11-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-12",
-      "groupId": "autumn",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-12-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-12-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Лето у маяка",
-          "title": "Лето у маяка",
-          "rendering": "cinema",
-          "src": "assets/photo-12-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-12-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Танец на пластинке",
-          "title": "Танец на пластинке",
-          "rendering": "diorama",
-          "src": "assets/photo-12-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-12-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-12-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-12-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-12-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-12-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-13",
-      "groupId": "pizza",
+      "id": "photo-142",
+      "groupId": "winter-walk",
       "width": 1920,
       "height": 2560,
       "original": {
-        "src": "assets/photo-13-original.webp",
+        "src": "assets/photo-142-original.webp",
         "width": 900,
         "height": 1200,
-        "full": "assets/photo-13-original-full.webp"
+        "full": "assets/photo-142-original-full.webp"
       },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Манхэттен",
-          "title": "Пицца над Манхэттеном",
-          "rendering": "cinema",
-          "src": "assets/photo-13-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-13-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Орбитальная пиццерия",
-          "title": "Орбитальная пиццерия",
-          "rendering": "animation",
-          "src": "assets/photo-13-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-13-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Сырная луна",
-          "title": "Сырная луна",
-          "rendering": "diorama",
-          "src": "assets/photo-13-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-13-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-13-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-13-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-13-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-13-b-full.webp"
-        }
-      ]
+      "variants": []
     },
     {
-      "id": "photo-14",
-      "groupId": "autumn",
+      "id": "photo-141",
+      "groupId": "winter-walk",
       "width": 2560,
       "height": 1920,
       "original": {
-        "src": "assets/photo-14-original.webp",
+        "src": "assets/photo-141-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-14-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Воздух викторианцев",
-          "title": "Воздух викторианцев",
-          "rendering": "cinema",
-          "src": "assets/photo-14-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-14-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Поезд в скрипке",
-          "title": "Поезд в скрипке",
-          "rendering": "diorama",
-          "src": "assets/photo-14-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-14-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-14-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-14-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-14-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-14-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-15",
-      "groupId": "autumn",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-15-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-15-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "За кулисами Парижа",
-          "title": "За кулисами Парижа",
-          "rendering": "cinema",
-          "src": "assets/photo-15-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-15-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Послание океана",
-          "title": "Послание океана",
-          "rendering": "animation",
-          "src": "assets/photo-15-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-15-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Дом в атласе",
-          "title": "Дом в атласе",
-          "rendering": "diorama",
-          "src": "assets/photo-15-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-15-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-15-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-15-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-15-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-15-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-16",
-      "groupId": "autumn",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-16-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-16-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Полярное свидание",
-          "title": "Полярное свидание",
-          "rendering": "cinema",
-          "src": "assets/photo-16-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-16-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Оазис заводных странников",
-          "title": "Оазис заводных странников",
-          "rendering": "animation",
-          "src": "assets/photo-16-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-16-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Капсула в термосе",
-          "title": "Капсула в термосе",
-          "rendering": "diorama",
-          "src": "assets/photo-16-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-16-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-16-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-16-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-16-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-16-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-17",
-      "groupId": "autumn",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-17-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-17-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Пустынный кинотеатр",
-          "title": "Кино посреди пустыни",
-          "rendering": "cinema",
-          "src": "assets/photo-17-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-17-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Небесные пираты",
-          "title": "Корабль облачных пиратов",
-          "rendering": "animation",
-          "src": "assets/photo-17-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-17-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Мост из шерсти",
-          "title": "Мост из шерсти",
-          "rendering": "diorama",
-          "src": "assets/photo-17-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-17-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-17-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-17-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-17-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-17-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-18",
-      "groupId": "autumn",
-      "width": 2560,
-      "height": 1920,
-      "original": {
-        "src": "assets/photo-18-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-18-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Гавана танцует",
-          "title": "Гавана танцует",
-          "rendering": "cinema",
-          "src": "assets/photo-18-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-18-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Ночная карусель",
-          "title": "Ночная карусель",
-          "rendering": "diorama",
-          "src": "assets/photo-18-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-18-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-18-a.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-18-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-18-b.webp",
-          "width": 1200,
-          "height": 900,
-          "full": "assets/photo-18-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-19",
-      "groupId": "city-lights",
-      "width": 1922,
-      "height": 2560,
-      "original": {
-        "src": "assets/photo-19-original.webp",
-        "width": 901,
-        "height": 1200,
-        "full": "assets/photo-19-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Ледокол",
-          "title": "Письмо с ледокола",
-          "rendering": "cinema",
-          "src": "assets/photo-19-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-19-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Лунный лис",
-          "title": "Лунный лис",
-          "rendering": "animation",
-          "src": "assets/photo-19-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-19-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Внутри фотокамеры",
-          "title": "Внутри фотокамеры",
-          "rendering": "diorama",
-          "src": "assets/photo-19-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-19-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-19-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-19-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-19-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-19-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-20",
-      "groupId": "city-lights",
-      "width": 1837,
-      "height": 2449,
-      "original": {
-        "src": "assets/photo-20-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-20-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Тосканский сентябрь",
-          "title": "Тосканский сентябрь",
-          "rendering": "cinema",
-          "src": "assets/photo-20-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-20-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Экспедиция в ванне",
-          "title": "Экспедиция в ванне",
-          "rendering": "diorama",
-          "src": "assets/photo-20-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-20-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-20-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-20-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-20-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-20-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-21",
-      "groupId": "city-lights",
-      "width": 1920,
-      "height": 2560,
-      "original": {
-        "src": "assets/photo-21-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-21-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Зимний сад",
-          "title": "Зимний сад 1905",
-          "rendering": "cinema",
-          "src": "assets/photo-21-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-21-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Оригами-пеликан",
-          "title": "Оригами-пеликан",
-          "rendering": "diorama",
-          "src": "assets/photo-21-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-21-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-21-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-21-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-21-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-21-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-22",
-      "groupId": "city-lights",
-      "width": 1920,
-      "height": 2560,
-      "original": {
-        "src": "assets/photo-22-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-22-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Ретромотель",
-          "title": "Последний мотель",
-          "rendering": "cinema",
-          "src": "assets/photo-22-c.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-22-c-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Музыкальная шкатулка",
-          "title": "Музыкальная шкатулка",
-          "rendering": "diorama",
-          "src": "assets/photo-22-e.webp",
-          "width": 960,
-          "height": 1200,
-          "full": "assets/photo-22-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-22-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-22-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-22-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-22-b-full.webp"
-        }
-      ],
-      "retouching": [
-        "d"
-      ]
-    },
-    {
-      "id": "photo-23",
-      "groupId": "city-lights",
-      "width": 1920,
-      "height": 2560,
-      "original": {
-        "src": "assets/photo-23-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-23-original-full.webp"
-      },
-      "variants": [
-        {
-          "id": "c",
-          "label": "Исландия",
-          "title": "Ночь на чёрном пляже",
-          "rendering": "cinema",
-          "src": "assets/photo-23-c.webp",
-          "width": 1200,
-          "height": 675,
-          "full": "assets/photo-23-c-full.webp"
-        },
-        {
-          "id": "d",
-          "label": "Акварельный город",
-          "title": "Город акварельных рек",
-          "rendering": "animation",
-          "src": "assets/photo-23-d.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-23-d-full.webp"
-        },
-        {
-          "id": "e",
-          "label": "Шахматный побег",
-          "title": "Побег с шахматной доски",
-          "rendering": "diorama",
-          "src": "assets/photo-23-e.webp",
-          "width": 1200,
-          "height": 800,
-          "full": "assets/photo-23-e-full.webp"
-        },
-        {
-          "id": "a",
-          "label": "Кино",
-          "src": "assets/photo-23-a.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-23-a-full.webp"
-        },
-        {
-          "id": "b",
-          "label": "Фантазия",
-          "src": "assets/photo-23-b.webp",
-          "width": 900,
-          "height": 1200,
-          "full": "assets/photo-23-b-full.webp"
-        }
-      ]
-    },
-    {
-      "id": "photo-24",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-24-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-24-original-full.webp"
+        "full": "assets/photo-141-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-25",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-25-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-25-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-26",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-26-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-26-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-27",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-27-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-27-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-28",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-28-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-28-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-29",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-29-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-29-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-30",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-30-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-30-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-31",
-      "groupId": "story-24",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-31-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-31-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-32",
+      "id": "photo-43",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-32-original.webp",
+        "src": "assets/photo-43-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-32-original-full.webp"
+        "full": "assets/photo-43-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-33",
+      "id": "photo-42",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-33-original.webp",
+        "src": "assets/photo-42-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-33-original-full.webp"
+        "full": "assets/photo-42-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-34",
+      "id": "photo-40",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-34-original.webp",
+        "src": "assets/photo-40-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-34-original-full.webp"
+        "full": "assets/photo-40-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-35",
+      "id": "photo-41",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-35-original.webp",
+        "src": "assets/photo-41-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-35-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-36",
-      "groupId": "story-32",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-36-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-36-original-full.webp"
+        "full": "assets/photo-41-original-full.webp"
       },
       "variants": []
     },
@@ -1806,145 +487,367 @@
       "variants": []
     },
     {
-      "id": "photo-40",
+      "id": "photo-36",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-40-original.webp",
+        "src": "assets/photo-36-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-40-original-full.webp"
+        "full": "assets/photo-36-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-41",
+      "id": "photo-33",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-41-original.webp",
+        "src": "assets/photo-33-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-41-original-full.webp"
+        "full": "assets/photo-33-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-42",
+      "id": "photo-34",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-42-original.webp",
+        "src": "assets/photo-34-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-42-original-full.webp"
+        "full": "assets/photo-34-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-43",
+      "id": "photo-35",
       "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-43-original.webp",
+        "src": "assets/photo-35-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-43-original-full.webp"
+        "full": "assets/photo-35-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-44",
-      "groupId": "story-44",
+      "id": "photo-32",
+      "groupId": "story-32",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-44-original.webp",
+        "src": "assets/photo-32-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-44-original-full.webp"
+        "full": "assets/photo-32-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-45",
-      "groupId": "story-44",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-12",
+      "groupId": "autumn",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-45-original.webp",
+        "src": "assets/photo-12-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-45-original-full.webp"
+        "full": "assets/photo-12-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "d",
+          "label": "Летающий замок",
+          "title": "Замок на скате",
+          "rendering": "animation",
+          "src": "assets/photo-12-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-12-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "07506ade"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-46",
-      "groupId": "story-44",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-14",
+      "groupId": "autumn",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-46-original.webp",
+        "src": "assets/photo-14-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-46-original-full.webp"
+        "full": "assets/photo-14-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "d",
+          "label": "Секрет водопада",
+          "title": "Секрет водопада",
+          "rendering": "animation",
+          "src": "assets/photo-14-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-14-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "cc43c66d"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-47",
-      "groupId": "story-44",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-15",
+      "groupId": "autumn",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-47-original.webp",
+        "src": "assets/photo-15-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-47-original-full.webp"
+        "full": "assets/photo-15-original-full.webp"
       },
-      "variants": []
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-48",
-      "groupId": "story-44",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-16",
+      "groupId": "autumn",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-48-original.webp",
+        "src": "assets/photo-16-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-48-original-full.webp"
+        "full": "assets/photo-16-original-full.webp"
       },
-      "variants": []
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-49",
-      "groupId": "story-44",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-17",
+      "groupId": "autumn",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-49-original.webp",
+        "src": "assets/photo-17-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-49-original-full.webp"
+        "full": "assets/photo-17-original-full.webp"
       },
-      "variants": []
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-50",
+      "id": "photo-18",
+      "groupId": "autumn",
+      "width": 2560,
+      "height": 1920,
+      "original": {
+        "src": "assets/photo-18-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-18-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Живые растения",
+          "title": "Лестница живых растений",
+          "rendering": "animation",
+          "src": "assets/photo-18-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "af07b5be"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-01",
+      "groupId": "tribunes",
+      "width": 697,
+      "height": 1046,
+      "original": {
+        "src": "assets/photo-01-original.webp",
+        "width": 697,
+        "height": 1046
+      },
+      "variants": [
+        {
+          "id": "c",
+          "label": "Венецианский рассвет",
+          "title": "Венецианский рассвет",
+          "rendering": "cinema",
+          "src": "assets/photo-01-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "e396c35e"
+        }
+      ],
+      "retouching": [
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-02",
+      "groupId": "tribunes",
+      "width": 853,
+      "height": 1280,
+      "original": {
+        "src": "assets/photo-02-original.webp",
+        "width": 800,
+        "height": 1200,
+        "full": "assets/photo-02-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Поезд под океаном",
+          "title": "Поезд под океаном",
+          "rendering": "animation",
+          "src": "assets/photo-02-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "cc2062d8"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-03",
+      "groupId": "tribunes",
+      "width": 853,
+      "height": 1280,
+      "original": {
+        "src": "assets/photo-03-original.webp",
+        "width": 800,
+        "height": 1200,
+        "full": "assets/photo-03-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Город на ките",
+          "title": "Город на ките",
+          "rendering": "animation",
+          "src": "assets/photo-03-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "4e8b177d"
+        },
+        {
+          "id": "b",
+          "label": "Трибуны",
+          "src": "assets/photo-03-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-b-full.webp",
+          "title": "Трибуны",
+          "referenceId": "photo-142",
+          "revision": "4c7810e3"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a"
+      ]
+    },
+    {
+      "id": "photo-52",
       "groupId": "story-44",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-50-original.webp",
+        "src": "assets/photo-52-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-50-original-full.webp"
+        "full": "assets/photo-52-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Шёлковый воздушный змей",
+          "title": "Шёлковый воздушный змей",
+          "rendering": "animation",
+          "src": "assets/photo-52-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-52-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "5d51d86b"
+        }
+      ]
+    },
+    {
+      "id": "photo-53",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-53-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-53-original-full.webp"
       },
       "variants": []
     },
@@ -1962,33 +865,311 @@
       "variants": []
     },
     {
-      "id": "photo-52",
+      "id": "photo-50",
       "groupId": "story-44",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-52-original.webp",
+        "src": "assets/photo-50-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-52-original-full.webp"
+        "full": "assets/photo-50-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-49",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-49-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-49-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-48",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-48-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-48-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-47",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-47-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-47-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-46",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-46-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-46-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-45",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-45-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-45-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-44",
+      "groupId": "story-44",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-44-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-44-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-04",
+      "groupId": "home",
+      "width": 1920,
+      "height": 2560,
+      "original": {
+        "src": "assets/photo-04-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-04-original-full.webp"
       },
       "variants": [],
       "retouching": [
-        "d"
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
       ]
     },
     {
-      "id": "photo-53",
-      "groupId": "story-44",
+      "id": "photo-31",
+      "groupId": "story-24",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-53-original.webp",
+        "src": "assets/photo-31-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-53-original-full.webp"
+        "full": "assets/photo-31-original-full.webp"
       },
       "variants": []
+    },
+    {
+      "id": "photo-30",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-30-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-30-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-29",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-29-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-29-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-28",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-28-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-28-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-27",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-27-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-27-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-25",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-25-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-25-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-26",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-26-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-26-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-24",
+      "groupId": "story-24",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-24-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-24-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-06",
+      "groupId": "flowers",
+      "width": 960,
+      "height": 1280,
+      "original": {
+        "src": "assets/photo-06-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-06-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Библиотека в облаках",
+          "title": "Библиотека в облаках",
+          "rendering": "animation",
+          "src": "assets/photo-06-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "e0fe3903"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-07",
+      "groupId": "flowers",
+      "width": 960,
+      "height": 1280,
+      "original": {
+        "src": "assets/photo-07-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-07-original-full.webp"
+      },
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-08",
+      "groupId": "flowers",
+      "width": 960,
+      "height": 1280,
+      "original": {
+        "src": "assets/photo-08-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-08-original-full.webp"
+      },
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-09",
+      "groupId": "flowers",
+      "width": 960,
+      "height": 1280,
+      "original": {
+        "src": "assets/photo-09-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-09-original-full.webp"
+      },
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
       "id": "photo-54",
@@ -2004,119 +1185,56 @@
       "variants": []
     },
     {
-      "id": "photo-55",
-      "groupId": "story-55",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-10",
+      "groupId": "on-the-way",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-55-original.webp",
+        "src": "assets/photo-10-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-55-original-full.webp"
+        "full": "assets/photo-10-original-full.webp"
       },
-      "variants": []
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b",
+        "extra1"
+      ]
     },
     {
-      "id": "photo-56",
-      "groupId": "story-55",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-11",
+      "groupId": "on-the-way",
+      "width": 2560,
+      "height": 1920,
       "original": {
-        "src": "assets/photo-56-original.webp",
+        "src": "assets/photo-11-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-56-original-full.webp"
+        "full": "assets/photo-11-original-full.webp"
       },
-      "variants": []
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-57",
-      "groupId": "story-55",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-57-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-57-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-58",
-      "groupId": "story-55",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-58-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-58-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-59",
+      "id": "photo-65",
       "groupId": "story-55",
       "width": 3072,
       "height": 4096,
       "original": {
-        "src": "assets/photo-59-original.webp",
+        "src": "assets/photo-65-original.webp",
         "width": 900,
         "height": 1200,
-        "full": "assets/photo-59-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-60",
-      "groupId": "story-55",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-60-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-60-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-61",
-      "groupId": "story-55",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-61-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-61-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-62",
-      "groupId": "story-55",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-62-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-62-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-63",
-      "groupId": "story-55",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-63-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-63-original-full.webp"
+        "full": "assets/photo-65-original-full.webp"
       },
       "variants": []
     },
@@ -2134,54 +1252,132 @@
       "variants": []
     },
     {
-      "id": "photo-65",
+      "id": "photo-63",
       "groupId": "story-55",
       "width": 3072,
       "height": 4096,
       "original": {
-        "src": "assets/photo-65-original.webp",
+        "src": "assets/photo-63-original.webp",
         "width": 900,
         "height": 1200,
-        "full": "assets/photo-65-original-full.webp"
+        "full": "assets/photo-63-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-66",
-      "groupId": "story-66",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-62",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
       "original": {
-        "src": "assets/photo-66-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-66-original-full.webp"
+        "src": "assets/photo-62-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-62-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-67",
-      "groupId": "story-66",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-61",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
       "original": {
-        "src": "assets/photo-67-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-67-original-full.webp"
+        "src": "assets/photo-61-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-61-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-68",
+      "id": "photo-60",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-60-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-60-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-59",
+      "groupId": "story-55",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-59-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-59-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-58",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-58-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-58-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-57",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-57-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-57-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-56",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-56-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-56-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-55",
+      "groupId": "story-55",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-55-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-55-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-71",
       "groupId": "story-66",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-68-original.webp",
+        "src": "assets/photo-71-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-68-original-full.webp"
+        "full": "assets/photo-71-original-full.webp"
       },
       "variants": []
     },
@@ -2212,54 +1408,126 @@
       "variants": []
     },
     {
-      "id": "photo-71",
+      "id": "photo-68",
       "groupId": "story-66",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-71-original.webp",
+        "src": "assets/photo-68-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-71-original-full.webp"
+        "full": "assets/photo-68-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-72",
-      "groupId": "story-72",
+      "id": "photo-67",
+      "groupId": "story-66",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-72-original.webp",
+        "src": "assets/photo-67-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-72-original-full.webp"
+        "full": "assets/photo-67-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-73",
-      "groupId": "story-72",
+      "id": "photo-66",
+      "groupId": "story-66",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-73-original.webp",
+        "src": "assets/photo-66-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-73-original-full.webp"
+        "full": "assets/photo-66-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-74",
+      "id": "photo-13",
+      "groupId": "pizza",
+      "width": 1920,
+      "height": 2560,
+      "original": {
+        "src": "assets/photo-13-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-13-original-full.webp"
+      },
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-82",
+      "groupId": "story-72",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-82-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-82-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-81",
       "groupId": "story-72",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-74-original.webp",
+        "src": "assets/photo-81-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-74-original-full.webp"
+        "full": "assets/photo-81-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-83",
+      "groupId": "story-72",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-83-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-83-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-80",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-80-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-80-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-79",
+      "groupId": "story-72",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-79-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-79-original-full.webp"
       },
       "variants": []
     },
@@ -2316,158 +1584,190 @@
       "variants": []
     },
     {
-      "id": "photo-79",
+      "id": "photo-73",
       "groupId": "story-72",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-79-original.webp",
+        "src": "assets/photo-73-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-79-original-full.webp"
+        "full": "assets/photo-73-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-80",
+      "id": "photo-74",
       "groupId": "story-72",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-80-original.webp",
+        "src": "assets/photo-74-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-80-original-full.webp"
+        "full": "assets/photo-74-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-81",
+      "id": "photo-72",
       "groupId": "story-72",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-81-original.webp",
+        "src": "assets/photo-72-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-81-original-full.webp"
+        "full": "assets/photo-72-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-82",
-      "groupId": "story-72",
-      "width": 3072,
-      "height": 4096,
+      "id": "photo-19",
+      "groupId": "city-lights",
+      "width": 1922,
+      "height": 2560,
       "original": {
-        "src": "assets/photo-82-original.webp",
+        "src": "assets/photo-19-original.webp",
+        "width": 901,
+        "height": 1200,
+        "full": "assets/photo-19-original-full.webp"
+      },
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-20",
+      "groupId": "city-lights",
+      "width": 1837,
+      "height": 2449,
+      "original": {
+        "src": "assets/photo-20-original.webp",
         "width": 900,
         "height": 1200,
-        "full": "assets/photo-82-original-full.webp"
+        "full": "assets/photo-20-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "d",
+          "label": "Коралловый дворец",
+          "title": "Дворец коралловых садов",
+          "rendering": "animation",
+          "src": "assets/photo-20-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "604fec91"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-83",
-      "groupId": "story-72",
-      "width": 3072,
-      "height": 4096,
+      "id": "photo-21",
+      "groupId": "city-lights",
+      "width": 1920,
+      "height": 2560,
       "original": {
-        "src": "assets/photo-83-original.webp",
+        "src": "assets/photo-21-original.webp",
         "width": 900,
         "height": 1200,
-        "full": "assets/photo-83-original-full.webp"
+        "full": "assets/photo-21-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "d",
+          "label": "Поезд созвездий",
+          "title": "Поезд созвездий",
+          "rendering": "animation",
+          "src": "assets/photo-21-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-d-full.webp",
+          "referenceId": "photo-142",
+          "revision": "1b347227"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
     },
     {
-      "id": "photo-84",
+      "id": "photo-22",
+      "groupId": "city-lights",
+      "width": 1920,
+      "height": 2560,
+      "original": {
+        "src": "assets/photo-22-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-22-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "d",
+          "label": "Огненный остров",
+          "title": "Остров огненных цветов",
+          "rendering": "animation",
+          "src": "assets/photo-22-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "96ee262b"
+        }
+      ],
+      "retouching": [
+        "c",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-23",
+      "groupId": "city-lights",
+      "width": 1920,
+      "height": 2560,
+      "original": {
+        "src": "assets/photo-23-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-23-original-full.webp"
+      },
+      "variants": [],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "photo-92",
       "groupId": "story-84",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-84-original.webp",
+        "src": "assets/photo-92-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-84-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-85",
-      "groupId": "story-84",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-85-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-85-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-86",
-      "groupId": "story-84",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-86-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-86-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-87",
-      "groupId": "story-84",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-87-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-87-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-88",
-      "groupId": "story-84",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-88-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-88-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-89",
-      "groupId": "story-84",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-89-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-89-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-90",
-      "groupId": "story-84",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-90-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-90-original-full.webp"
+        "full": "assets/photo-92-original-full.webp"
       },
       "variants": []
     },
@@ -2485,15 +1785,15 @@
       "variants": []
     },
     {
-      "id": "photo-92",
+      "id": "photo-90",
       "groupId": "story-84",
       "width": 4096,
       "height": 3072,
       "original": {
-        "src": "assets/photo-92-original.webp",
+        "src": "assets/photo-90-original.webp",
         "width": 1200,
         "height": 900,
-        "full": "assets/photo-92-original-full.webp"
+        "full": "assets/photo-90-original-full.webp"
       },
       "variants": []
     },
@@ -2511,6 +1811,32 @@
       "variants": []
     },
     {
+      "id": "photo-89",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-89-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-89-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-88",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-88-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-88-original-full.webp"
+      },
+      "variants": []
+    },
+    {
       "id": "photo-94",
       "groupId": "story-84",
       "width": 4032,
@@ -2524,340 +1850,125 @@
       "variants": []
     },
     {
-      "id": "photo-95",
-      "groupId": "story-95",
-      "width": 3072,
-      "height": 4096,
+      "id": "photo-87",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
       "original": {
-        "src": "assets/photo-95-original.webp",
-        "width": 900,
+        "src": "assets/photo-87-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-87-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-86",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-86-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-86-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-85",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-85-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-85-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-84",
+      "groupId": "story-84",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-84-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-84-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-05",
+      "groupId": "graduation",
+      "width": 1280,
+      "height": 960,
+      "original": {
+        "src": "assets/photo-05-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-05-original-full.webp"
+      },
+      "variants": [
+        {
+          "id": "b",
+          "label": "Выпускной",
+          "src": "assets/photo-05-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-b-full.webp",
+          "title": "Выпускной",
+          "referenceId": "photo-142",
+          "revision": "58a82245"
+        }
+      ],
+      "retouching": [
+        "c",
+        "d",
+        "e",
+        "a",
+        "extra1"
+      ]
+    },
+    {
+      "id": "photo-125",
+      "groupId": "graduation",
+      "width": 4496,
+      "height": 3000,
+      "original": {
+        "src": "assets/photo-125-original.webp",
+        "width": 1200,
+        "height": 801,
+        "full": "assets/photo-125-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-126",
+      "groupId": "graduation",
+      "width": 3000,
+      "height": 4496,
+      "original": {
+        "src": "assets/photo-126-original.webp",
+        "width": 801,
         "height": 1200,
-        "full": "assets/photo-95-original-full.webp"
+        "full": "assets/photo-126-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-96",
-      "groupId": "story-95",
-      "width": 4096,
-      "height": 3072,
+      "id": "photo-124",
+      "groupId": "graduation",
+      "width": 3000,
+      "height": 4496,
       "original": {
-        "src": "assets/photo-96-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-96-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-97",
-      "groupId": "story-95",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-97-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-97-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-98",
-      "groupId": "story-95",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-98-original.webp",
-        "width": 900,
+        "src": "assets/photo-124-original.webp",
+        "width": 801,
         "height": 1200,
-        "full": "assets/photo-98-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-99",
-      "groupId": "story-95",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-99-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-99-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-100",
-      "groupId": "story-95",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-100-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-100-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-101",
-      "groupId": "story-101",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-101-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-101-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-102",
-      "groupId": "story-101",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-102-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-102-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-103",
-      "groupId": "story-101",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-103-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-103-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-104",
-      "groupId": "story-101",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-104-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-104-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-105",
-      "groupId": "story-101",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-105-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-105-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-106",
-      "groupId": "story-101",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-106-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-106-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-107",
-      "groupId": "story-101",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-107-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-107-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-108",
-      "groupId": "story-101",
-      "width": 3072,
-      "height": 4096,
-      "original": {
-        "src": "assets/photo-108-original.webp",
-        "width": 900,
-        "height": 1200,
-        "full": "assets/photo-108-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-109",
-      "groupId": "story-109",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-109-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-109-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-110",
-      "groupId": "story-109",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-110-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-110-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-111",
-      "groupId": "story-109",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-111-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-111-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-112",
-      "groupId": "story-109",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-112-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-112-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-113",
-      "groupId": "story-109",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-113-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-113-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-114",
-      "groupId": "story-114",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-114-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-114-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-115",
-      "groupId": "story-114",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-115-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-115-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-116",
-      "groupId": "story-114",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-116-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-116-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-117",
-      "groupId": "story-114",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-117-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-117-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-118",
-      "groupId": "story-114",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-118-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-118-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-119",
-      "groupId": "story-119",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-119-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-119-original-full.webp"
-      },
-      "variants": []
-    },
-    {
-      "id": "photo-120",
-      "groupId": "story-119",
-      "width": 4096,
-      "height": 3072,
-      "original": {
-        "src": "assets/photo-120-original.webp",
-        "width": 1200,
-        "height": 900,
-        "full": "assets/photo-120-original-full.webp"
+        "full": "assets/photo-124-original-full.webp"
       },
       "variants": []
     },
@@ -2901,41 +2012,340 @@
       "variants": []
     },
     {
-      "id": "photo-124",
-      "groupId": "graduation",
-      "width": 3000,
-      "height": 4496,
+      "id": "photo-100",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
       "original": {
-        "src": "assets/photo-124-original.webp",
-        "width": 801,
+        "src": "assets/photo-100-original.webp",
+        "width": 900,
         "height": 1200,
-        "full": "assets/photo-124-original-full.webp"
+        "full": "assets/photo-100-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-125",
-      "groupId": "graduation",
-      "width": 4496,
-      "height": 3000,
+      "id": "photo-99",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
       "original": {
-        "src": "assets/photo-125-original.webp",
+        "src": "assets/photo-99-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-99-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-95",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-95-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-95-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-98",
+      "groupId": "story-95",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-98-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-98-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-97",
+      "groupId": "story-95",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-97-original.webp",
         "width": 1200,
-        "height": 801,
-        "full": "assets/photo-125-original-full.webp"
+        "height": 900,
+        "full": "assets/photo-97-original-full.webp"
       },
       "variants": []
     },
     {
-      "id": "photo-126",
-      "groupId": "graduation",
-      "width": 3000,
-      "height": 4496,
+      "id": "photo-96",
+      "groupId": "story-95",
+      "width": 4096,
+      "height": 3072,
       "original": {
-        "src": "assets/photo-126-original.webp",
-        "width": 801,
+        "src": "assets/photo-96-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-96-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-108",
+      "groupId": "story-101",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-108-original.webp",
+        "width": 900,
         "height": 1200,
-        "full": "assets/photo-126-original-full.webp"
+        "full": "assets/photo-108-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-107",
+      "groupId": "story-101",
+      "width": 3072,
+      "height": 4096,
+      "original": {
+        "src": "assets/photo-107-original.webp",
+        "width": 900,
+        "height": 1200,
+        "full": "assets/photo-107-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-106",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-106-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-106-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-105",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-105-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-105-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-104",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-104-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-104-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-103",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-103-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-103-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-101",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-101-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-101-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-102",
+      "groupId": "story-101",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-102-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-102-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-113",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-113-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-113-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-112",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-112-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-112-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-111",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-111-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-111-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-110",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-110-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-110-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-109",
+      "groupId": "story-109",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-109-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-109-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-118",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-118-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-118-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-117",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-117-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-117-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-116",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-116-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-116-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-115",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-115-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-115-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-114",
+      "groupId": "story-114",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-114-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-114-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-120",
+      "groupId": "story-119",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-120-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-120-original-full.webp"
+      },
+      "variants": []
+    },
+    {
+      "id": "photo-119",
+      "groupId": "story-119",
+      "width": 4096,
+      "height": 3072,
+      "original": {
+        "src": "assets/photo-119-original.webp",
+        "width": 1200,
+        "height": 900,
+        "full": "assets/photo-119-original-full.webp"
       },
       "variants": []
     },
@@ -2954,9 +2364,9 @@
     }
   ],
   "counts": {
-    "originals": 127,
-    "generated": 106,
-    "groups": 21,
-    "totalImages": 233
+    "originals": 133,
+    "generated": 13,
+    "groups": 22,
+    "totalImages": 146
   }
 }
