@@ -778,13 +778,65 @@
         "height": 900,
         "full": "assets/photo-16-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Полярное свидание",
+          "title": "Полярное свидание",
+          "rendering": "cinema",
+          "src": "assets/photo-16-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "58ddbe34"
+        },
+        {
+          "id": "d",
+          "label": "Оазис заводных странников",
+          "title": "Оазис заводных странников",
+          "rendering": "animation",
+          "src": "assets/photo-16-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-d-full.webp",
+          "referenceId": "photo-10",
+          "revision": "5d3c4241"
+        },
+        {
+          "id": "e",
+          "label": "Капсула в термосе",
+          "title": "Капсула в термосе",
+          "rendering": "diorama",
+          "src": "assets/photo-16-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "b35d1f98"
+        },
+        {
+          "id": "a",
+          "label": "На тёплом ветру",
+          "src": "assets/photo-16-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-a-full.webp",
+          "title": "На тёплом ветру",
+          "referenceId": "photo-129",
+          "revision": "e899a549"
+        },
+        {
+          "id": "b",
+          "label": "Медовый свет",
+          "src": "assets/photo-16-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-16-b-full.webp",
+          "title": "Медовый свет",
+          "referenceId": "photo-142",
+          "revision": "037f2dbd"
+        }
       ]
     },
     {
@@ -798,13 +850,65 @@
         "height": 900,
         "full": "assets/photo-17-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Кино посреди пустыни",
+          "title": "Кино посреди пустыни",
+          "rendering": "cinema",
+          "src": "assets/photo-17-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-c-full.webp",
+          "referenceId": "photo-10",
+          "revision": "697bc30d"
+        },
+        {
+          "id": "d",
+          "label": "Корабль облачных пиратов",
+          "title": "Корабль облачных пиратов",
+          "rendering": "animation",
+          "src": "assets/photo-17-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "334fbc6a"
+        },
+        {
+          "id": "e",
+          "label": "Мост из шерсти",
+          "title": "Мост из шерсти",
+          "rendering": "diorama",
+          "src": "assets/photo-17-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-e-full.webp",
+          "referenceId": "photo-142",
+          "revision": "c0224795"
+        },
+        {
+          "id": "a",
+          "label": "В объективе",
+          "src": "assets/photo-17-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-a-full.webp",
+          "title": "В объективе",
+          "referenceId": "photo-142",
+          "revision": "b9443cae"
+        },
+        {
+          "id": "b",
+          "label": "Бумажный ветер",
+          "src": "assets/photo-17-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-17-b-full.webp",
+          "title": "Бумажный ветер",
+          "referenceId": "photo-129",
+          "revision": "b1bb73a1"
+        }
       ]
     },
     {
@@ -820,6 +924,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Гавана танцует",
+          "title": "Гавана танцует",
+          "rendering": "cinema",
+          "src": "assets/photo-18-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "9eb533e1"
+        },
+        {
+          "id": "e",
+          "label": "Ночная карусель",
+          "title": "Ночная карусель",
+          "rendering": "diorama",
+          "src": "assets/photo-18-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "60ceddf3"
+        },
+        {
+          "id": "a",
+          "label": "Наш октябрь",
+          "src": "assets/photo-18-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-a-full.webp",
+          "title": "Наш октябрь",
+          "referenceId": "photo-129",
+          "revision": "5e89aa3f"
+        },
+        {
+          "id": "b",
+          "label": "Золотые нити",
+          "src": "assets/photo-18-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-18-b-full.webp",
+          "title": "Золотые нити",
+          "referenceId": "photo-10",
+          "revision": "d840c414"
+        },
+        {
           "id": "d",
           "label": "Живые растения",
           "title": "Лестница живых растений",
@@ -831,12 +981,6 @@
           "referenceId": "photo-129",
           "revision": "af07b5be"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -2289,13 +2433,65 @@
         "height": 1200,
         "full": "assets/photo-19-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Письмо с ледокола",
+          "title": "Письмо с ледокола",
+          "rendering": "cinema",
+          "src": "assets/photo-19-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-c-full.webp",
+          "referenceId": "photo-142",
+          "revision": "0b1a632a"
+        },
+        {
+          "id": "d",
+          "label": "Лунный лис",
+          "title": "Лунный лис",
+          "rendering": "animation",
+          "src": "assets/photo-19-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "cf4d4055"
+        },
+        {
+          "id": "e",
+          "label": "Внутри фотокамеры",
+          "title": "Внутри фотокамеры",
+          "rendering": "diorama",
+          "src": "assets/photo-19-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-e-full.webp",
+          "referenceId": "photo-10",
+          "revision": "2ca8334d"
+        },
+        {
+          "id": "a",
+          "label": "После дождя",
+          "src": "assets/photo-19-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-a-full.webp",
+          "title": "После дождя",
+          "referenceId": "photo-10",
+          "revision": "2953a806"
+        },
+        {
+          "id": "b",
+          "label": "Город в шаре",
+          "src": "assets/photo-19-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-19-b-full.webp",
+          "title": "Город в шаре",
+          "referenceId": "photo-129",
+          "revision": "b4e8dcfc"
+        }
       ]
     },
     {
@@ -2311,6 +2507,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Тосканский сентябрь",
+          "title": "Тосканский сентябрь",
+          "rendering": "cinema",
+          "src": "assets/photo-20-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "70887519"
+        },
+        {
+          "id": "e",
+          "label": "Экспедиция в ванне",
+          "title": "Экспедиция в ванне",
+          "rendering": "diorama",
+          "src": "assets/photo-20-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "56ccfe69"
+        },
+        {
+          "id": "a",
+          "label": "Под фонарём",
+          "src": "assets/photo-20-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-a-full.webp",
+          "title": "Под фонарём",
+          "referenceId": "photo-129",
+          "revision": "120e4547"
+        },
+        {
+          "id": "b",
+          "label": "Цветные окна",
+          "src": "assets/photo-20-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-20-b-full.webp",
+          "title": "Цветные окна",
+          "referenceId": "photo-142",
+          "revision": "b8befa6a"
+        },
+        {
           "id": "d",
           "label": "Коралловый дворец",
           "title": "Дворец коралловых садов",
@@ -2322,12 +2564,6 @@
           "referenceId": "photo-129",
           "revision": "604fec91"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -2343,6 +2579,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Зимний сад 1905",
+          "title": "Зимний сад 1905",
+          "rendering": "cinema",
+          "src": "assets/photo-21-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-c-full.webp",
+          "referenceId": "photo-10",
+          "revision": "b6e081f1"
+        },
+        {
+          "id": "e",
+          "label": "Оригами-пеликан",
+          "title": "Оригами-пеликан",
+          "rendering": "diorama",
+          "src": "assets/photo-21-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-e-full.webp",
+          "referenceId": "photo-142",
+          "revision": "eb097f61"
+        },
+        {
+          "id": "a",
+          "label": "Тихая улица",
+          "src": "assets/photo-21-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-a-full.webp",
+          "title": "Тихая улица",
+          "referenceId": "photo-142",
+          "revision": "91bca4e1"
+        },
+        {
+          "id": "b",
+          "label": "Вечерний сад",
+          "src": "assets/photo-21-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-21-b-full.webp",
+          "title": "Вечерний сад",
+          "referenceId": "photo-129",
+          "revision": "fe60d6d4"
+        },
+        {
           "id": "d",
           "label": "Поезд созвездий",
           "title": "Поезд созвездий",
@@ -2354,12 +2636,6 @@
           "referenceId": "photo-142",
           "revision": "1b347227"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -2375,6 +2651,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Последний мотель",
+          "title": "Последний мотель",
+          "rendering": "cinema",
+          "src": "assets/photo-22-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "36fedef7"
+        },
+        {
+          "id": "e",
+          "label": "Музыкальная шкатулка",
+          "title": "Музыкальная шкатулка",
+          "rendering": "diorama",
+          "src": "assets/photo-22-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "f6e20ce9"
+        },
+        {
+          "id": "a",
+          "label": "До последнего трамвая",
+          "src": "assets/photo-22-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-a-full.webp",
+          "title": "До последнего трамвая",
+          "referenceId": "photo-129",
+          "revision": "c2ca0c0b"
+        },
+        {
+          "id": "b",
+          "label": "Городские огни",
+          "src": "assets/photo-22-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-22-b-full.webp",
+          "title": "Городские огни",
+          "referenceId": "photo-10",
+          "revision": "6d1fd17b"
+        },
+        {
           "id": "d",
           "label": "Огненный остров",
           "title": "Остров огненных цветов",
@@ -2386,12 +2708,6 @@
           "referenceId": "photo-129",
           "revision": "96ee262b"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -2405,13 +2721,65 @@
         "height": 1200,
         "full": "assets/photo-23-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Ночь на чёрном пляже",
+          "title": "Ночь на чёрном пляже",
+          "rendering": "cinema",
+          "src": "assets/photo-23-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-c-full.webp",
+          "referenceId": "photo-142",
+          "revision": "dace7a5c"
+        },
+        {
+          "id": "d",
+          "label": "Город акварельных рек",
+          "title": "Город акварельных рек",
+          "rendering": "animation",
+          "src": "assets/photo-23-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "83f02614"
+        },
+        {
+          "id": "e",
+          "label": "Побег с шахматной доски",
+          "title": "Побег с шахматной доски",
+          "rendering": "diorama",
+          "src": "assets/photo-23-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-e-full.webp",
+          "referenceId": "photo-10",
+          "revision": "0432ff08"
+        },
+        {
+          "id": "a",
+          "label": "Огни витрин",
+          "src": "assets/photo-23-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-a-full.webp",
+          "title": "Огни витрин",
+          "referenceId": "photo-10",
+          "revision": "30954ed4"
+        },
+        {
+          "id": "b",
+          "label": "Свет после дождя",
+          "src": "assets/photo-23-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-23-b-full.webp",
+          "title": "Свет после дождя",
+          "referenceId": "photo-129",
+          "revision": "91803056"
+        }
       ]
     },
     {
@@ -3072,8 +3440,8 @@
   ],
   "counts": {
     "originals": 133,
-    "generated": 82,
+    "generated": 118,
     "groups": 22,
-    "totalImages": 215
+    "totalImages": 251
   }
 }
