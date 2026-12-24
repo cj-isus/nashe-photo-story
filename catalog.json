@@ -1254,6 +1254,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Ночь в экспрессе",
+          "title": "Ночь в экспрессе",
+          "rendering": "cinema",
+          "src": "assets/photo-06-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "34dd2a3c"
+        },
+        {
+          "id": "e",
+          "label": "Пекарня в круассане",
+          "title": "Пекарня в круассане",
+          "rendering": "diorama",
+          "src": "assets/photo-06-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "29df7c28"
+        },
+        {
+          "id": "a",
+          "label": "Осенний свет",
+          "src": "assets/photo-06-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-a-full.webp",
+          "title": "Осенний свет",
+          "referenceId": "photo-129",
+          "revision": "65e9dd21"
+        },
+        {
+          "id": "b",
+          "label": "Мандариновая арка",
+          "src": "assets/photo-06-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-06-b-full.webp",
+          "title": "Мандариновая арка",
+          "referenceId": "photo-10",
+          "revision": "974df7fc"
+        },
+        {
           "id": "d",
           "label": "Библиотека в облаках",
           "title": "Библиотека в облаках",
@@ -1265,12 +1311,6 @@
           "referenceId": "photo-129",
           "revision": "e0fe3903"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -1284,13 +1324,65 @@
         "height": 1200,
         "full": "assets/photo-07-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Небо Возрождения",
+          "title": "Небо Возрождения",
+          "rendering": "cinema",
+          "src": "assets/photo-07-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-c-full.webp",
+          "referenceId": "photo-142",
+          "revision": "f4acecea"
+        },
+        {
+          "id": "d",
+          "label": "Праздник воздушных островов",
+          "title": "Праздник воздушных островов",
+          "rendering": "animation",
+          "src": "assets/photo-07-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "f0c57e1a"
+        },
+        {
+          "id": "e",
+          "label": "Сердце часовой башни",
+          "title": "Сердце часовой башни",
+          "rendering": "diorama",
+          "src": "assets/photo-07-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-e-full.webp",
+          "referenceId": "photo-10",
+          "revision": "41b83648"
+        },
+        {
+          "id": "a",
+          "label": "Листопад",
+          "src": "assets/photo-07-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-a-full.webp",
+          "title": "Листопад",
+          "referenceId": "photo-10",
+          "revision": "736c4cb5"
+        },
+        {
+          "id": "b",
+          "label": "В саду фонарей",
+          "src": "assets/photo-07-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-07-b-full.webp",
+          "title": "В саду фонарей",
+          "referenceId": "photo-129",
+          "revision": "393564d9"
+        }
       ]
     },
     {
@@ -1304,13 +1396,65 @@
         "height": 1200,
         "full": "assets/photo-08-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Фонарики над рекой",
+          "title": "Фонарики над рекой",
+          "rendering": "cinema",
+          "src": "assets/photo-08-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "9e8151b7"
+        },
+        {
+          "id": "d",
+          "label": "Лесной полустанок",
+          "title": "Лесной полустанок",
+          "rendering": "animation",
+          "src": "assets/photo-08-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-d-full.webp",
+          "referenceId": "photo-10",
+          "revision": "56bd3c76"
+        },
+        {
+          "id": "e",
+          "label": "Маяк в бутылке",
+          "title": "Маяк в бутылке",
+          "rendering": "diorama",
+          "src": "assets/photo-08-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "800f0dd9"
+        },
+        {
+          "id": "a",
+          "label": "Солнечная аллея",
+          "src": "assets/photo-08-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-a-full.webp",
+          "title": "Солнечная аллея",
+          "referenceId": "photo-129",
+          "revision": "2ce69312"
+        },
+        {
+          "id": "b",
+          "label": "Секрет оранжереи",
+          "src": "assets/photo-08-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-08-b-full.webp",
+          "title": "Секрет оранжереи",
+          "referenceId": "photo-142",
+          "revision": "9719ad39"
+        }
       ]
     },
     {
@@ -1324,13 +1468,65 @@
         "height": 1200,
         "full": "assets/photo-09-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Город будущего 1962",
+          "title": "Город будущего 1962",
+          "rendering": "cinema",
+          "src": "assets/photo-09-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-09-c-full.webp",
+          "referenceId": "photo-10",
+          "revision": "a7e48a7e"
+        },
+        {
+          "id": "d",
+          "label": "Парус лунной медузы",
+          "title": "Парус лунной медузы",
+          "rendering": "animation",
+          "src": "assets/photo-09-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-09-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "5f888b2a"
+        },
+        {
+          "id": "e",
+          "label": "Большая лужа",
+          "title": "Большая лужа",
+          "rendering": "diorama",
+          "src": "assets/photo-09-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-09-e-full.webp",
+          "referenceId": "photo-142",
+          "revision": "0ba05010"
+        },
+        {
+          "id": "a",
+          "label": "Букет для двоих",
+          "src": "assets/photo-09-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-09-a-full.webp",
+          "title": "Букет для двоих",
+          "referenceId": "photo-142",
+          "revision": "08869a03"
+        },
+        {
+          "id": "b",
+          "label": "Янтарный сад",
+          "src": "assets/photo-09-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-09-b-full.webp",
+          "title": "Янтарный сад",
+          "referenceId": "photo-129",
+          "revision": "9514c365"
+        }
       ]
     },
     {
@@ -1357,13 +1553,67 @@
         "height": 900,
         "full": "assets/photo-10-original-full.webp"
       },
-      "variants": [],
+      "variants": [
+        {
+          "id": "c",
+          "label": "Тайна пустынного храма",
+          "title": "Тайна пустынного храма",
+          "rendering": "cinema",
+          "src": "assets/photo-10-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "1b33ef92"
+        },
+        {
+          "id": "d",
+          "label": "Лапшичная на астероиде",
+          "title": "Лапшичная на астероиде",
+          "rendering": "animation",
+          "src": "assets/photo-10-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-d-full.webp",
+          "referenceId": "photo-142",
+          "revision": "9f590bc4"
+        },
+        {
+          "id": "e",
+          "label": "Шоколадный трамвай",
+          "title": "Шоколадный трамвай",
+          "rendering": "diorama",
+          "src": "assets/photo-10-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "471129ed"
+        },
+        {
+          "id": "a",
+          "label": "Последний поезд",
+          "src": "assets/photo-10-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-a-full.webp",
+          "title": "Последний поезд",
+          "referenceId": "photo-129",
+          "revision": "1dffda85"
+        },
+        {
+          "id": "b",
+          "label": "Бумажное метро",
+          "src": "assets/photo-10-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-10-b-full.webp",
+          "title": "Бумажное метро",
+          "referenceId": "photo-10",
+          "revision": "3eb416b3"
+        }
+      ],
       "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b",
         "extra1"
       ]
     },
@@ -2112,6 +2362,17 @@
           "revision": "7e96b243"
         },
         {
+          "id": "a",
+          "label": "Мантия и цветы",
+          "src": "assets/photo-05-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-a-full.webp",
+          "title": "Мантия и цветы",
+          "referenceId": "photo-142",
+          "revision": "78c65247"
+        },
+        {
           "id": "extra1",
           "label": "После вручения",
           "src": "assets/photo-05-extra1.webp",
@@ -2133,9 +2394,6 @@
           "referenceId": "photo-142",
           "revision": "58a82245"
         }
-      ],
-      "retouching": [
-        "a"
       ]
     },
     {
@@ -2570,8 +2828,8 @@
   ],
   "counts": {
     "originals": 133,
-    "generated": 33,
+    "generated": 58,
     "groups": 22,
-    "totalImages": 166
+    "totalImages": 191
   }
 }
