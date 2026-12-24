@@ -220,7 +220,7 @@ import { mountSpotlights } from './spotlight.js?v=1';
     const picker = byId('series-picker');
     const strip = ui.strip;
     if (!picker || !strip) return;
-    const series = [['c', 'Кино'], ['d', 'Сказки'], ['e', 'Миниатюры'], ['a', 'Портреты'], ['b', 'Рисунки'], ['extra1', 'Этюды']];
+    const series = [['c', 'Кино'], ['d', 'Сказки'], ['e', 'Миниатюры'], ['a', 'Портреты'], ['b', 'Фантазии'], ['extra1', 'Этюды']];
     const previous = byId('series-prev');
     const next = byId('series-next');
     const grid = byId('series-grid');
@@ -744,7 +744,7 @@ import { mountSpotlights } from './spotlight.js?v=1';
     if (ui.retry) ui.retry.hidden = true;
     report('Загружаем наши моменты…');
     try {
-      const response = await fetch('./catalog.json?v=winter-6', { cache: 'no-store' });
+      const response = await fetch('./catalog.json?v=winter-8', { cache: 'no-store' });
       if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
       state.catalog = validateCatalog(await response.json());
       state.photos = new Map(state.catalog.photos.map((photo) => [photo.id, photo]));

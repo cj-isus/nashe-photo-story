@@ -729,13 +729,53 @@
           "full": "assets/photo-01-c-full.webp",
           "referenceId": "photo-129",
           "revision": "e396c35e"
+        },
+        {
+          "id": "d",
+          "label": "Почта на драконе",
+          "title": "Почта на драконе",
+          "rendering": "animation",
+          "src": "assets/photo-01-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "ed9d7064"
+        },
+        {
+          "id": "e",
+          "label": "Кафе великанов",
+          "title": "Кафе великанов",
+          "rendering": "diorama",
+          "src": "assets/photo-01-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "18aafdfc"
+        },
+        {
+          "id": "a",
+          "label": "На стадионе",
+          "src": "assets/photo-01-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-a-full.webp",
+          "title": "На стадионе",
+          "referenceId": "photo-10",
+          "revision": "b3a32264"
+        },
+        {
+          "id": "b",
+          "label": "Звёздные трибуны",
+          "src": "assets/photo-01-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-01-b-full.webp",
+          "title": "Звёздные трибуны",
+          "referenceId": "photo-129",
+          "revision": "b8481b36"
         }
-      ],
-      "retouching": [
-        "d",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -751,6 +791,52 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Дело под дождём",
+          "title": "Дело под дождём",
+          "rendering": "cinema",
+          "src": "assets/photo-02-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-c-full.webp",
+          "referenceId": "photo-10",
+          "revision": "a0cfdecc"
+        },
+        {
+          "id": "e",
+          "label": "Бумажный лунный театр",
+          "title": "Бумажный лунный театр",
+          "rendering": "diorama",
+          "src": "assets/photo-02-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "285f8ae6"
+        },
+        {
+          "id": "a",
+          "label": "Второй тайм",
+          "src": "assets/photo-02-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-a-full.webp",
+          "title": "Второй тайм",
+          "referenceId": "photo-129",
+          "revision": "a2028443"
+        },
+        {
+          "id": "b",
+          "label": "Мяч в воздухе",
+          "src": "assets/photo-02-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-02-b-full.webp",
+          "title": "Мяч в воздухе",
+          "referenceId": "photo-10",
+          "revision": "bf468205"
+        },
+        {
           "id": "d",
           "label": "Поезд под океаном",
           "title": "Поезд под океаном",
@@ -762,12 +848,6 @@
           "referenceId": "photo-129",
           "revision": "cc2062d8"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a",
-        "b"
       ]
     },
     {
@@ -782,6 +862,41 @@
         "full": "assets/photo-03-original-full.webp"
       },
       "variants": [
+        {
+          "id": "c",
+          "label": "Лунная станция 1973",
+          "title": "Лунная станция 1973",
+          "rendering": "cinema",
+          "src": "assets/photo-03-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-c-full.webp",
+          "referenceId": "photo-142",
+          "revision": "99da86ef"
+        },
+        {
+          "id": "e",
+          "label": "Черепашья оранжерея",
+          "title": "Черепашья оранжерея",
+          "rendering": "diorama",
+          "src": "assets/photo-03-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-e-full.webp",
+          "referenceId": "photo-10",
+          "revision": "fb07a45e"
+        },
+        {
+          "id": "a",
+          "label": "После игры",
+          "src": "assets/photo-03-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-03-a-full.webp",
+          "title": "После игры",
+          "referenceId": "photo-10",
+          "revision": "98b357a7"
+        },
         {
           "id": "d",
           "label": "Город на ките",
@@ -805,11 +920,6 @@
           "referenceId": "photo-142",
           "revision": "4c7810e3"
         }
-      ],
-      "retouching": [
-        "c",
-        "e",
-        "a"
       ]
     },
     {
@@ -966,13 +1076,65 @@
         "height": 1200,
         "full": "assets/photo-04-original-full.webp"
       },
-      "variants": [],
-      "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "b"
+      "variants": [
+        {
+          "id": "c",
+          "label": "Ривьера на двоих",
+          "title": "Ривьера на двоих",
+          "rendering": "cinema",
+          "src": "assets/photo-04-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-04-c-full.webp",
+          "referenceId": "photo-129",
+          "revision": "3fa8445b"
+        },
+        {
+          "id": "d",
+          "label": "Дом, который гуляет",
+          "title": "Дом, который гуляет",
+          "rendering": "animation",
+          "src": "assets/photo-04-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-04-d-full.webp",
+          "referenceId": "photo-10",
+          "revision": "15443855"
+        },
+        {
+          "id": "e",
+          "label": "Город в чайнике",
+          "title": "Город в чайнике",
+          "rendering": "diorama",
+          "src": "assets/photo-04-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-04-e-full.webp",
+          "referenceId": "photo-129",
+          "revision": "4e29f4fc"
+        },
+        {
+          "id": "a",
+          "label": "Домашний вечер",
+          "src": "assets/photo-04-a.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-04-a-full.webp",
+          "title": "Домашний вечер",
+          "referenceId": "photo-129",
+          "revision": "e577057e"
+        },
+        {
+          "id": "b",
+          "label": "По ту сторону зеркала",
+          "src": "assets/photo-04-b.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-04-b-full.webp",
+          "title": "По ту сторону зеркала",
+          "referenceId": "photo-142",
+          "revision": "2d589234"
+        }
       ]
     },
     {
@@ -1914,6 +2076,53 @@
       },
       "variants": [
         {
+          "id": "c",
+          "label": "Шёлковый путь",
+          "title": "Шёлковый путь",
+          "rendering": "cinema",
+          "src": "assets/photo-05-c.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-c-full.webp",
+          "referenceId": "photo-10",
+          "revision": "b4976385"
+        },
+        {
+          "id": "d",
+          "label": "Гонка морских шаров",
+          "title": "Гонка морских шаров",
+          "rendering": "animation",
+          "src": "assets/photo-05-d.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-d-full.webp",
+          "referenceId": "photo-129",
+          "revision": "0520e84a"
+        },
+        {
+          "id": "e",
+          "label": "Клубничная экспедиция",
+          "title": "Клубничная экспедиция",
+          "rendering": "diorama",
+          "src": "assets/photo-05-e.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-e-full.webp",
+          "referenceId": "photo-142",
+          "revision": "7e96b243"
+        },
+        {
+          "id": "extra1",
+          "label": "После вручения",
+          "src": "assets/photo-05-extra1.webp",
+          "width": 1200,
+          "height": 800,
+          "full": "assets/photo-05-extra1-full.webp",
+          "title": "После вручения",
+          "referenceId": "photo-129",
+          "revision": "262b0ed1"
+        },
+        {
           "id": "b",
           "label": "Выпускной",
           "src": "assets/photo-05-b.webp",
@@ -1926,11 +2135,7 @@
         }
       ],
       "retouching": [
-        "c",
-        "d",
-        "e",
-        "a",
-        "extra1"
+        "a"
       ]
     },
     {
@@ -2365,8 +2570,8 @@
   ],
   "counts": {
     "originals": 133,
-    "generated": 13,
+    "generated": 33,
     "groups": 22,
-    "totalImages": 146
+    "totalImages": 166
   }
 }
