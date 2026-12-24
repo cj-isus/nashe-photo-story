@@ -418,6 +418,7 @@ import { mountSpotlights } from './spotlight.js?v=1';
         const title = state.scope === 'series' ? state.film[index].scene.title : state.groups.get(photo.groupId)?.title;
         button.setAttribute('aria-label', `Кадр ${index + 1}: ${title}`);
         const image = createImage(photo, state.scope === 'series' ? state.film[index].scene : photo.original);
+        image.fetchPriority = 'low';
         image.alt = '';
         button.append(image);
         return button;
@@ -458,6 +459,7 @@ import { mountSpotlights } from './spotlight.js?v=1';
     if (ui.originalImage.getAttribute('src') === source) return;
     const error = ui.originalFrame.querySelector('.compare-error');
     error.textContent = '';
+    ui.originalImage.removeAttribute('src');
     ui.originalImage.onerror = () => { error.textContent = 'Не удалось загрузить оригинал'; };
     ui.originalImage.alt = `Оригинал — ${state.groups.get(photo.groupId)?.title || 'Наш момент'}`;
     ui.originalImage.src = source;
@@ -485,6 +487,14 @@ import { mountSpotlights } from './spotlight.js?v=1';
     if (ui.image) {
       const request = ++imageRequest;
       const media = ui.image.closest('.viewer-media') || ui.image.parentElement;
+      // The browser otherwise keeps painting the last photo under the new caption.
+      const nextImage = new Image();
+      nextImage.id = 'viewer-image';
+      nextImage.draggable = false;
+      nextImage.decoding = 'async';
+      nextImage.fetchPriority = 'high';
+      ui.image.replaceWith(nextImage);
+      ui.image = nextImage;
       media?.classList.add('is-loading');
       media?.classList.remove('has-error');
       media?.setAttribute('aria-busy', 'true');
@@ -506,6 +516,9 @@ import { mountSpotlights } from './spotlight.js?v=1';
       ui.image.alt = `${state.groups.get(photo.groupId)?.title || 'Наш момент'} — ${version.label}`;
       ui.image.width = version.width || photo.width;
       ui.image.height = version.height || photo.height;
+      if (version.full && version.src !== version.full) {
+        ui.image.srcset = mediaURL(version) + ' 1x, ' + mediaURL(version, true) + ' 2x';
+      }
       ui.image.src = mediaURL(version, true);
     }
     updateDiagnostics();
