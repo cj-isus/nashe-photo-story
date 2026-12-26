@@ -328,7 +328,21 @@
         "height": 900,
         "full": "assets/photo-129-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Ветер с Босфора",
+          "title": "Ветер с Босфора",
+          "type": "real",
+          "ordinal": 17,
+          "revision": "bba72b85",
+          "referenceId": "photo-129",
+          "src": "assets/photo-129-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-129-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-138",
@@ -432,7 +446,21 @@
         "height": 900,
         "full": "assets/photo-40-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Первый дубль",
+          "title": "Первый дубль",
+          "type": "real",
+          "ordinal": 4,
+          "revision": "c26f2728",
+          "referenceId": "photo-119",
+          "src": "assets/photo-40-extra2.webp",
+          "width": 760,
+          "height": 428,
+          "full": "assets/photo-40-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-41",
@@ -1313,7 +1341,21 @@
         "height": 900,
         "full": "assets/photo-46-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Поцелуй на расстоянии",
+          "title": "Поцелуй на расстоянии",
+          "type": "fantasy",
+          "ordinal": 39,
+          "revision": "37a8482d",
+          "referenceId": "photo-46",
+          "src": "assets/photo-46-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-46-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-45",
@@ -1326,7 +1368,21 @@
         "height": 900,
         "full": "assets/photo-45-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Первый звук",
+          "title": "Первый звук",
+          "type": "fantasy",
+          "ordinal": 36,
+          "revision": "c6e2567a",
+          "referenceId": "photo-45",
+          "src": "assets/photo-45-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-45-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-44",
@@ -1339,7 +1395,21 @@
         "height": 900,
         "full": "assets/photo-44-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Вечерняя починка",
+          "title": "Вечерняя починка",
+          "type": "fantasy",
+          "ordinal": 33,
+          "revision": "9299e8c1",
+          "referenceId": "photo-44",
+          "src": "assets/photo-44-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-44-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-04",
@@ -1424,7 +1494,21 @@
         "height": 900,
         "full": "assets/photo-31-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Ветер с моря",
+          "title": "Ветер с моря",
+          "type": "real",
+          "ordinal": 1,
+          "revision": "443d1104",
+          "referenceId": "photo-31",
+          "src": "assets/photo-31-extra2.webp",
+          "width": 760,
+          "height": 428,
+          "full": "assets/photo-31-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-30",
@@ -1437,7 +1521,21 @@
         "height": 900,
         "full": "assets/photo-30-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Дыхание кита",
+          "title": "Дыхание кита",
+          "type": "fantasy",
+          "ordinal": 30,
+          "revision": "22db6d9f",
+          "referenceId": "photo-30",
+          "src": "assets/photo-30-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-30-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-29",
@@ -1450,7 +1548,21 @@
         "height": 900,
         "full": "assets/photo-29-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "За поворотом",
+          "title": "За поворотом",
+          "type": "real",
+          "ordinal": 13,
+          "revision": "a53be406",
+          "referenceId": "photo-31",
+          "src": "assets/photo-29-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-29-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-28",
@@ -1463,7 +1575,21 @@
         "height": 900,
         "full": "assets/photo-28-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Третий спутник",
+          "title": "Третий спутник",
+          "type": "fantasy",
+          "ordinal": 27,
+          "revision": "ccd47b2b",
+          "referenceId": "photo-28",
+          "src": "assets/photo-28-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-28-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-27",
@@ -1476,7 +1602,21 @@
         "height": 900,
         "full": "assets/photo-27-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "По нитке света",
+          "title": "По нитке света",
+          "type": "fantasy",
+          "ordinal": 24,
+          "revision": "524e8181",
+          "referenceId": "photo-27",
+          "src": "assets/photo-27-extra2.webp",
+          "width": 760,
+          "height": 760,
+          "full": "assets/photo-27-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-25",
@@ -1489,7 +1629,21 @@
         "height": 900,
         "full": "assets/photo-25-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Прилив наоборот",
+          "title": "Прилив наоборот",
+          "type": "fantasy",
+          "ordinal": 21,
+          "revision": "4f29a5b8",
+          "referenceId": "photo-25",
+          "src": "assets/photo-25-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-25-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-26",
@@ -1502,7 +1656,21 @@
         "height": 900,
         "full": "assets/photo-26-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Перед грозой",
+          "title": "Перед грозой",
+          "type": "fantasy",
+          "ordinal": 18,
+          "revision": "c977a3cb",
+          "referenceId": "photo-26",
+          "src": "assets/photo-26-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-26-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-24",
@@ -1997,7 +2165,21 @@
         "height": 1200,
         "full": "assets/photo-64-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Стоп-кадр",
+          "title": "Стоп-кадр",
+          "type": "studio",
+          "ordinal": 15,
+          "revision": "5d2e51ba",
+          "referenceId": "photo-57",
+          "src": "assets/photo-64-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-64-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-63",
@@ -2075,7 +2257,21 @@
         "height": 900,
         "full": "assets/photo-58-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Два цвета",
+          "title": "Два цвета",
+          "type": "studio",
+          "ordinal": 6,
+          "revision": "2b2d357e",
+          "referenceId": "photo-31",
+          "src": "assets/photo-58-extra2.webp",
+          "width": 760,
+          "height": 428,
+          "full": "assets/photo-58-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-57",
@@ -2088,7 +2284,21 @@
         "height": 900,
         "full": "assets/photo-57-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "На краю ночи",
+          "title": "На краю ночи",
+          "type": "fantasy",
+          "ordinal": 2,
+          "revision": "b2f81e3e",
+          "referenceId": "photo-57",
+          "src": "assets/photo-57-extra2.webp",
+          "width": 760,
+          "height": 428,
+          "full": "assets/photo-57-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-56",
@@ -2101,7 +2311,21 @@
         "height": 900,
         "full": "assets/photo-56-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Тёплый хлеб",
+          "title": "Тёплый хлеб",
+          "type": "real",
+          "ordinal": 7,
+          "revision": "c5b0438a",
+          "referenceId": "photo-31",
+          "src": "assets/photo-56-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-56-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-55",
@@ -2114,7 +2338,21 @@
         "height": 900,
         "full": "assets/photo-55-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Бюро погоды",
+          "title": "Бюро погоды",
+          "type": "fantasy",
+          "ordinal": 11,
+          "revision": "ebf4bc69",
+          "referenceId": "photo-119",
+          "src": "assets/photo-55-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-55-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-71",
@@ -2342,7 +2580,21 @@
         "height": 900,
         "full": "assets/photo-75-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Земля в цвету",
+          "title": "Земля в цвету",
+          "type": "real",
+          "ordinal": 10,
+          "revision": "42bf8c55",
+          "referenceId": "photo-31",
+          "src": "assets/photo-75-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-75-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-76",
@@ -2407,7 +2659,21 @@
         "height": 900,
         "full": "assets/photo-74-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Вверх по течению",
+          "title": "Вверх по течению",
+          "type": "studio",
+          "ordinal": 40,
+          "revision": "ee0164f2",
+          "referenceId": "photo-74",
+          "src": "assets/photo-74-extra2.webp",
+          "width": 760,
+          "height": 760,
+          "full": "assets/photo-74-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-72",
@@ -2420,7 +2686,21 @@
         "height": 900,
         "full": "assets/photo-72-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Фотография на память",
+          "title": "Фотография на память",
+          "type": "studio",
+          "ordinal": 12,
+          "revision": "3ea61dc6",
+          "referenceId": "photo-31",
+          "src": "assets/photo-72-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-72-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-19",
@@ -2793,7 +3073,21 @@
         "height": 900,
         "full": "assets/photo-92-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Одна спичка",
+          "title": "Одна спичка",
+          "type": "studio",
+          "ordinal": 37,
+          "revision": "0b9383ab",
+          "referenceId": "photo-92",
+          "src": "assets/photo-92-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-92-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-91",
@@ -2806,7 +3100,21 @@
         "height": 900,
         "full": "assets/photo-91-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Пружина",
+          "title": "Пружина",
+          "type": "studio",
+          "ordinal": 34,
+          "revision": "f5e80934",
+          "referenceId": "photo-91",
+          "src": "assets/photo-91-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-91-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-90",
@@ -2819,7 +3127,21 @@
         "height": 900,
         "full": "assets/photo-90-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Поздний сеанс",
+          "title": "Поздний сеанс",
+          "type": "real",
+          "ordinal": 16,
+          "revision": "cd47f7d5",
+          "referenceId": "photo-31",
+          "src": "assets/photo-90-extra2.webp",
+          "width": 760,
+          "height": 760,
+          "full": "assets/photo-90-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-93",
@@ -2832,7 +3154,21 @@
         "height": 960,
         "full": "assets/photo-93-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Невесомая сервировка",
+          "title": "Невесомая сервировка",
+          "type": "studio",
+          "ordinal": 31,
+          "revision": "68afa8b3",
+          "referenceId": "photo-119",
+          "src": "assets/photo-93-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-93-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-89",
@@ -2845,7 +3181,21 @@
         "height": 900,
         "full": "assets/photo-89-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Две силы",
+          "title": "Две силы",
+          "type": "studio",
+          "ordinal": 28,
+          "revision": "c25906a0",
+          "referenceId": "photo-89",
+          "src": "assets/photo-89-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-89-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-88",
@@ -2858,7 +3208,21 @@
         "height": 900,
         "full": "assets/photo-88-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Стрела света",
+          "title": "Стрела света",
+          "type": "studio",
+          "ordinal": 25,
+          "revision": "63855bb6",
+          "referenceId": "photo-88",
+          "src": "assets/photo-88-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-88-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-94",
@@ -2871,7 +3235,21 @@
         "height": 900,
         "full": "assets/photo-94-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "По ту сторону брызг",
+          "title": "По ту сторону брызг",
+          "type": "studio",
+          "ordinal": 22,
+          "revision": "acf5eb9b",
+          "referenceId": "photo-31",
+          "src": "assets/photo-94-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-94-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-87",
@@ -2884,7 +3262,21 @@
         "height": 900,
         "full": "assets/photo-87-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Комната на боку",
+          "title": "Комната на боку",
+          "type": "studio",
+          "ordinal": 19,
+          "revision": "7d3c5d2f",
+          "referenceId": "photo-87",
+          "src": "assets/photo-87-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-87-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-86",
@@ -2897,7 +3289,21 @@
         "height": 900,
         "full": "assets/photo-86-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Зелёный сигнал",
+          "title": "Зелёный сигнал",
+          "type": "fantasy",
+          "ordinal": 8,
+          "revision": "58c2dd77",
+          "referenceId": "photo-57",
+          "src": "assets/photo-86-extra2.webp",
+          "width": 760,
+          "height": 760,
+          "full": "assets/photo-86-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-85",
@@ -3305,7 +3711,21 @@
         "height": 900,
         "full": "assets/photo-111-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "До свистка",
+          "title": "До свистка",
+          "type": "real",
+          "ordinal": 38,
+          "revision": "f04792ac",
+          "referenceId": "photo-111",
+          "src": "assets/photo-111-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-111-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-110",
@@ -3318,7 +3738,21 @@
         "height": 900,
         "full": "assets/photo-110-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Первая клубника",
+          "title": "Первая клубника",
+          "type": "real",
+          "ordinal": 35,
+          "revision": "9cd24660",
+          "referenceId": "photo-110",
+          "src": "assets/photo-110-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-110-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-109",
@@ -3331,7 +3765,21 @@
         "height": 900,
         "full": "assets/photo-109-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Восемь секунд",
+          "title": "Восемь секунд",
+          "type": "real",
+          "ordinal": 32,
+          "revision": "a8623b29",
+          "referenceId": "photo-109",
+          "src": "assets/photo-109-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-109-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-118",
@@ -3344,7 +3792,21 @@
         "height": 900,
         "full": "assets/photo-118-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Дождь на двоих",
+          "title": "Дождь на двоих",
+          "type": "real",
+          "ordinal": 29,
+          "revision": "bb1b90de",
+          "referenceId": "photo-118",
+          "src": "assets/photo-118-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-118-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-117",
@@ -3357,7 +3819,21 @@
         "height": 900,
         "full": "assets/photo-117-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Земля внизу",
+          "title": "Земля внизу",
+          "type": "real",
+          "ordinal": 26,
+          "revision": "29431e14",
+          "referenceId": "photo-117",
+          "src": "assets/photo-117-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-117-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-116",
@@ -3370,7 +3846,21 @@
         "height": 900,
         "full": "assets/photo-116-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Дежурный по небу",
+          "title": "Дежурный по небу",
+          "type": "fantasy",
+          "ordinal": 14,
+          "revision": "5c516fcc",
+          "referenceId": "photo-31",
+          "src": "assets/photo-116-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-116-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-115",
@@ -3383,7 +3873,21 @@
         "height": 900,
         "full": "assets/photo-115-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Гонка по соли",
+          "title": "Гонка по соли",
+          "type": "real",
+          "ordinal": 23,
+          "revision": "a6a297b4",
+          "referenceId": "photo-115",
+          "src": "assets/photo-115-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-115-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-114",
@@ -3396,7 +3900,21 @@
         "height": 900,
         "full": "assets/photo-114-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Лишний пончик",
+          "title": "Лишний пончик",
+          "type": "real",
+          "ordinal": 20,
+          "revision": "fc50a807",
+          "referenceId": "photo-114",
+          "src": "assets/photo-114-extra2.webp",
+          "width": 507,
+          "height": 760,
+          "full": "assets/photo-114-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-120",
@@ -3409,7 +3927,21 @@
         "height": 900,
         "full": "assets/photo-120-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Почта дракона",
+          "title": "Почта дракона",
+          "type": "fantasy",
+          "ordinal": 5,
+          "revision": "d5d652a8",
+          "referenceId": "photo-31",
+          "src": "assets/photo-120-extra2.webp",
+          "width": 760,
+          "height": 428,
+          "full": "assets/photo-120-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-119",
@@ -3422,7 +3954,21 @@
         "height": 900,
         "full": "assets/photo-119-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "Красная дорожка",
+          "title": "Красная дорожка",
+          "type": "studio",
+          "ordinal": 3,
+          "revision": "a6c62831",
+          "referenceId": "photo-31",
+          "src": "assets/photo-119-extra2.webp",
+          "width": 760,
+          "height": 428,
+          "full": "assets/photo-119-extra2-full.webp"
+        }
+      ]
     },
     {
       "id": "photo-127",
@@ -3435,13 +3981,27 @@
         "height": 1200,
         "full": "assets/photo-127-original-full.webp"
       },
-      "variants": []
+      "variants": [
+        {
+          "id": "extra2",
+          "label": "До закрытия",
+          "title": "До закрытия",
+          "type": "studio",
+          "ordinal": 9,
+          "revision": "c092c6f2",
+          "referenceId": "photo-119",
+          "src": "assets/photo-127-extra2.webp",
+          "width": 760,
+          "height": 507,
+          "full": "assets/photo-127-extra2-full.webp"
+        }
+      ]
     }
   ],
   "counts": {
     "originals": 133,
-    "generated": 118,
+    "generated": 158,
     "groups": 22,
-    "totalImages": 251
+    "totalImages": 291
   }
 }
