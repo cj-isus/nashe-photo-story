@@ -8,10 +8,10 @@
   <meta name="description" content="Наши фотографии и истории, которые мы могли бы прожить вместе.">
   <title>наше. — мы с тобой</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff776b' d='M20 36C-17 13 10-4 20 11C30-4 57 13 20 36'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./styles.css?v=atlas-1">
-  <link rel="stylesheet" href="./album-motion.css?v=atlas-1">
-  <link rel="stylesheet" href="./spotlight.css?v=atlas-1">
-  <script type="module" src="./app.js?v=atlas-1"></script>
+  <link rel="stylesheet" href="./styles.css?v=atlas-2">
+  <link rel="stylesheet" href="./album-motion.css?v=atlas-2">
+  <link rel="stylesheet" href="./spotlight.css?v=atlas-2">
+  <script type="module" src="./app.js?v=atlas-2"></script>
 </head>
 <body>
   <a class="skip" href="#content">К фотографиям</a>
@@ -20,6 +20,7 @@
     <symbol id="home" viewBox="0 0 24 24"><path d="m3 10 9-7.5 9 7.5v9a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2Z"/></symbol>
     <symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m4 19 5-5 2 2 5-5 5 5"/></symbol>
     <symbol id="cinema" viewBox="0 0 24 24"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm0 0L2 4.5 20 1l1 4.5ZM7 4l4 3.4M14 2.5l4 3.4"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3Z"/></symbol>
     <symbol id="stars" viewBox="0 0 24 24"><path d="M10 3c1 7 2 9 8 10-6 1-7 3-8 9-1-6-2-8-8-9 6-1 7-3 8-10Zm9-2v7m-3.5-3.5h7M19 18v4m-2-2h4"/></symbol>
     <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
     <symbol id="shuffle" viewBox="0 0 24 24"><path d="m17 3 4 4-4 4M3 17h3c5 0 6-10 11-10h4M17 13l4 4-4 4M3 7h3c2 0 3 2 4 4m4 4c1 1 2 2 3 2h4"/></symbol>
@@ -43,7 +44,8 @@
       <nav aria-label="Основное меню">
         <a href="./index.html?view=home" data-page="home"><svg><use href="#home"/></svg>Главная</a>
         <a href="./index.html?view=photos" data-page="photos"><svg><use href="#photo"/></svg>Фото</a>
-        <a href="./index.html?view=film" data-page="film"><svg><use href="#cinema"/></svg>Кинолента</a>
+        <a href="./index.html?view=film" data-page="film"><svg><use href="#stars"/></svg>Сцены</a>
+        <a href="./index.html?view=videos" data-page="videos" hidden><svg><use href="#video"/></svg>Видео</a>
         <a href="./index.html?view=saved" data-page="saved"><svg><use href="#heart"/></svg>Избранное<span id="saved-dot" hidden></span></a>
       </nav>
       <div class="tools">
@@ -60,7 +62,8 @@
           <div class="kicker"><svg><use href="#stars"/></svg><span id="hero-type"></span></div>
           <h1 id="hero-title" aria-live="polite"></h1>
           <div class="actions">
-            <button id="hero-open" class="primary pill"><svg><use href="#play"/></svg>Смотреть</button>
+            <button id="hero-open" class="primary pill"><svg><use href="#photo"/></svg>Открыть кадр</button>
+            <button id="hero-video" class="glass pill" hidden><svg><use href="#play"/></svg>Видео</button>
             <button class="round glass" id="hero-favorite" aria-label="В избранное"><svg><use href="#heart"/></svg></button>
           </div>
         </div>
@@ -73,7 +76,7 @@
     </section>
     <div id="library" class="wrap">
       <div id="search-box" hidden><label for="query"><svg><use href="#search"/></svg></label>
-        <input id="query" type="search" autocomplete="off" placeholder="Название кадра или альбома" aria-label="Поиск по названию">
+        <input id="query" type="search" autocomplete="off" placeholder="Фото, сцена или видео" aria-label="Поиск по названию">
         <button class="icon" id="cancel" aria-label="Закрыть поиск"><svg><use href="#close"/></svg></button>
       </div>
       <div id="collections"></div>
@@ -96,6 +99,7 @@
       <button class="round glass" id="viewer-prev" aria-label="Предыдущий кадр"><svg><use href="#left"/></svg></button>
       <div class="viewer-media">
         <figure id="viewer-original" hidden><img id="compare-image" alt=""><figcaption>Фото для сходства</figcaption></figure>
+        <video id="viewer-video" width="1440" height="900" controls playsinline preload="none" hidden></video>
         <figure id="picture"><img id="viewer-image" alt=""><figcaption>Сцена</figcaption></figure>
       </div>
       <button class="round glass" id="viewer-next" aria-label="Следующий кадр"><svg><use href="#right"/></svg></button>
@@ -105,6 +109,7 @@
       <button class="small" id="viewer-play"><svg><use href="#play"/></svg><span>Слайд-шоу</span></button>
       <button class="small" id="viewer-compare" aria-pressed="false"><svg><use href="#split"/></svg>Сравнить</button>
       <button class="small" id="viewer-variants"></button>
+      <button class="small" id="viewer-film" hidden></button>
     </div>
     <div id="viewer-thumbs" aria-label="Соседние кадры"></div>
   </dialog>

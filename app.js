@@ -1,8 +1,8 @@
 import { createLikeBurst } from './like-burst.js?v=1';
-import { route, link, onSwipe } from './motion-navigation.js?v=atlas-1';
-import { byId, icon, node, mediaURL, createImage, setHeart } from './motion-cards.js?v=atlas-1';
-import { makeIndex, selection, renderGrid } from './motion-grid.js?v=atlas-1';
-import { mountSpotlights } from './spotlight.js?v=atlas-1';
+import { route, link, onSwipe } from './motion-navigation.js?v=atlas-2';
+import { byId, icon, node, mediaURL, createImage, setHeart } from './motion-cards.js?v=atlas-2';
+import { makeIndex, selection, renderGrid } from './motion-grid.js?v=atlas-2';
+import { mountSpotlights } from './spotlight.js?v=atlas-2';
 
 (() => {
   'use strict';
@@ -13,6 +13,8 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
   const retry=byId('retry-load');
   const query=byId('query');
   const play=byId('viewer-play');
+  const video=byId('viewer-video');
+  const relatedFilm=byId('viewer-film');
   const compare=byId('viewer-compare');
   const switcher=byId('viewer-variants');
   const savedKey='our-little-album:favorites:v1';
@@ -66,17 +68,19 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     if(page==='search') query.focus({preventScroll:true});
   }
   function selectList(item) {
+    if(item.video) return state.videos;
     const list=selection(state);
-    if(state.page!=='home' && !(state.page==='photos'&&state.filter==='albums') && list.includes(item)) return list;
+    if(state.page!=='home' && !(state.page==='photos'&&state.filter==='albums') && list.includes(item)) return list.filter(v=>!v.video);
     return item.id==='original' ? item.group.photoIds.map(id=>state.items.get(id+':original')) : state.film;
   }
 
   function restore() {
-    const {page,filter,term,photo,scene}=route();
-    const item=state.items.get(photo+':'+scene)||state.items.get(photo+':original');
+    const {page,filter,term,photo,scene,video:movie}=route();
+    const item=state.items.get('video:'+movie)||state.items.get(photo+':'+scene)||state.items.get(photo+':original');
     const changed=page!==state.page||filter!==state.filter||term!==state.term;
     if(dialog.open && !item) {
       pause();
+      clearVideo();
       dialog.close();
       document.documentElement.classList.remove('viewer-open');
       byId('viewer-image').removeAttribute('src');
@@ -118,7 +122,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     state.sequence=sequence;
     state.index=Math.max(0,sequence.indexOf(item));
     if(push) history.pushState({viewer:true},'',link(state.page,state.filter,state.term,item));
-    renderViewer();
+    renderViewer(push);
   }
   function close() {
     pause();
@@ -128,11 +132,11 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
       restore();
     }
   }
-  function navigate(delta) {
+  function navigate(delta,startVideo=true) {
     const count=state.sequence.length;
     state.index=(state.index+delta+count)%count;
     history.replaceState(history.state,'',link(state.page,state.filter,state.term,current()));
-    renderViewer();
+    renderViewer(startVideo);
   }
   function showRelated() {
     pause();
@@ -186,28 +190,71 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     img.src=mediaURL(source,true);
     img.onerror=()=>notify('Не удалось загрузить фото',true);
   }
-  function renderViewer() {
+  function clearVideo() {
+    if(video.hasAttribute('src')) {
+      video.pause();
+      video.removeAttribute('src');
+      video.removeAttribute('poster');
+      video.load();
+    }
+    video.hidden=true;
+    dialog.classList.remove('has-video');
+  }
+  function renderViewer(startVideo=false) {
     const item=current();
+    clearVideo();
+    const isMovie=!!item.video;
     const isPhoto=item.id==='original';
+    byId('viewer-prev').setAttribute('aria-label', isMovie?'Предыдущее видео':'Предыдущий кадр');
+    byId('viewer-next').setAttribute('aria-label', isMovie?'Следующее видео':'Следующий кадр');
+    const picture=byId('picture');
+    picture.hidden=isMovie;
+    play.hidden=isMovie;
+    compare.hidden=isMovie;
+    relatedFilm.hidden=!(item.videoKey||isMovie);
+    relatedFilm.innerHTML=isMovie?icon('photo')+'Открыть кадр':icon('play')+'Смотреть видео';
+    relatedFilm.onclick=()=>{
+      pause();
+      state.sequence=isMovie?state.film:state.videos;
+      state.index=state.sequence.indexOf(state.items.get(isMovie?item.posterKey:item.videoKey));
+      navigate(0);
+    };
     const seq=state.sequence;
     const one=seq.length<2;
     const versions=state.film.filter(v=>v.photoId===item.photoId);
     const related=seq[0]?.key===item.photoId+':original' && seq[1]?.id && seq[1]?.id!=='original' && seq[1]===versions[0];
-    byId('viewer-count').textContent=(isPhoto?'Фотографии':'Кинолента · '+item.subtitle)+'   /   '+(state.index+1)+' из '+seq.length;
+    byId('viewer-count').textContent=(isMovie?'Видео':isPhoto?'Фотографии':'Сцены · '+item.subtitle)+'   /   '+(state.index+1)+' из '+seq.length;
     byId('viewer-title').textContent=item.title;
-    byId('viewer-prev').hidden=byId('viewer-next').hidden=play.hidden=one;
-    if(one) pause();
-    switcher.hidden=!versions.length;
+    byId('viewer-prev').hidden=byId('viewer-next').hidden=one;
+    play.hidden=one||isMovie;
+    if(one||isMovie) pause();
+    switcher.hidden=isMovie||!versions.length;
     switcher.innerHTML=icon(related?'left':'stars')+(related?'Все кадры':'Версии · '+versions.length);
     setHeart(favorite,state.favorites.has(item.key),item);
     like(state.favorites.has(item.key));
-    byId('viewer-download').href=mediaURL(item,true);
-    byId('viewer-download').download=item.title+' — '+item.photoId+'-'+item.id+'.webp';
+    byId('viewer-download').href=item.video||mediaURL(item,true);
+    byId('viewer-download').download=isMovie ? item.title+'.mp4' : item.title+' — '+item.photoId+'-'+item.id+'.webp';
     byId('viewer-copy').hidden=location.protocol==='file:';
     byId('viewer-status').textContent='';
     byId('message').textContent='';
     clearTimeout(slideTimer);
-    const picture=byId('picture');
+    if(isMovie) {
+      state.compare=false;
+      byId('viewer-original').hidden=true;
+      dialog.classList.remove('is-comparing');
+      dialog.classList.add('has-video');
+      byId('viewer-image').removeAttribute('src');
+      picture.setAttribute('aria-busy','false');
+      video.hidden=false;
+      video.setAttribute('aria-label',item.title+'. '+item.description);
+      video.poster=mediaURL(item,true);
+      video.src=item.video;
+      if(startVideo) video.play().catch(e=>{
+        if(e.name!=='AbortError'&&current()===item&&!video.error) notify('Нажми на видео для просмотра');
+      });
+      thumbnails();
+      return;
+    }
     const next=new Image(item.width,item.height);
     next.id='viewer-image';
     next.draggable=false;
@@ -264,7 +311,8 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     byId('shuffle-photo').onclick=()=>{
       const list=state.page==='home'||(state.page==='photos'&&state.filter==='albums') ? [...state.originals,...state.film] : selection(state);
       if(!list.length) return notify('Здесь пока нет кадров');
-      open(list[Math.floor(Math.random()*list.length)],list);
+      const pick=list[Math.floor(Math.random()*list.length)];
+      open(pick,list.filter(v=>!!v.video===!!pick.video));
     };
     byId('viewer-close').onclick=close;
     dialog.oncancel=e=>{e.preventDefault();close();};
@@ -286,10 +334,11 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     };
     compare.onclick=()=>{pause();state.compare=!state.compare;renderComparison();};
     switcher.onclick=showRelated;
-    onSwipe(dialog.querySelector('.viewer-media'),navigate);
+    video.onerror=()=>{if(current()?.video&&video.hasAttribute('src')) notify('Видео не загрузилось. Проверь подключение или скачай файл.',true);};
+    onSwipe(dialog.querySelector('.viewer-media'),d=>{if(!current()?.video) navigate(d);});
     window.addEventListener('keydown',e=>{
       if(dialog.open) {
-        if(['ArrowLeft','ArrowRight'].includes(e.key)) {
+        if(e.target!==video && ['ArrowLeft','ArrowRight'].includes(e.key)) {
           e.preventDefault();
           navigate(e.key==='ArrowRight'?1:-1);
         }
@@ -300,7 +349,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     window.addEventListener('storage',e=>{
       if(e.key===savedKey) {state.favorites=savedIds();syncSaved();}
     });
-    document.addEventListener('visibilitychange',()=>{if(document.hidden) pause();});
+    document.addEventListener('visibilitychange',()=>{if(document.hidden) {pause();video.pause();}});
   }
 
   function validateCatalog(catalog) {
@@ -316,6 +365,9 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
       group.photoIds.forEach(id=>grouped.add(id));
     }
     if(grouped.size!==ids.size) throw Error('Ungrouped photo');
+    for (const p of catalog.photos) {
+      if(p.variants.some(v=>v.referenceId && !ids.has(v.referenceId))) throw Error('Unknown reference');
+    }
     return catalog;
   }
   Object.defineProperty(window,'__albumDiagnostics',{get:()=>({
@@ -331,13 +383,14 @@ import { mountSpotlights } from './spotlight.js?v=atlas-1';
     retry.hidden=true;
     byId('site-status').textContent='Загружаем альбом…';
     try {
-      const response = await fetch('./catalog.json?v=atlas-1',{cache:'no-store'});
+      const response = await fetch('./catalog.json?v=atlas-2',{cache:'no-store'});
       if(!response.ok) throw Error('Catalog HTTP '+response.status);
       state.catalog = validateCatalog(await response.json());
       Object.assign(state,makeIndex(state.catalog));
       state.favorites=savedIds();
+      document.querySelector('nav [data-page=videos]').hidden=!state.videos.length;
       const n=state.originals.length;
-      byId('totals').textContent=n+' фото · '+state.film.length+' сцен';
+      byId('totals').textContent=n+' фото · '+state.film.length+' сцен'+(state.videos.length ? ' · '+state.videos.length+' видео' : '');
       hero=mountSpotlights(state,open);
       history.scrollRestoration='manual';
       restore();

@@ -14,6 +14,24 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(150px,1fr) auto auto;ga
 .viewer-media img{width:100%;height:100%;display:block;object-fit:contain;user-select:none;-webkit-user-drag:none}
 .viewer-media figcaption{display:none;position:absolute;bottom:8px;left:50%;transform:translateX(-50%);white-space:nowrap;line-height:1.2;font-size:13px;background:#100f12b3;border-radius:20px;padding:5px 13px}
 .is-comparing figcaption{display:block}
+#viewer-video{display:block;object-fit:contain;max-width:100%;width:100%;height:100%;min-width:0;min-height:0;background:#080809;border-radius:14px}
+#viewer-film{white-space:nowrap}
+@media(max-width:760px){
+  .has-video .stage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) 44px;gap:6px 12px}
+  .has-video .viewer-media{grid-area:1/1/2/3}
+  .has-video #viewer-video{border-radius:0}
+  .has-video #viewer-prev,.has-video #viewer-next{position:static;grid-row:2}
+  .has-video #viewer-prev{grid-column:1;justify-self:end}
+  .has-video #viewer-next{grid-column:2;justify-self:start}
+}
+@media(orientation:landscape) and (max-height:520px){
+  .has-video[open]{grid-template-rows:auto minmax(0,1fr)}
+  .has-video .viewer-options{display:none}
+  .has-video .stage{display:grid;grid-template-columns:46px 1fr 46px;grid-template-rows:minmax(0,1fr);gap:4px}
+  .has-video .viewer-media{grid-area:1/2}
+  .has-video #viewer-prev{grid-area:1/1}
+  .has-video #viewer-next{grid-area:1/3}
+}
 .viewer-options{justify-content:center;gap:9px}
 .small svg{width:18px;height:18px}
 .small[aria-pressed=true]{color:#ff9087;background:#ff766e25}
@@ -38,6 +56,9 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(150px,1fr) auto auto;ga
   .small svg{width:15px;height:15px}
   #viewer-title{font-size:20px}
   #viewer-thumbs{padding-inline:12px}
+}
+@media(max-width:525px) and (min-height:521px){
+  .viewer-options:has(#viewer-film:not([hidden])):has(#viewer-compare:not([hidden])){display:grid;grid-template-columns:repeat(2,minmax(0,156px));gap:7px;padding-inline:12px}
 }
 @media(max-height:520px){
   dialog[open]{gap:4px;padding-block:4px}

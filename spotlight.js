@@ -1,5 +1,5 @@
-import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-1';
-import { onSwipe } from './motion-navigation.js?v=atlas-1';
+import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-2';
+import { onSwipe } from './motion-navigation.js?v=atlas-2';
 
 export function mountSpotlights(state, open) {
   const covers = state.recent.filter(item=>item.ordinal <= 6);
@@ -21,8 +21,12 @@ export function mountSpotlights(state, open) {
   function paint(item) {
     previous=item;
     state.hero=item;
-    byId('hero-type').textContent='Кинолента  ·  '+item.subtitle;
-    byId('hero-open').setAttribute('aria-label','Смотреть — '+item.title);
+    byId('hero-type').textContent='Сцены  ·  '+item.subtitle;
+    byId('hero-open').setAttribute('aria-label','Открыть кадр — '+item.title);
+    const video=byId('hero-video');
+    video.hidden=!item.videoKey;
+    video.onclick=item.videoKey ? ()=>open(state.items.get(item.videoKey),state.videos) : null;
+    if(item.videoKey) video.setAttribute('aria-label','Смотреть видео — '+state.items.get(item.videoKey).title);
     title.classList.toggle('long',item.title.length>13);
     const words=item.title.split(' ');
     title.textContent=words.shift()+' ';

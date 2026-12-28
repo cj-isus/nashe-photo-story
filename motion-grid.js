@@ -1,5 +1,5 @@
-import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-1';
-import { link } from './motion-navigation.js?v=atlas-1';
+import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-2';
+import { link } from './motion-navigation.js?v=atlas-2';
 
 export const types = {real:'Как в жизни', fantasy:'Фантастика', studio:'Арт', archive:'Первая серия'};
 const fold = value => value.toLocaleLowerCase('ru').replaceAll('ё','е').trim();
@@ -27,7 +27,22 @@ export function makeIndex(catalog) {
   film.sort((a,b)=>(a.ordinal||Infinity)-(b.ordinal||Infinity));
   const recent = film.filter(i => i.ordinal);
   const albums = Array.from(groups.values(),g=>items.get(g.coverId+':original'));
-  return {groups,items,originals,film,recent,albums};
+  const premieres = recent.filter(item=>item.ordinal>236);
+  const videos = (catalog.videos || []).map(meta=>{
+    const still = recent.find(item=>item.ordinal===meta.poster);
+    const seconds = Math.round(meta.seconds);
+    const duration = Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+    const clip = {...still, id:meta.id, key:'video:'+meta.id, title:meta.title, subtitle:meta.genre,
+      match:fold([meta.title,meta.genre,meta.description,'видео ролик фильм клип'].join(' ')),
+      video:meta.src, posterKey:still.key, duration, description:meta.description };
+    items.set(clip.key,clip);
+    for (const n of meta.scenes || [meta.poster]) {
+      const image=recent.find(item=>item.ordinal===n);
+      if(image) image.videoKey=clip.key;
+    }
+    return clip;
+  });
+  return {groups,items,originals,film,recent,albums,videos,premieres};
 }
 
 export function selection(state) {
@@ -37,12 +52,14 @@ export function selection(state) {
     const group = groups.get(filter);
     return group ? group.photoIds.map(id=>items.get(id+':original')) : originals;
   }
+  if (page === 'videos') return state.videos;
   if (page === 'saved') return [...favorites].reverse().map(key=>items.get(key)).filter(Boolean);
   if (page === 'search') {
     const words = fold(term).split(/\s+/);
-    return [...originals,...film].filter(item=>words.every(w=>item.match.includes(w)));
+    return [...originals,...film,...state.videos].filter(item=>words.every(w=>item.match.includes(w)));
   }
-  if (page === 'film' && filter === 'new') return recent;
+  if (page === 'film' && filter === 'new') return [...state.premieres,...recent.filter(item=>item.ordinal<=236)];
+  if (page === 'film' && filter === 'latest') return state.premieres;
   if (page === 'film' && Object.hasOwn(types,filter)) return film.filter(item=>item.type===filter);
   return film;
 }
@@ -67,7 +84,7 @@ function filters(state) {
   const el = node('div','filters');
   const {page,filter,film,albums,originals,recent} = state;
   const options = page==='film'
-    ? [['','Все',film.length],['new','Новые',recent.length],
+    ? [['','Все',film.length],['latest','Премьеры',state.premieres.length],['new','Все новые',recent.length],
       ...Object.entries(types).map(([k,name])=>[k,name,film.filter(x=>x.type===k).length])]
     : [['','Все фото',originals.length],['albums','Альбомы',albums.length]];
   for (const [id,label,count] of options) {
@@ -78,6 +95,10 @@ function filters(state) {
     button.dataset.page = page;
     button.dataset.filter = id;
     el.append(button);
+    if(filter===id && id) requestAnimationFrame(()=>{
+      if(!el.isConnected || el.scrollWidth<=el.clientWidth) return;
+      el.scrollLeft=button.offsetLeft-el.offsetLeft-(el.clientWidth-button.offsetWidth)/2;
+    });
   }
   return el;
 }
@@ -97,9 +118,11 @@ export function renderGrid(state, limit=batch) {
       section.append(heading(title,target,items.length,filter,true),grid);
       root.append(section);
     };
-    const promoted = new Set([2,17,15,5]);
-    const picks = recent.filter(item=>promoted.has(item.ordinal)).sort((a,b)=>[2,17,15,5].indexOf(a.ordinal)-[2,17,15,5].indexOf(b.ordinal));
-    row('Новые кадры',[...picks,...recent.filter(item=>!picks.includes(item))],'film','new');
+    const fresh=state.premieres.length ? state.premieres : recent;
+    const promoted=state.premieres.length ? [238,240,242,245] : [2,17,15,5];
+    const picks=promoted.map(n=>fresh.find(item=>item.ordinal===n)).filter(Boolean);
+    row('Новые сцены',[...picks,...fresh.filter(item=>!picks.includes(item))],'film',state.premieres.length ? 'latest' : 'new');
+    row('Видео',state.videos,'videos','');
     row('Наши альбомы',albums,'photos','albums',true);
     for (const type of ['real','fantasy','studio','archive']) {
       const list=film.filter(item=>item.type===type);
@@ -110,23 +133,25 @@ export function renderGrid(state, limit=batch) {
   }
   const seq = selection(state);
   const album = page==='photos' && filter==='albums';
-  const headingText = {photos:groups.get(filter)?.title || 'Фотографии',film:'Кинолента',
+  const headingText = {photos:groups.get(filter)?.title || 'Фотографии',film:'Сцены',videos:'Видео',
     saved:'Избранное',search:state.term.trim() ? 'Результаты' : 'Все кадры'}[page];
-  root.append(heading(headingText,null,album?null:seq.length));
+  const header=heading(headingText,null,album?null:seq.length);
+  if(page==='videos') header.querySelector('.total').textContent=seq.length+' видео';
+  root.append(header);
   if (page==='film'||page==='photos') root.append(filters(state));
   if (!seq.length) {
     const empty=node('div','empty');
     const saved=page==='saved';
     empty.innerHTML=icon(saved?'heart':'search');
     empty.append(node('h2','',saved?'Здесь будут любимые кадры':'Ничего не нашлось'),
-      node('p','',saved?'Нажми на сердечко, чтобы сохранить фото в этом браузере.':'Попробуй другое название кадра или альбома.'));
-    const action=node('button','pill primary',saved?'Открыть киноленту':'Сбросить поиск');
+      node('p','',saved?'Нажми на сердечко, чтобы сохранить фото или видео в этом браузере.':'Попробуй другое название кадра или альбома.'));
+    const action=node('button','pill primary',saved?'Смотреть сцены':'Сбросить поиск');
     action.dataset.page=saved?'film':'search';
     empty.append(action);
     root.append(empty);
     return;
   }
-  const grid=node('div','grid');
+  const grid=node('div',page==='videos'?'grid videos':'grid');
   const more=node('button','pill glass more');
   let shown=0;
   function show(n) {
