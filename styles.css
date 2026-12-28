@@ -100,6 +100,8 @@ h1{font:400 clamp(66px,6.65vw,128px)/1.07 var(--serif);letter-spacing:-.048em;te
 .runtime{display:flex;align-items:center;gap:6px;position:absolute;bottom:10px;right:10px;padding:5px 10px;background:#0b0b10bf;border:1px solid #ffffff36;backdrop-filter:blur(8px);font:600 13px/1.1 'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;border-radius:20px}
 .runtime svg{width:13px;height:13px}
 .grid.videos{--cols:3}
+.grid:not(.videos) .card:not(.album) .tile-image{aspect-ratio:1.26}
+@media(max-width:760px){.grid:not(.videos) .card:not(.album) .tile-image{aspect-ratio:1.21}}
 .grid.videos .tile-image{aspect-ratio:1.55}
 @media(max-width:960px){.grid.videos{--cols:2}}
 @media(max-width:540px){.grid.videos{--cols:1}.grid.videos .tile-image{aspect-ratio:1.6}.grid.videos .card strong{font-size:18px}}
@@ -113,6 +115,12 @@ h1{font:400 clamp(66px,6.65vw,128px)/1.07 var(--serif);letter-spacing:-.048em;te
 .filters button,.small{border-radius:30px;font-size:15px;background:#ffffff0d;min-height:42px;line-height:1.2;padding:0 18px;font-weight:550;white-space:nowrap}
 .filters button:hover,.small:hover,.more:hover{background:#ffffff1a}
 .filters [aria-pressed=true],.filters [aria-pressed=true]:hover{background:var(--white);color:var(--bg)}
+.filters.topics{margin-top:16px}
+.filters.topics button{min-height:44px}
+@media (max-width:620px){
+  .filters.topics{margin:12px 0 20px;gap:6px;flex-wrap:wrap}
+  .filters.topics button{font-size:13px;padding:0 12px}
+}
 .filters button span{opacity:.72;font-size:.85em;font-variant-numeric:tabular-nums}
 .more{margin:36px auto 0}
 #totals,.total,.empty p,#site-status{font-size:15px;color:var(--muted)}
@@ -234,3 +242,13 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding-block:27px 42px;
 @media(max-width:740px) and (min-width:500px){#hero-main{object-position:81% 19%!important}}
 @media(max-width:360px){#hero-main{object-position:82% 25%!important}}
 @media(min-width:761px) and (max-height:680px){.hero-panel{height:470px}}
+.film-heading .total{font:500 16px/1.1 system-ui,sans-serif;letter-spacing:0;color:var(--muted);vertical-align:middle}
+#watch-all{gap:9px;min-height:44px;height:auto;padding:0 18px;font-size:15px;line-height:1.2;background:var(--white);color:#110f13;font-weight:600;white-space:nowrap}
+#watch-all:hover{background:#ffdfd8}
+#watch-all svg{width:15px;height:15px}
+#watch-all span{font-size:.87em;color:#66565a;font-variant-numeric:tabular-nums}
+@media(max-width:540px){
+  #watch-all{font-size:14px;padding:0 13px;gap:6px}
+  .film-heading .total{font-size:14px}
+}
+@media(max-width:359px){#watch-all span{display:none}}

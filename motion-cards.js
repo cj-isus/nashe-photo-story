@@ -14,6 +14,10 @@ export function frameWord(count) {
 }
 export function createImage(item) {
   const img = new Image(item.width,item.height);
+  if (item.preview?.length===2) {
+    const [x,y]=item.preview;
+    img.style.objectPosition=x+'% '+y+'%';
+  }
   img.alt = '';
   img.loading = 'lazy';
   img.decoding = 'async';

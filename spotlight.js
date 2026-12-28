@@ -1,5 +1,5 @@
-import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-2';
-import { onSwipe } from './motion-navigation.js?v=atlas-2';
+import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-3';
+import { onSwipe } from './motion-navigation.js?v=atlas-3';
 
 export function mountSpotlights(state, open) {
   const covers = state.recent.filter(item=>item.ordinal <= 6);

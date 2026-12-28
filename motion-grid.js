@@ -1,5 +1,5 @@
-import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-2';
-import { link } from './motion-navigation.js?v=atlas-2';
+import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-3';
+import { link } from './motion-navigation.js?v=atlas-3';
 
 export const types = {real:'Как в жизни', fantasy:'Фантастика', studio:'Арт', archive:'Первая серия'};
 const fold = value => value.toLocaleLowerCase('ru').replaceAll('ё','е').trim();
@@ -8,6 +8,11 @@ const batch = 32;
 export function makeIndex(catalog) {
   const groups = new Map(catalog.groups.map(group => [group.id,group]));
   const items = new Map(), originals = [], film = [];
+  const topicIndex = new Map();
+  for (const {label,keywords,ids,keys} of catalog.topics || []) {
+    const terms=fold(label+' '+keywords);
+    for (const id of [...ids,...(keys||[])]) topicIndex.set(id, (topicIndex.get(id)||'')+' '+terms);
+  }
   for (const p of catalog.photos) {
     const group = groups.get(p.groupId);
     const number = group.photoIds.indexOf(p.id) + 1;
@@ -20,6 +25,8 @@ export function makeIndex(catalog) {
         item.subtitle = types[item.type];
       }
       item.match = fold(item.title+' '+item.subtitle+' '+(v===source ? 'фотографии снимки' : 'кинолента сцена'));
+      item.preview = catalog.framing?.[item.key];
+      item.match += topicIndex.get(item.ordinal || item.key) || '';
       items.set(item.key,item);
       (v === source ? originals : film).push(item);
     }
@@ -34,11 +41,15 @@ export function makeIndex(catalog) {
     const duration = Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
     const clip = {...still, id:meta.id, key:'video:'+meta.id, title:meta.title, subtitle:meta.genre,
       match:fold([meta.title,meta.genre,meta.description,'видео ролик фильм клип'].join(' ')),
-      video:meta.src, posterKey:still.key, duration, description:meta.description };
+      video:meta.src, posterKey:still.key, duration, seconds, description:meta.description, stills:[], cuts:meta.cuts };
     items.set(clip.key,clip);
     for (const n of meta.scenes || [meta.poster]) {
       const image=recent.find(item=>item.ordinal===n);
-      if(image) image.videoKey=clip.key;
+      if(image) {
+        image.videoKey=clip.key;
+        clip.stills.push(image);
+        clip.match += topicIndex.get(n) || '';
+      }
     }
     return clip;
   });
@@ -55,8 +66,13 @@ export function selection(state) {
   if (page === 'videos') return state.videos;
   if (page === 'saved') return [...favorites].reverse().map(key=>items.get(key)).filter(Boolean);
   if (page === 'search') {
-    const words = fold(term).split(/\s+/);
-    return [...originals,...film,...state.videos].filter(item=>words.every(w=>item.match.includes(w)));
+    const text=fold(term);
+    const all=[...originals,...film,...state.videos];
+    if(!text) return all;
+    const words=text.split(/\s+/);
+    const results=all.filter(item=>words.every(w=>item.match.includes(w)));
+    const rank=item=>fold(item.title).includes(text) ? 0 : 1;
+    return results.sort((a,b)=>rank(a)-rank(b));
   }
   if (page === 'film' && filter === 'new') return [...state.premieres,...recent.filter(item=>item.ordinal<=236)];
   if (page === 'film' && filter === 'latest') return state.premieres;
@@ -136,15 +152,40 @@ export function renderGrid(state, limit=batch) {
   const headingText = {photos:groups.get(filter)?.title || 'Фотографии',film:'Сцены',videos:'Видео',
     saved:'Избранное',search:state.term.trim() ? 'Результаты' : 'Все кадры'}[page];
   const header=heading(headingText,null,album?null:seq.length);
-  if(page==='videos') header.querySelector('.total').textContent=seq.length+' видео';
+  if(page==='videos') {
+    const total = seq.reduce((sum,m)=>sum+m.seconds,0);
+    const length = Math.floor(total/60)+':'+String(total%60).padStart(2,'0');
+    header.classList.add('film-heading');
+    const count=header.querySelector('.total');
+    count.textContent=String(seq.length);
+    header.querySelector('h1').append(' ',count);
+    if(seq.length>1) {
+      const start=node('button','pill');
+      start.id='watch-all';
+      start.innerHTML=icon('play')+'Смотреть все <span>'+length+'</span>';
+      header.append(start);
+    }
+  }
   root.append(header);
   if (page==='film'||page==='photos') root.append(filters(state));
+  if (page==='search' && !state.term.trim() && state.catalog.topics?.length) {
+    const topics=node('div','filters topics');
+    topics.setAttribute('role','group');
+    topics.setAttribute('aria-label','Популярные темы');
+    for (const label of ['Море','Космос','Магия','Зима','Музыка','Спорт','В дороге','Мастерская']) {
+      if (!state.catalog.topics.some(t=>t.label===label)) continue;
+      const button=node('button','',label);
+      button.dataset.topic=label;
+      topics.append(button);
+    }
+    root.append(topics);
+  }
   if (!seq.length) {
     const empty=node('div','empty');
     const saved=page==='saved';
     empty.innerHTML=icon(saved?'heart':'search');
     empty.append(node('h2','',saved?'Здесь будут любимые кадры':'Ничего не нашлось'),
-      node('p','',saved?'Нажми на сердечко, чтобы сохранить фото или видео в этом браузере.':'Попробуй другое название кадра или альбома.'));
+      node('p','',saved?'Нажми на сердечко, чтобы сохранить фото или видео в этом браузере.':'Попробуй другое название или тему, например «Море».'));
     const action=node('button','pill primary',saved?'Смотреть сцены':'Сбросить поиск');
     action.dataset.page=saved?'film':'search';
     empty.append(action);

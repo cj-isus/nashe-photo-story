@@ -1,8 +1,8 @@
 import { createLikeBurst } from './like-burst.js?v=1';
-import { route, link, onSwipe } from './motion-navigation.js?v=atlas-2';
-import { byId, icon, node, mediaURL, createImage, setHeart } from './motion-cards.js?v=atlas-2';
-import { makeIndex, selection, renderGrid } from './motion-grid.js?v=atlas-2';
-import { mountSpotlights } from './spotlight.js?v=atlas-2';
+import { route, link, onSwipe } from './motion-navigation.js?v=atlas-3';
+import { byId, icon, node, mediaURL, createImage, setHeart } from './motion-cards.js?v=atlas-3';
+import { makeIndex, selection, renderGrid } from './motion-grid.js?v=atlas-3';
+import { mountSpotlights } from './spotlight.js?v=atlas-3';
 
 (() => {
   'use strict';
@@ -14,6 +14,14 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
   const query=byId('query');
   const play=byId('viewer-play');
   const video=byId('viewer-video');
+  const through=byId('play-through');
+  let playingAll=false;
+  function setThrough(active) {
+    playingAll=active;
+    through.setAttribute('aria-pressed',String(active));
+    through.title=active?'Остановиться после этого ролика':'Перейти к следующему ролику после просмотра';
+    through.innerHTML=icon(active?'check':'play')+'Все подряд';
+  }
   const relatedFilm=byId('viewer-film');
   const compare=byId('viewer-compare');
   const switcher=byId('viewer-variants');
@@ -68,7 +76,13 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
     if(page==='search') query.focus({preventScroll:true});
   }
   function selectList(item) {
-    if(item.video) return state.videos;
+    if(item.video) {
+      if(state.page==='saved'||state.page==='search') {
+        const clips=selection(state).filter(i=>i.video);
+        if(clips.includes(item)) return clips;
+      }
+      return state.videos;
+    }
     const list=selection(state);
     if(state.page!=='home' && !(state.page==='photos'&&state.filter==='albums') && list.includes(item)) return list.filter(v=>!v.video);
     return item.id==='original' ? item.group.photoIds.map(id=>state.items.get(id+':original')) : state.film;
@@ -81,6 +95,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
     if(dialog.open && !item) {
       pause();
       clearVideo();
+      setThrough(false);
       dialog.close();
       document.documentElement.classList.remove('viewer-open');
       byId('viewer-image').removeAttribute('src');
@@ -209,14 +224,24 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
     byId('viewer-next').setAttribute('aria-label', isMovie?'Следующее видео':'Следующий кадр');
     const picture=byId('picture');
     picture.hidden=isMovie;
-    play.hidden=isMovie;
+    if(!isMovie) setThrough(false);
+    through.hidden=!isMovie||state.sequence.length<2;
+    if(isMovie) setThrough(playingAll);
     compare.hidden=isMovie;
     relatedFilm.hidden=!(item.videoKey||isMovie);
     relatedFilm.innerHTML=isMovie?icon('photo')+'Открыть кадр':icon('play')+'Смотреть видео';
     relatedFilm.onclick=()=>{
       pause();
-      state.sequence=isMovie?state.film:state.videos;
-      state.index=state.sequence.indexOf(state.items.get(isMovie?item.posterKey:item.videoKey));
+      if(isMovie) {
+        const cuts=item.cuts||[item.seconds/3,2*item.seconds/3];
+        const shown=video.currentTime>0 && video.readyState>=2;
+        state.sequence=item.stills;
+        state.index=shown?cuts.filter(t=>video.currentTime>=t).length:Math.max(0,item.stills.findIndex(x=>x.key===item.posterKey));
+        state.index=Math.min(state.index,state.sequence.length-1);
+      } else {
+        state.sequence=state.videos;
+        state.index=state.sequence.indexOf(state.items.get(item.videoKey));
+      }
       navigate(0);
     };
     const seq=state.sequence;
@@ -285,7 +310,14 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
       const target=e.target.closest('button,a');
       if(!target||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey) return;
       const data=target.dataset;
-      if(data.page) {
+      if(data.topic) {
+        query.value=data.topic;
+        query.dispatchEvent(new Event('input',{bubbles:true}));
+        if(!e.detail) query.focus({preventScroll:true});
+      } else if(target.id==='watch-all') {
+        setThrough(true);
+        open(state.videos[0],state.videos);
+      } else if(data.page) {
         e.preventDefault();
         page(data.page,data.filter||'');
       } else if(data.album) page('photos',data.album);
@@ -334,7 +366,27 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
     };
     compare.onclick=()=>{pause();state.compare=!state.compare;renderComparison();};
     switcher.onclick=showRelated;
-    video.onerror=()=>{if(current()?.video&&video.hasAttribute('src')) notify('Видео не загрузилось. Проверь подключение или скачай файл.',true);};
+    through.onclick=()=>{
+      setThrough(!playingAll);
+      if(playingAll&&video.paused) {
+        if(video.ended) navigate(1);
+        else video.play().catch(()=>notify('Нажми на видео для просмотра'));
+      }
+    };
+    video.onended=()=>{
+      if(!dialog.open || !current()?.video || !video.ended || !playingAll || document.hidden) return;
+      if(state.index<state.sequence.length-1) navigate(1);
+      else {
+        setThrough(false);
+        notify('Все видео просмотрены');
+      }
+    };
+    video.onerror=()=>{
+      if(current()?.video&&video.hasAttribute('src')) {
+        setThrough(false);
+        notify('Видео не загрузилось. Проверь подключение или скачай файл.',true);
+      }
+    };
     onSwipe(dialog.querySelector('.viewer-media'),d=>{if(!current()?.video) navigate(d);});
     window.addEventListener('keydown',e=>{
       if(dialog.open) {
@@ -368,6 +420,13 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
     for (const p of catalog.photos) {
       if(p.variants.some(v=>v.referenceId && !ids.has(v.referenceId))) throw Error('Unknown reference');
     }
+    const ordinals=new Set(catalog.photos.flatMap(p=>p.variants.map(v=>v.ordinal).filter(Boolean)));
+    const videos=new Set();
+    for(const video of catalog.videos||[]) {
+      if(!video.id||videos.has(video.id)||!video.src||!video.seconds||!video.scenes?.includes(video.poster)||
+         !video.scenes.every(id=>ordinals.has(id))) throw Error('Invalid video');
+      videos.add(video.id);
+    }
     return catalog;
   }
   Object.defineProperty(window,'__albumDiagnostics',{get:()=>({
@@ -383,7 +442,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-2';
     retry.hidden=true;
     byId('site-status').textContent='Загружаем альбом…';
     try {
-      const response = await fetch('./catalog.json?v=atlas-2',{cache:'no-store'});
+      const response = await fetch('./catalog.json?v=atlas-3',{cache:'no-store'});
       if(!response.ok) throw Error('Catalog HTTP '+response.status);
       state.catalog = validateCatalog(await response.json());
       Object.assign(state,makeIndex(state.catalog));
