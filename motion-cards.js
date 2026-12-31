@@ -7,10 +7,12 @@ export function node(tag, name, text) {
   if (text) el.textContent = text;
   return el;
 }
+const forms = new Intl.PluralRules('ru');
 export function frameWord(count) {
-  const lastTwo = count % 100;
-  if (lastTwo >= 11 && lastTwo <= 14) return 'кадров';
-  return count % 10 === 1 ? 'кадр' : count % 10 >= 2 && count % 10 <= 4 ? 'кадра' : 'кадров';
+  return ({one:'кадр',few:'кадра'})[forms.select(count)] || 'кадров';
+}
+export function sceneWord(count) {
+  return ({one:'сцена',few:'сцены'})[forms.select(count)] || 'сцен';
 }
 export function createImage(item) {
   const img = new Image(item.width,item.height);

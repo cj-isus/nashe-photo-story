@@ -252,3 +252,15 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding-block:27px 42px;
   .film-heading .total{font-size:14px}
 }
 @media(max-width:359px){#watch-all span{display:none}}
+
+.viewer-media figure{overflow:hidden;overflow:clip;touch-action:pan-y pinch-zoom}
+.viewer-media .zoomed{touch-action:none;cursor:grab}
+.viewer-media .dragging{cursor:grabbing}
+.viewer-media .zoomed img{will-change:transform}
+.viewer-media .zoomed:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.viewer-media figcaption{pointer-events:none}
+#viewer-zoom[aria-pressed=true]{color:var(--accent);background:#ff72601e}
+@media (max-width:345px){
+  .viewer-header .tools{gap:2px}
+  .viewer-header .tools .icon{min-width:42px}
+}

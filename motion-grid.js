@@ -1,5 +1,5 @@
-import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-3';
-import { link } from './motion-navigation.js?v=atlas-3';
+import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-5';
+import { link } from './motion-navigation.js?v=atlas-5';
 
 export const types = {real:'Как в жизни', fantasy:'Фантастика', studio:'Арт', archive:'Первая серия'};
 const fold = value => value.toLocaleLowerCase('ru').replaceAll('ё','е').trim();
@@ -41,7 +41,9 @@ export function makeIndex(catalog) {
     const duration = Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
     const clip = {...still, id:meta.id, key:'video:'+meta.id, title:meta.title, subtitle:meta.genre,
       match:fold([meta.title,meta.genre,meta.description,'видео ролик фильм клип'].join(' ')),
-      video:meta.src, posterKey:still.key, duration, seconds, description:meta.description, stills:[], cuts:meta.cuts };
+      video:meta.src+(meta.revision&&location.protocol!=='file:'?'?v='+meta.revision:''),
+      posterKey:still.key, duration, seconds:meta.seconds, fps:meta.fps||30,
+      description:meta.description, stills:[], cuts:meta.cuts||[] };
     items.set(clip.key,clip);
     for (const n of meta.scenes || [meta.poster]) {
       const image=recent.find(item=>item.ordinal===n);
@@ -153,7 +155,7 @@ export function renderGrid(state, limit=batch) {
     saved:'Избранное',search:state.term.trim() ? 'Результаты' : 'Все кадры'}[page];
   const header=heading(headingText,null,album?null:seq.length);
   if(page==='videos') {
-    const total = seq.reduce((sum,m)=>sum+m.seconds,0);
+    const total = Math.round(seq.reduce((sum,m)=>sum+m.seconds,0));
     const length = Math.floor(total/60)+':'+String(total%60).padStart(2,'0');
     header.classList.add('film-heading');
     const count=header.querySelector('.total');

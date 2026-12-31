@@ -76,3 +76,11 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(150px,1fr) auto auto;ga
 .has-video #viewer-status{bottom:auto;top:10px;max-width:min(90%,420px)}
 #play-through[aria-pressed=true]{color:var(--accent);background:#ff776b1c;box-shadow:inset 0 0 0 1px #ff776b55}
 @media(max-width:420px){.has-video .viewer-options .small{padding-inline:13px;font-size:13px}}
+@media(max-width:520px) {
+  #loop-video {width:42px;min-height:42px;justify-content:center;flex:none}
+  #loop-video svg {display:block;width:18px;height:18px;flex:none}
+  #loop-video span {display:none}
+}
+@media(max-width:360px){
+  .has-video .viewer-options .small {padding-inline:11px}
+}
