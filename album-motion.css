@@ -10,7 +10,7 @@
 #picture[aria-busy=true] img{opacity:0}
 @media(prefers-reduced-motion:no-preference){
   #picture[aria-busy=true]:after{animation:spin 1s linear infinite}
-  #hero-main{animation:appear .38s ease-out}
+  #hero-main:not(.refined){animation:appear .38s ease-out}
   .hero-copy,.grid,.collection{animation:slide .32s ease-out}
   dialog[open]{animation:appear .16s ease-out}
   .pill,.glass,.small,.icon,.tile,.save,nav a,.filters button{transition:background .18s,color .18s,border-color .18s,transform .15s}

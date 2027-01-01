@@ -1,5 +1,5 @@
-import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-5';
-import { onSwipe } from './motion-navigation.js?v=atlas-5';
+import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-6';
+import { onSwipe } from './motion-navigation.js?v=atlas-6';
 
 export function mountSpotlights(state, open) {
   const covers = state.recent.filter(item=>item.ordinal <= 6);
@@ -49,13 +49,33 @@ export function mountSpotlights(state, open) {
     photo.fetchPriority='high';
     photo.draggable=false;
     photo.style.objectPosition=(item.ordinal===4?'80%':item.ordinal===1?'78%':'81%')+' 21%';
-    photo.src=mediaURL(item,true);
-    if(previous) {
-      try { await photo.decode(); }
-      catch { photo.src=mediaURL(item); }
-      if(request!==token) return;
-      byId('hero-main').replaceWith(photo);
+    const full=mediaURL(item,true);
+    const preview=mediaURL(item);
+    if(!previous) {
+      // Keep a small, usable cover on slower connections.
+      photo.src=preview;
+      paint(item);
+      if(preview===full) return;
+      const large=photo.cloneNode(false);
+      large.classList.add('refined');
+      large.src=full;
+      try { await large.decode(); }
+      catch { return; }
+      if(photo.isConnected && previous===item) photo.replaceWith(large);
+      return;
     }
+    photo.src=full;
+    try { await photo.decode(); }
+    catch {
+      photo.src=preview;
+      try { await photo.decode(); }
+      catch {
+        if(request===token) at=covers.indexOf(previous);
+        return;
+      }
+    }
+    if(request!==token) return;
+    byId('hero-main').replaceWith(photo);
     paint(item);
   }
   byId('hero-prev').onclick=()=>show(at-1);

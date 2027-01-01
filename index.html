@@ -8,10 +8,10 @@
   <meta name="description" content="Наши фотографии и истории, которые мы могли бы прожить вместе.">
   <title>наше. — мы с тобой</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff776b' d='M20 36C-17 13 10-4 20 11C30-4 57 13 20 36'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./styles.css?v=atlas-5">
-  <link rel="stylesheet" href="./album-motion.css?v=atlas-5">
-  <link rel="stylesheet" href="./spotlight.css?v=atlas-5">
-  <script type="module" src="./app.js?v=atlas-5"></script>
+  <link rel="stylesheet" href="./styles.css?v=atlas-6">
+  <link rel="stylesheet" href="./album-motion.css?v=atlas-6">
+  <link rel="stylesheet" href="./spotlight.css?v=atlas-6">
+  <script type="module" src="./app.js?v=atlas-6"></script>
 </head>
 <body>
   <a class="skip" href="#content">К фотографиям</a>
@@ -34,7 +34,6 @@
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
     <symbol id="copy" viewBox="0 0 24 24"><path d="m9 15 6-6m-5 0 4-4a4 4 0 1 1 5 5l-4 4m-6-4-4 4a4 4 0 1 0 5 5l4-4"/></symbol>
-    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M3 15v6h6"/></symbol>
     <symbol id="split" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M12 2v20"/></symbol>
     <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q1 1 0 2L8 21q-2 1-2-1Z" stroke="none"/></symbol>
     <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
@@ -93,6 +92,15 @@
     <div class="viewer-header">
       <button id="viewer-close" class="round glass" aria-label="Закрыть" autofocus><svg><use href="#close"/></svg></button>
       <div class="viewer-info"><div id="viewer-count"></div><h2 id="viewer-title"></h2></div>
+      <div id="frame-steps" role="group" aria-label="Покадровый просмотр" hidden>
+        <button id="frame-back" class="icon" aria-label="На один кадр назад" title="На один кадр назад (,)" aria-controls="viewer-video" aria-keyshortcuts=",">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14m14-14L9 12l10 7Z"/></svg>
+        </button>
+        <output id="frame-number" aria-label="Кадр" aria-atomic="true"></output>
+        <button id="frame-forward" class="icon" aria-label="На один кадр вперёд" title="На один кадр вперёд (.)" aria-controls="viewer-video" aria-keyshortcuts=".">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg>
+        </button>
+      </div>
       <div class="tools">
         <button class="icon" id="viewer-zoom" aria-label="Увеличить кадр" aria-pressed="false" aria-keyshortcuts="+ - 0"><svg><use href="#expand"/></svg></button>
         <button class="icon" id="viewer-favorite" aria-label="В избранное"><svg><use href="#heart"/></svg></button>
@@ -105,6 +113,7 @@
       <div class="viewer-media">
         <figure id="viewer-original" hidden><img id="compare-image" alt=""><figcaption>Фото для сходства</figcaption></figure>
         <video id="viewer-video" aria-keyshortcuts=", ." width="1440" height="900" controls playsinline preload="none" hidden></video>
+        <button id="viewer-start" class="pill primary" aria-controls="viewer-video" hidden></button>
         <figure id="picture"><img id="viewer-image" alt=""><figcaption>Сцена</figcaption></figure>
       </div>
       <button class="round glass" id="viewer-next" aria-label="Следующий кадр"><svg><use href="#right"/></svg></button>

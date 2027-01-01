@@ -1,5 +1,5 @@
-import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-5';
-import { link } from './motion-navigation.js?v=atlas-5';
+import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-6';
+import { link } from './motion-navigation.js?v=atlas-6';
 
 export const types = {real:'Как в жизни', fantasy:'Фантастика', studio:'Арт', archive:'Первая серия'};
 const fold = value => value.toLocaleLowerCase('ru').replaceAll('ё','е').trim();
@@ -35,8 +35,9 @@ export function makeIndex(catalog) {
   const recent = film.filter(i => i.ordinal);
   const albums = Array.from(groups.values(),g=>items.get(g.coverId+':original'));
   const premieres = recent.filter(item=>item.ordinal>236);
+  const sceneById=id=>typeof id==='string'?items.get(id):recent.find(item=>item.ordinal===id);
   const videos = (catalog.videos || []).map(meta=>{
-    const still = recent.find(item=>item.ordinal===meta.poster);
+    const still = sceneById(meta.poster);
     const seconds = Math.round(meta.seconds);
     const duration = Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
     const clip = {...still, id:meta.id, key:'video:'+meta.id, title:meta.title, subtitle:meta.genre,
@@ -46,11 +47,12 @@ export function makeIndex(catalog) {
       description:meta.description, stills:[], cuts:meta.cuts||[] };
     items.set(clip.key,clip);
     for (const n of meta.scenes || [meta.poster]) {
-      const image=recent.find(item=>item.ordinal===n);
+      const image=sceneById(n);
       if(image) {
         image.videoKey=clip.key;
         clip.stills.push(image);
-        clip.match += topicIndex.get(n) || '';
+        clip.match += ' '+fold(image.title)+' '+(topicIndex.get(n)||'');
+        image.match += ' '+fold(clip.title);
       }
     }
     return clip;
@@ -140,7 +142,7 @@ export function renderGrid(state, limit=batch) {
     const promoted=state.premieres.length ? [238,240,242,245] : [2,17,15,5];
     const picks=promoted.map(n=>fresh.find(item=>item.ordinal===n)).filter(Boolean);
     row('Новые сцены',[...picks,...fresh.filter(item=>!picks.includes(item))],'film',state.premieres.length ? 'latest' : 'new');
-    row('Видео',state.videos,'videos','');
+    if(state.videos.length>1) row('Видео',state.videos,'videos','');
     row('Наши альбомы',albums,'photos','albums',true);
     for (const type of ['real','fantasy','studio','archive']) {
       const list=film.filter(item=>item.type===type);
@@ -187,7 +189,7 @@ export function renderGrid(state, limit=batch) {
     const saved=page==='saved';
     empty.innerHTML=icon(saved?'heart':'search');
     empty.append(node('h2','',saved?'Здесь будут любимые кадры':'Ничего не нашлось'),
-      node('p','',saved?'Нажми на сердечко, чтобы сохранить фото или видео в этом браузере.':'Попробуй другое название или тему, например «Море».'));
+      node('p','',saved?(state.videos.length?'Нажми на сердечко, чтобы сохранить фото или видео в этом браузере.':'Нажми на сердечко, чтобы сохранить фото или сцену в этом браузере.'):'Попробуй другое название или тему, например «Море».'));
     const action=node('button','pill primary',saved?'Смотреть сцены':'Сбросить поиск');
     action.dataset.page=saved?'film':'search';
     empty.append(action);
