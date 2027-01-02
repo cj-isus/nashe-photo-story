@@ -12787,5 +12787,22 @@
       ]
     }
   ],
-  "videos": []
+  "videos": [
+    {
+      "id": "winter",
+      "title": "Зимний вечер",
+      "genre": "На мосту",
+      "scenes": [
+        "photo-141:original"
+      ],
+      "poster": "photo-141:original",
+      "description": "Поцелуй в лоб, улыбка и огни набережной. Сцена оживлена по нашей фотографии.",
+      "src": "films/winter.mp4",
+      "seconds": 3.25,
+      "fps": 24,
+      "frames": 78,
+      "revision": "7c24c1794ee1",
+      "cuts": []
+    }
+  ]
 }

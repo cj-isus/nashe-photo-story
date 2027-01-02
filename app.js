@@ -1,8 +1,8 @@
 import { createLikeBurst } from './like-burst.js?v=1';
-import { route, link, onSwipe, setupZoom } from './motion-navigation.js?v=atlas-6';
-import { byId, icon, node, mediaURL, createImage, setHeart, sceneWord } from './motion-cards.js?v=atlas-6';
-import { makeIndex, selection, renderGrid } from './motion-grid.js?v=atlas-6';
-import { mountSpotlights } from './spotlight.js?v=atlas-6';
+import { route, link, onSwipe, setupZoom } from './motion-navigation.js?v=atlas-7';
+import { byId, icon, node, mediaURL, createImage, setHeart, sceneWord } from './motion-cards.js?v=atlas-7';
+import { makeIndex, selection, renderGrid } from './motion-grid.js?v=atlas-7';
+import { mountSpotlights } from './spotlight.js?v=atlas-7';
 
 (() => {
   'use strict';
@@ -327,7 +327,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-6';
     compare.hidden=isMovie;
     relatedFilm.hidden=!(item.videoKey||isMovie);
     const backToFilm=!isMovie && filmReturn!==null && filmReturn.clip.key===item.videoKey;
-    relatedFilm.innerHTML=isMovie ? icon('photo')+(item.stills.length===1?'Фото сцены':'Открыть кадр')
+    relatedFilm.innerHTML=isMovie ? icon('photo')+(item.stills.length===1?'Исходное фото':'Открыть кадр')
       : icon('play')+(backToFilm&&filmReturn.time?'Продолжить':'Смотреть видео');
     relatedFilm.onclick=()=>{
       pause();
@@ -351,7 +351,8 @@ import { mountSpotlights } from './spotlight.js?v=atlas-6';
     const one=seq.length<2;
     const versions=state.film.filter(v=>v.photoId===item.photoId);
     const related=!!previousList;
-    byId('viewer-count').textContent=(isMovie?'Видео':isPhoto?'Фотографии':'Сцены · '+item.subtitle)+'   /   '+(state.index+1)+' из '+seq.length;
+    const kind=isMovie?'Видео':isPhoto?'Фотографии':'Сцены · '+item.subtitle;
+    byId('viewer-count').textContent=one?(isMovie?'Видео · '+item.duration:'Фото'):kind+'   /   '+(state.index+1)+' из '+seq.length;
     byId('viewer-title').textContent=item.title;
     byId('viewer-prev').hidden=byId('viewer-next').hidden=one;
     play.hidden=one||isMovie;
@@ -534,7 +535,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-6';
         notify('Видео не загрузилось. Можно повторить или скачать файл.',true);
       }
     };
-    onSwipe(dialog.querySelector('.viewer-media'),d=>{if(!current()?.video) navigate(d);});
+    onSwipe(dialog.querySelector('.viewer-media'),d=>{if(state.sequence.length>1&&!current()?.video) navigate(d);});
     window.addEventListener('keydown',e=>{
       if(dialog.open) {
         if(!current()?.video && !e.ctrlKey && !e.metaKey && !e.altKey) {
@@ -549,8 +550,8 @@ import { mountSpotlights } from './spotlight.js?v=atlas-6';
         if(e.target!==video && ['ArrowLeft','ArrowRight'].includes(e.key)) {
           e.preventDefault();
           const direction=e.key==='ArrowRight'?1:-1;
-          if(steps.contains(e.target)) stepFrame(direction);
-          else navigate(direction);
+          if(steps.contains(e.target)||current()?.video&&state.sequence.length===1) stepFrame(direction);
+          else if(state.sequence.length>1) navigate(direction);
         }
       } else if(e.key==='Escape' && state.page==='search') exitSearch();
     });
@@ -601,7 +602,7 @@ import { mountSpotlights } from './spotlight.js?v=atlas-6';
     retry.hidden=true;
     byId('site-status').textContent='Загружаем альбом…';
     try {
-      const response = await fetch('./catalog.json?v=atlas-6',{cache:'no-store'});
+      const response = await fetch('./catalog.json?v=atlas-7',{cache:'no-store'});
       if(!response.ok) throw Error('Catalog HTTP '+response.status);
       state.catalog = validateCatalog(await response.json());
       Object.assign(state,makeIndex(state.catalog));

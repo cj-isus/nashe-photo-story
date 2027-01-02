@@ -1,5 +1,5 @@
-import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-6';
-import { link } from './motion-navigation.js?v=atlas-6';
+import { byId, icon, node, tile, frameWord } from './motion-cards.js?v=atlas-7';
+import { link } from './motion-navigation.js?v=atlas-7';
 
 export const types = {real:'Как в жизни', fantasy:'Фантастика', studio:'Арт', archive:'Первая серия'};
 const fold = value => value.toLocaleLowerCase('ru').replaceAll('ё','е').trim();

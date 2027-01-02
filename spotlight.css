@@ -121,3 +121,11 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(150px,1fr) auto auto;ga
 @media(max-height:520px) and (max-width:680px){
   #frame-steps{display:none}
 }
+
+/* A single film needs no space for previous/next controls or a thumbnail strip. */
+.has-video[open]:has(#viewer-next[hidden]){grid-template-rows:auto minmax(0,1fr) auto}
+.has-video .stage:has(#viewer-next[hidden]){display:flex;justify-content:center;align-items:stretch}
+.has-video .stage:has(#viewer-next[hidden]) .viewer-media{flex:1}
+@media(orientation:landscape) and (max-height:520px){
+ .has-video[open]:has(#viewer-next[hidden]){grid-template-rows:auto minmax(0,1fr)}
+}

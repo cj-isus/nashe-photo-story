@@ -1,9 +1,10 @@
-import { byId, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-6';
-import { onSwipe } from './motion-navigation.js?v=atlas-6';
+import { byId, icon, mediaURL, node, setHeart } from './motion-cards.js?v=atlas-7';
+import { onSwipe } from './motion-navigation.js?v=atlas-7';
 
 export function mountSpotlights(state, open) {
   const covers = state.recent.filter(item=>item.ordinal <= 6);
   if (!covers.length) covers.push(...state.film.slice(0,5));
+  if (state.videos.length===1) covers.unshift(state.videos[0]);
   const pages = byId('cover-pages');
   const cover = byId('cover');
   const screen = byId('hero-image');
@@ -21,12 +22,20 @@ export function mountSpotlights(state, open) {
   function paint(item) {
     previous=item;
     state.hero=item;
-    byId('hero-type').textContent='Сцены  ·  '+item.subtitle;
-    byId('hero-open').setAttribute('aria-label','Открыть кадр — '+item.title);
-    const video=byId('hero-video');
-    video.hidden=!item.videoKey;
-    video.onclick=item.videoKey ? ()=>open(state.items.get(item.videoKey),state.videos) : null;
-    if(item.videoKey) video.setAttribute('aria-label','Смотреть видео — '+state.items.get(item.videoKey).title);
+    const movie=!!item.video;
+    cover.classList.toggle('movie-cover',movie);
+    byId('hero-type').textContent=movie?'Видео  ·  '+item.duration:'Сцены  ·  '+item.subtitle;
+    const main=byId('hero-open');
+    main.innerHTML=movie?icon('play')+'Смотреть видео':icon('photo')+'Открыть кадр';
+    main.setAttribute('aria-label',main.textContent+' — '+item.title);
+    const other=byId('hero-video');
+    other.hidden=!movie&&!item.videoKey;
+    if(!other.hidden) {
+      const related=state.items.get(movie?item.posterKey:item.videoKey);
+      other.innerHTML=movie?icon('photo')+'Фото':icon('play')+'Видео';
+      other.setAttribute('aria-label',movie?'Открыть исходное фото':'Смотреть видео — '+related.title);
+      other.onclick=()=>open(related);
+    } else other.onclick=null;
     title.classList.toggle('long',item.title.length>13);
     const words=item.title.split(' ');
     title.textContent=words.shift()+' ';
@@ -80,7 +89,7 @@ export function mountSpotlights(state, open) {
   }
   byId('hero-prev').onclick=()=>show(at-1);
   byId('hero-next').onclick=()=>show(at+1);
-  byId('hero-open').onclick=screen.onclick=()=>open(previous,state.film);
+  byId('hero-open').onclick=screen.onclick=()=>open(previous,previous.video?state.videos:state.film);
   onSwipe(screen,d=>show(at+d));
   return () => {
     cover.hidden=state.page!=='home';
